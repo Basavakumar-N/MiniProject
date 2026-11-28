@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Judicial Case Priority System — Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F3F0; --surface:#FFFFFF; --surface-2:#FAFAF8;
+  --ink:#16181F; --ink-muted:#565B66; --ink-faint:#8A8F99;
+  --primary:#1E3A5C; --primary-deep:#122238; --primary-tint:#E7EDF3;
+  --accent:#A9802F; --accent-tint:#F6EEDC;
+  --violet:#5B3B86; --violet-tint:#EFE8F6;
+  --risk-high:#8C2F2F; --risk-high-tint:#F7E6E6;
+  --risk-med:#9C6118; --risk-med-tint:#F7EDDB;
+  --risk-low:#2C6B45; --risk-low-tint:#E3EFE7;
+  --border:#DADCE0; --border-soft:#E8E9EC;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#13151B; --surface:#1B1E26; --surface-2:#20232C;
+    --ink:#EDEEF0; --ink-muted:#AEB2BD; --ink-faint:#787D89;
+    --primary:#6C92BE; --primary-deep:#0E1824; --primary-tint:#1E2A38;
+    --accent:#D6B467; --accent-tint:#2E2816;
+    --violet:#B59BDC; --violet-tint:#271E35;
+    --risk-high:#E08A8A; --risk-high-tint:#331E1E;
+    --risk-med:#E0B06E; --risk-med-tint:#332A17;
+    --risk-low:#8FCBA3; --risk-low-tint:#1C2E22;
+    --border:#30333D; --border-soft:#272A33;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#13151B; --surface:#1B1E26; --surface-2:#20232C;
+  --ink:#EDEEF0; --ink-muted:#AEB2BD; --ink-faint:#787D89;
+  --primary:#6C92BE; --primary-deep:#0E1824; --primary-tint:#1E2A38;
+  --accent:#D6B467; --accent-tint:#2E2816;
+  --violet:#B59BDC; --violet-tint:#271E35;
+  --risk-high:#E08A8A; --risk-high-tint:#331E1E;
+  --risk-med:#E0B06E; --risk-med-tint:#332A17;
+  --risk-low:#8FCBA3; --risk-low-tint:#1C2E22;
+  --border:#30333D; --border-soft:#272A33;
+}
+*{box-sizing:border-box;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans',Arial,sans-serif;font-size:14px;line-height:1.5;}
+h1,h2,h3{font-family:'Noto Serif',Georgia,serif;margin:0;color:var(--ink);}
+.mono{font-family:'IBM Plex Mono',monospace;}
+
+/* ---- identity strip ---- */
+.idstrip{background:var(--primary-deep);color:#D7E0EA;padding:6px 20px;padding-top:calc(6px + env(safe-area-inset-top,0px));font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.idstrip b{color:#fff;font-weight:600;}
+.idstrip .tag{background:#3A5A7D;color:#fff;border-radius:3px;padding:1px 7px;font-size:11px;letter-spacing:.2px;}
+
+/* ---- header ---- */
+.header{background:var(--primary);color:#fff;padding:22px 20px 18px;}
+.header-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:16px;}
+.seal{width:46px;height:46px;flex:none;border-radius:50%;border:2px solid #C9D6E4;display:flex;align-items:center;justify-content:center;background:var(--primary-deep);}
+.seal svg{width:26px;height:26px;}
+.header h1{font-size:22px;color:#fff;font-weight:600;}
+.header p{margin:4px 0 0;color:#C3D2E0;font-size:13px;}
+.source-line{max-width:1180px;margin:14px auto 0;font-size:12px;color:#B7C6D6;border-top:1px solid #3A567A;padding-top:10px;display:flex;gap:18px;flex-wrap:wrap;}
+.source-line b{color:#E7EDF3;font-weight:500;}
+
+/* ---- nav ---- */
+.tabs{max-width:1180px;margin:0 auto;display:flex;gap:4px;padding:0 20px;border-bottom:1px solid var(--border);background:var(--bg);overflow-x:auto;}
+.tab{font-family:'IBM Plex Sans';font-size:14px;font-weight:500;color:var(--ink-muted);background:none;border:none;padding:13px 16px;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;}
+.tab:hover{color:var(--ink);}
+.tab.active{color:var(--primary);border-bottom-color:var(--accent);font-weight:600;}
+
+.wrap{max-width:1180px;margin:0 auto;padding:22px 20px 60px;}
+.view{display:none;}
+.view.active{display:block;}
+
+/* ---- cards / kpis ---- */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px;}
+.kpi{background:var(--surface);border:1px solid var(--border-soft);border-radius:6px;padding:14px 16px;}
+.kpi .n{font-family:'Noto Serif';font-size:26px;font-weight:600;color:var(--primary);}
+.kpi .l{font-size:12px;color:var(--ink-muted);margin-top:2px;}
+.panel{background:var(--surface);border:1px solid var(--border-soft);border-radius:6px;padding:18px 18px 10px;margin-bottom:18px;}
+.panel h2{font-size:16px;margin-bottom:2px;}
+.panel .sub{font-size:12px;color:var(--ink-muted);margin-bottom:14px;}
+.grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;}
+
+/* ---- filter bar ---- */
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px;}
+.filters select,.filters input[type=text]{font-family:inherit;font-size:13px;padding:7px 10px;border:1px solid var(--border);border-radius:5px;background:var(--surface);color:var(--ink);}
+.filters label{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-muted);}
+.count-pill{font-size:12px;color:var(--ink-muted);margin-left:auto;}
+
+/* ---- table ---- */
+.tablewrap{overflow-x:auto;border:1px solid var(--border-soft);border-radius:6px;}
+table{width:100%;border-collapse:collapse;min-width:920px;}
+th{text-align:left;font-size:11px;letter-spacing:.3px;text-transform:uppercase;color:var(--ink-muted);background:var(--surface-2);padding:10px 12px;border-bottom:1px solid var(--border);position:sticky;top:0;cursor:pointer;}
+th:hover{color:var(--ink);}
+td{padding:9px 12px;border-bottom:1px solid var(--border-soft);font-size:13px;vertical-align:middle;}
+tr.row{cursor:pointer;}
+tr.row:hover{background:var(--surface-2);}
+.caseid{font-family:'IBM Plex Mono';font-size:12px;color:var(--ink-muted);}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:4px;}
+.chip.high{background:var(--risk-high-tint);color:var(--risk-high);}
+.chip.med{background:var(--risk-med-tint);color:var(--risk-med);}
+.chip.low{background:var(--risk-low-tint);color:var(--risk-low);}
+.chip.ft{background:var(--violet-tint);color:var(--violet);}
+.chip::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor;}
+.bar-cell{display:flex;align-items:center;gap:8px;}
+.bar-track{width:60px;height:6px;background:var(--border-soft);border-radius:3px;overflow:hidden;}
+.bar-fill{height:100%;background:var(--primary);}
+.pscore{font-family:'IBM Plex Mono';font-weight:500;}
+
+/* ---- drawer ---- */
+.overlay{display:none;position:fixed;inset:0;background:rgba(10,12,16,.45);z-index:50;}
+.overlay.open{display:block;}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,92vw);background:var(--surface);z-index:51;box-shadow:-6px 0 24px rgba(0,0,0,.18);transform:translateX(100%);transition:transform .25s ease;overflow-y:auto;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0px));padding-bottom:calc(20px + env(safe-area-inset-bottom,0px));}
+.drawer.open{transform:translateX(0);}
+.drawer-close{float:right;background:none;border:none;font-size:20px;color:var(--ink-muted);cursor:pointer;line-height:1;}
+.drawer h3{font-size:17px;margin-bottom:2px;}
+.drawer .meta{font-size:12px;color:var(--ink-muted);margin-bottom:16px;}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:14px 0;font-size:13px;}
+.kv div b{display:block;font-size:11px;color:var(--ink-faint);font-weight:500;text-transform:uppercase;letter-spacing:.3px;margin-bottom:2px;}
+.contrib{margin-top:14px;}
+.contrib-row{display:grid;grid-template-columns:110px 1fr 46px;align-items:center;gap:8px;margin-bottom:7px;font-size:12.5px;}
+.contrib-track{height:8px;border-radius:4px;background:var(--border-soft);overflow:hidden;}
+.contrib-fill{height:100%;border-radius:4px;}
+.override{margin-top:18px;padding-top:16px;border-top:1px solid var(--border-soft);}
+.override label{display:block;font-size:11px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.3px;margin-bottom:6px;}
+.override select{width:100%;font-family:inherit;font-size:13px;padding:8px 10px;border:1px solid var(--border);border-radius:5px;background:var(--surface);color:var(--ink);}
+.override .hint{font-size:11.5px;color:var(--ink-faint);margin-top:6px;}
+
+/* ---- chart svg ---- */
+.svgchart text{font-family:'IBM Plex Sans';fill:var(--ink-muted);}
+.svgchart .axis-line{stroke:var(--border);}
+
+/* ---- methodology note ---- */
+.note{background:var(--accent-tint);border:1px solid #E4D3A6;border-radius:6px;padding:12px 14px;font-size:12.5px;color:#5C4A1E;margin-top:4px;}
+:root[data-theme="dark"] .note, @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .note{color:#E0C98B;border-color:#4A3E20;} }
+
+.footer{max-width:1180px;margin:10px auto 0;padding:0 20px 40px;font-size:11.5px;color:var(--ink-faint);}
+
+@media (max-width:760px){
+  .kpis{grid-template-columns:repeat(2,1fr);}
+  .grid2{grid-template-columns:1fr;}
+  table{min-width:760px;}
+}
+</style>
+</head>
+<body>
+
+<div class="idstrip">
+  <div><b>Government of India</b> &nbsp;·&nbsp; Department of Justice (reference design) &nbsp;·&nbsp; e-Courts / NJDG data model</div>
+  <div class="tag">STUDENT PROTOTYPE — NOT AN OFFICIAL SYSTEM</div>
+</div>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="seal" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="24" r="21" stroke="#D6B467" stroke-width="1.5"/>
+        <path d="M24 10 L24 38 M13 17 L35 31 M35 17 L13 31" stroke="#D6B467" stroke-width="1.3"/>
+        <circle cx="24" cy="24" r="4" fill="#D6B467"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Judicial Case Priority &amp; Backlog System</h1>
+      <p>Predictive prioritization for pending district-court cases — review-stage prototype</p>
+    </div>
+  </div>
+  <div class="source-line">
+    <span><b>Data source:</b> Synthetic dataset modelled on NJDG / eCourts public structure</span>
+    <span><b>Scope:</b> 10 districts · 4 states (sample)</span>
+    <span><b>As of:</b> <span id="asof"></span></span>
+  </div>
+</div>
+
+<div class="tabs" role="tablist">
+  <button class="tab active" data-view="queue">Priority Queue</button>
+  <button class="tab" data-view="overview">Dataset Overview</button>
+  <button class="tab" data-view="explain">Explainability</button>
+</div>
+
+<div class="wrap">
+
+  <!-- ============ PRIORITY QUEUE ============ -->
+  <section class="view active" id="view-queue">
+    <div class="panel" style="margin-bottom:14px;">
+      <h2>Recommended Scheduling Order</h2>
+      <div class="sub">Fast-track (legally mandated) cases are always ranked first. Remaining cases are ranked by a combined score of predicted delay risk, case age, court load and resolvability — not by age alone.</div>
+      <div class="filters">
+        <select id="f-district"><option value="">All districts</option></select>
+        <select id="f-type"><option value="">All case types</option></select>
+        <label><input type="checkbox" id="f-ft"> Fast-track only</label>
+        <span class="count-pill" id="row-count"></span>
+      </div>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="rank">#</th>
+              <th data-sort="id">Case ID</th>
+              <th data-sort="type">Case Type</th>
+              <th data-sort="district">District</th>
+              <th data-sort="age">Age</th>
+              <th data-sort="ft">Category</th>
+              <th data-sort="risk">Delay Risk</th>
+              <th data-sort="score">Priority Score</th>
+            </tr>
+          </thead>
+          <tbody id="queue-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DATASET OVERVIEW ============ -->
+  <section class="view" id="view-overview">
+    <div class="kpis" id="kpis"></div>
+    <div class="grid2">
+      <div class="panel">
+        <h2>Pending Cases by District</h2>
+        <div class="sub">District caseload varies with population and filing volume — not uniform across districts.</div>
+        <div id="chart-district"></div>
+      </div>
+      <div class="panel">
+        <h2>Case Age Distribution</h2>
+        <div class="sub">Share of pending cases by how long they have been filed.</div>
+        <div id="chart-age"></div>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="panel">
+        <h2>Case Type Composition</h2>
+        <div class="sub">Pending caseload by type, this sample.</div>
+        <div id="chart-type"></div>
+      </div>
+      <div class="panel">
+        <h2>Fast-Track vs Standard</h2>
+        <div class="sub">Legally mandated fast-track categories (POCSO, undertrial, senior citizen) vs. standard cases.</div>
+        <div id="chart-ft"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPLAINABILITY ============ -->
+  <section class="view" id="view-explain">
+    <div class="panel">
+      <h2>What Drives the Priority Score — Overall</h2>
+      <div class="sub">Average contribution of each factor across all pending cases in this sample.</div>
+      <div id="chart-global"></div>
+      <div class="note">
+        <details>
+          <summary><b>Methodology & limitations</b></summary>
+          <div style="margin-top:8px;">
+            The <code>priority_score</code> is computed using a transparent, weighted multi-factor scoring formula as a stand-in for a trained machine learning model. It weighs case age, severity, court workload, adjournments, and resolvability. <br><br>
+            Please note that the data shown here is a <b>Sample</b> dataset (or synthetically generated), and is <b>not a live feed</b> from the actual courts.
+          </div>
+        </details>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Per-Case Explanation</h2>
+      <div class="sub">Open any case from the Priority Queue tab to see its individual factor breakdown here, and in the side panel.</div>
+      <div id="explain-example"></div>
+    </div>
+  </section>
+
+</div>
+
+<div class="footer">Prototype built for academic review. Figures are illustrative, generated to reflect realistic patterns in Indian district-court pendency; they are not live government data.</div>
+
+<div class="overlay" id="overlay"></div>
+<div class="drawer" id="drawer">
+  <button class="drawer-close" id="drawer-close" aria-label="Close">&times;</button>
+  <div id="drawer-content"></div>
+</div>
+
+<script>
+/* ============================================================
+   DATA LOADING
+   ============================================================ */
+const today = new Date();
+document.getElementById('asof').textContent = today.toLocaleDateString('en-IN',{year:'numeric',month:'long',day:'numeric'});
+
+let cases = [];
+if (window.INJECTED_CASES) {
+  cases = window.INJECTED_CASES;
+  cases.forEach(c => {
+    c.filed = new Date(c.filed);
+  });
+} else {
+  // Fallback to empty if not injected
+  cases = [];
+}
+
+
+document.getElementById('asof').textContent = today.toLocaleDateString('en-IN',{year:'numeric',month:'long',day:'numeric'});
+
+/* ============================================================
+   TABS
+   ============================================================ */
+document.querySelectorAll('.tab').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('view-'+btn.dataset.view).classList.add('active');
+  });
+});
+
+/* ============================================================
+   PRIORITY QUEUE RENDER
+   ============================================================ */
+const fDistrict = document.getElementById('f-district');
+const fType = document.getElementById('f-type');
+const fFt = document.getElementById('f-ft');
+
+const uniqueDistricts = [...new Set(cases.map(c => c.district))].sort();
+uniqueDistricts.forEach(d => {
+  const o = document.createElement('option'); o.value = d; o.textContent = d; fDistrict.appendChild(o);
+});
+
+const uniqueTypes = [...new Set(cases.map(c => c.type))].sort();
+uniqueTypes.forEach(t => {
+  const o = document.createElement('option'); o.value = t; o.textContent = t; fType.appendChild(o);
+});
+
+function riskBand(r){ return r>0.62?'high': r>0.4?'med':'low'; }
+function riskLabel(r){ return r>0.62?'High': r>0.4?'Medium':'Low'; }
+function ageLabel(c){
+  if(c.ageYears<1) return Math.round(c.ageYears*12)+" mo";
+  return c.ageYears.toFixed(1)+" yr";
+}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+
+let sortKey='rank', sortDir=1;
+function renderQueue(){
+  const dist = fDistrict.value, type = fType.value, ftOnly = fFt.checked;
+  let rows = cases.filter(c =>
+    (!dist || c.district===dist) &&
+    (!type || c.type===type) &&
+    (!ftOnly || c.fastTrack)
+  );
+  const sorters = {
+    rank:(a,b)=>a.rank-b.rank, id:(a,b)=>a.id.localeCompare(b.id),
+    type:(a,b)=>a.type.localeCompare(b.type), district:(a,b)=>a.district.localeCompare(b.district),
+    age:(a,b)=>a.ageYears-b.ageYears, ft:(a,b)=>(a.fastTrack-b.fastTrack),
+    risk:(a,b)=>a.risk-b.risk, score:(a,b)=>a.priorityScore-b.priorityScore
+  };
+  rows = rows.slice().sort((a,b)=> sorters[sortKey](a,b)*sortDir);
+  document.getElementById('row-count').textContent = rows.length+" of "+cases.length+" cases";
+  const body = document.getElementById('queue-body');
+  body.innerHTML = rows.slice(0,150).map(c=>`
+    <tr class="row" data-id="${c.id}">
+      <td class="mono" style="color:var(--ink-faint)">${c.rank}</td>
+      <td class="caseid">${c.id}</td>
+      <td>${c.type}</td>
+      <td>${c.district}</td>
+      <td>${ageLabel(c)}</td>
+      <td>${c.fastTrack ? `<span class="chip ft">Fast-track</span>` : `<span style="color:var(--ink-faint);font-size:12px;">Standard</span>`}</td>
+      <td><span class="chip ${riskBand(c.risk)}">${riskLabel(c.risk)} · ${(c.risk*100).toFixed(0)}%</span></td>
+      <td>
+        <div class="bar-cell">
+          <span class="pscore">${c.priorityScore.toFixed(1)}</span>
+          <div class="bar-track"><div class="bar-fill" style="width:${clamp(c.priorityScore,0,100)}%"></div></div>
+        </div>
+      </td>
+    </tr>`).join('');
+  body.querySelectorAll('tr.row').forEach(tr=>{
+    tr.addEventListener('click', ()=> openDrawer(tr.dataset.id));
+  });
+}
+[fDistrict,fType,fFt].forEach(el=>el.addEventListener('change', renderQueue));
+document.querySelectorAll('th[data-sort]').forEach(th=>{
+  th.addEventListener('click', ()=>{
+    const k = th.dataset.sort;
+    sortDir = (sortKey===k) ? -sortDir : 1; sortKey=k; renderQueue();
+  });
+});
+
+/* ============================================================
+   DRAWER / EXPLANATION
+   ============================================================ */
+const overlay = document.getElementById('overlay');
+const drawer = document.getElementById('drawer');
+document.getElementById('drawer-close').addEventListener('click', closeDrawer);
+overlay.addEventListener('click', closeDrawer);
+function closeDrawer(){ drawer.classList.remove('open'); overlay.classList.remove('open'); }
+
+const CONTRIB_COLORS = {
+  "Case severity":"var(--risk-high)", "Case age":"var(--primary)",
+  "Court workload":"var(--accent)", "Adjournments":"var(--violet)", "Resolvability":"var(--risk-low)"
+};
+
+function contribHTML(c){
+  const entries = Object.entries(c.contrib).sort((a,b)=>b[1]-a[1]);
+  const max = Math.max(...entries.map(e=>e[1]), 0.001);
+  return entries.map(([k,v])=>`
+    <div class="contrib-row">
+      <span>${k}</span>
+      <div class="contrib-track"><div class="contrib-fill" style="width:${(v/max*100).toFixed(0)}%;background:${CONTRIB_COLORS[k]}"></div></div>
+      <span class="mono" style="text-align:right;color:var(--ink-muted)">${(v*100).toFixed(1)}</span>
+    </div>`).join('');
+}
+
+function openDrawer(id){
+  const c = cases.find(x=>x.id===id); if(!c) return;
+  document.getElementById('drawer-content').innerHTML = `
+    <h3>${c.id}</h3>
+    <div class="meta">${c.type} · ${c.district}, ${c.state}</div>
+    <div class="kv">
+      <div><b>Filed</b>${c.filed.toLocaleDateString('en-IN',{year:'numeric',month:'short',day:'numeric'})}</div>
+      <div><b>Age</b>${ageLabel(c)}</div>
+      <div><b>Adjournments</b>${c.adjournments}</div>
+      <div><b>Resolvable now</b>${c.resolvable?'Yes — single pending step':'No — multi-step / complex'}</div>
+      <div><b>Category</b>${c.fastTrack? c.fastTrackReason : 'Standard'}</div>
+      <div><b>Delay risk</b>${riskLabel(c.risk)} (${(c.risk*100).toFixed(0)}%)</div>
+    </div>
+    <div class="contrib">
+      <div style="font-size:11px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.3px;margin-bottom:8px;">Why this score — factor contribution</div>
+      ${contribHTML(c)}
+    </div>
+    <div class="override">
+      <label>Administrator override</label>
+      <select>
+        <option>Accept recommended priority</option>
+        <option>Move up — hearing requested urgently</option>
+        <option>Move down — adjournment requested</option>
+        <option>Reassign to another bench</option>
+      </select>
+      <div class="hint">The system recommends; the administrator decides. Overrides are logged for review.</div>
+    </div>
+  `;
+  drawer.classList.add('open'); overlay.classList.add('open');
+}
+
+/* ============================================================
+   SVG BAR CHART HELPER
+   ============================================================ */
+function barChart(container, data, opts={}){
+  const w = container.clientWidth || 520, h = opts.h||220, pad={l:opts.lpad||120,r:20,t:10,b:28};
+  const max = Math.max(...data.map(d=>d.v))*1.08;
+  const bw = (w-pad.l-pad.r)/data.length;
+  const horiz = !!opts.horizontal;
+  let svg;
+  if(horiz){
+    const rowH = 26, innerH = data.length*rowH;
+    svg = `<svg class="svgchart" viewBox="0 0 ${w} ${innerH+20}" width="100%" height="${innerH+20}">`;
+    data.forEach((d,i)=>{
+      const y = i*rowH+6, bw2 = (d.v/max)*(w-pad.l-pad.r-50);
+      svg += `<text x="${pad.l-10}" y="${y+13}" font-size="12" text-anchor="end">${d.label}</text>
+        <rect x="${pad.l}" y="${y}" width="${bw2}" height="16" rx="3" fill="${d.color||'var(--primary)'}"/>
+        <text x="${pad.l+bw2+8}" y="${y+13}" font-size="11.5" fill="var(--ink-muted)">${d.display||d.v}</text>`;
+    });
+    svg += `</svg>`;
+  } else {
+    svg = `<svg class="svgchart" viewBox="0 0 ${w} ${h}" width="100%" height="${h}">
+      <line class="axis-line" x1="${pad.l}" y1="${h-pad.b}" x2="${w-pad.r}" y2="${h-pad.b}" stroke-width="1"/>`;
+    data.forEach((d,i)=>{
+      const bh = (d.v/max)*(h-pad.t-pad.b);
+      const x = pad.l + i*bw + bw*0.18, bwi = bw*0.64;
+      svg += `<rect x="${x}" y="${h-pad.b-bh}" width="${bwi}" height="${bh}" rx="3" fill="${d.color||'var(--primary)'}"/>
+        <text x="${x+bwi/2}" y="${h-pad.b+16}" font-size="11" text-anchor="middle">${d.label}</text>
+        <text x="${x+bwi/2}" y="${h-pad.b-bh-6}" font-size="11" text-anchor="middle" fill="var(--ink)">${d.display||d.v}</text>`;
+    });
+    svg += `</svg>`;
+  }
+  container.innerHTML = svg;
+}
+
+/* ============================================================
+   OVERVIEW TAB
+   ============================================================ */
+function renderOverview(){
+  const total = cases.length;
+  const ftCount = cases.filter(c=>c.fastTrack).length;
+  const avgAge = (cases.reduce((a,c)=>a+c.ageYears,0)/total).toFixed(1);
+  const over5 = cases.filter(c=>c.ageYears>5).length;
+  document.getElementById('kpis').innerHTML = `
+    <div class="kpi"><div class="n">${total.toLocaleString('en-IN')}</div><div class="l">Pending cases (sample)</div></div>
+    <div class="kpi"><div class="n">${avgAge} yr</div><div class="l">Average case age</div></div>
+    <div class="kpi"><div class="n">${ftCount}</div><div class="l">Fast-track category cases</div></div>
+    <div class="kpi"><div class="n">${over5}</div><div class="l">Pending over 5 years</div></div>
+  `;
+  const byLocationOrType = window.INJECTED_CHART_DISTRICT || [];
+  barChart(document.getElementById('chart-district'), byLocationOrType, {horizontal:true, lpad:120});
+
+  const ageBuckets = window.INJECTED_CHART_AGE || [];
+  barChart(document.getElementById('chart-age'), ageBuckets, {h:220});
+
+  const byType = uniqueTypes.map(t=>({name:t})).map(t=>({label:t.name.length>16?t.name.slice(0,15)+'…':t.name, v:cases.filter(c=>c.type===t.name).length}))
+    .sort((a,b)=>b.v-a.v);
+  barChart(document.getElementById('chart-type'), byType.map(d=>({...d,display:d.v})), {horizontal:true, lpad:150});
+
+  barChart(document.getElementById('chart-ft'), [
+    {label:"Standard", v: total-ftCount, color:'var(--primary)', display:total-ftCount},
+    {label:"Fast-track", v: ftCount, color:'var(--violet)', display:ftCount},
+  ], {h:200});
+}
+
+/* ============================================================
+   EXPLAINABILITY TAB
+   ============================================================ */
+function renderExplain(){
+  const keys = ["Case severity","Case age","Court workload","Adjournments","Resolvability"];
+  const avg = {}; keys.forEach(k=>avg[k]=0);
+  cases.forEach(c=> keys.forEach(k=> avg[k]+=c.contrib[k]));
+  keys.forEach(k=> avg[k]/=cases.length);
+  const data = keys.map(k=>({label:k, v:avg[k], display:avg[k].toFixed(3), color:CONTRIB_COLORS[k]}))
+    .sort((a,b)=>b.v-a.v);
+  barChart(document.getElementById('chart-global'), data, {horizontal:true, lpad:140});
+
+  const example = cases[Math.floor(cases.length*0.08)];
+  document.getElementById('explain-example').innerHTML = `
+    <div style="font-size:13px;margin-bottom:10px;color:var(--ink-muted)">Example — <b class="mono" style="color:var(--ink)">${example.id}</b> (${example.type}, ${example.district})</div>
+    ${contribHTML(example)}
+  `;
+}
+
+renderQueue(); renderOverview(); renderExplain();
+window.addEventListener('resize', ()=>{ renderOverview(); renderExplain(); });
+</script>
+</body>
+</html>

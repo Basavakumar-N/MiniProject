@@ -1,0 +1,1892 @@
+state,district,court_no,case_type,act,section,date_of_filing,filing_year,filing_month,date_of_decision,duration_days,delayed,days_since_filing
+Maharashtra,Nagpur,13,Writ Petition,Negotiable Instruments Act,Sec_128,2019-09-15,2019,9,,,,473.0
+Uttar Pradesh,Lucknow,10,Family Dispute,IPC,Sec_60,2019-04-29,2019,4,,,,612.0
+Maharashtra,Thane,9,Motor Accident Claim,IPC,Sec_225,2019-09-15,2019,9,,,,473.0
+Maharashtra,Mumbai,19,Family Dispute,Hindu Marriage Act,Sec_479,2019-05-31,2019,5,,,,580.0
+Maharashtra,Thane,17,Motor Accident Claim,Negotiable Instruments Act,Sec_28,2019-10-07,2019,10,,,,451.0
+Uttar Pradesh,Lucknow,7,Writ Petition,Negotiable Instruments Act,Sec_332,2019-02-28,2019,2,,,,672.0
+Delhi,North Delhi,8,Writ Petition,Negotiable Instruments Act,Sec_181,2019-03-02,2019,3,,,,670.0
+Maharashtra,Thane,12,Writ Petition,Hindu Marriage Act,Sec_253,2019-11-18,2019,11,,,,409.0
+Uttar Pradesh,Lucknow,18,Motor Accident Claim,Negotiable Instruments Act,,2019-05-11,2019,5,,,,600.0
+Delhi,North Delhi,11,Criminal Case,Motor Vehicles Act,,2019-05-20,2019,5,,,,591.0
+Karnataka,Mysuru,13,Motor Accident Claim,Negotiable Instruments Act,Sec_22,2019-03-25,2019,3,,,,647.0
+Uttar Pradesh,Agra,14,Civil Suit,IPC,Sec_459,2019-06-07,2019,6,,,,573.0
+Uttar Pradesh,Varanasi,20,Motor Accident Claim,Hindu Marriage Act,,2019-10-10,2019,10,,,,448.0
+Uttar Pradesh,Lucknow,14,Criminal Case,Hindu Marriage Act,Sec_222,2019-06-21,2019,6,,,,559.0
+Karnataka,Bengaluru Urban,2,Motor Accident Claim,Hindu Marriage Act,Sec_435,2019-07-11,2019,7,,,,539.0
+Uttar Pradesh,Agra,14,Motor Accident Claim,IPC,,2019-01-15,2019,1,,,,716.0
+Maharashtra,Nashik,1,Family Dispute,,Sec_68,2019-06-10,2019,6,,,,570.0
+Maharashtra,Nagpur,1,Criminal Case,Negotiable Instruments Act,Sec_49,2019-04-23,2019,4,,,,618.0
+Karnataka,Belagavi,1,Civil Suit,Hindu Marriage Act,Sec_146,2019-03-16,2019,3,,,,656.0
+Maharashtra,Nashik,20,Family Dispute,Motor Vehicles Act,Sec_37,2019-11-15,2019,11,,,,412.0
+Karnataka,Bengaluru Urban,17,Family Dispute,Hindu Marriage Act,Sec_54,2019-01-20,2019,1,,,,711.0
+Uttar Pradesh,Lucknow,12,Criminal Case,Negotiable Instruments Act,Sec_416,2019-06-18,2019,6,,,,562.0
+Maharashtra,Pune,3,Criminal Case,IPC,,2019-09-02,2019,9,,,,486.0
+Maharashtra,Nashik,10,Motor Accident Claim,Negotiable Instruments Act,Sec_21,2019-09-28,2019,9,,,,460.0
+Uttar Pradesh,Kanpur,12,Criminal Case,IPC,Sec_17,2019-06-08,2019,6,,,,572.0
+Delhi,Central Delhi,18,Civil Suit,,,2019-09-15,2019,9,,,,473.0
+Delhi,East Delhi,20,Motor Accident Claim,IPC,Sec_115,2019-08-26,2019,8,,,,493.0
+Delhi,North Delhi,6,Civil Suit,Hindu Marriage Act,Sec_286,2019-01-28,2019,1,,,,703.0
+Maharashtra,Nashik,15,Criminal Case,IPC,Sec_365,2019-03-24,2019,3,,,,648.0
+Maharashtra,Thane,6,Civil Suit,Motor Vehicles Act,Sec_143,2019-07-04,2019,7,,,,546.0
+Delhi,North Delhi,9,Writ Petition,Motor Vehicles Act,,2019-10-10,2019,10,,,,448.0
+Karnataka,Hubballi,17,Motor Accident Claim,Motor Vehicles Act,Sec_367,2019-12-24,2019,12,,,,373.0
+Uttar Pradesh,Prayagraj,9,Civil Suit,IPC,Sec_78,2019-12-10,2019,12,,,,387.0
+Maharashtra,Mumbai,20,Criminal Case,Negotiable Instruments Act,,2019-11-28,2019,11,,,,399.0
+Uttar Pradesh,Kanpur,16,Civil Suit,Hindu Marriage Act,Sec_259,2019-10-13,2019,10,,,,445.0
+Uttar Pradesh,Lucknow,11,Civil Suit,IPC,Sec_428,2019-12-15,2019,12,,,,382.0
+Karnataka,Mangaluru,14,Motor Accident Claim,Motor Vehicles Act,Sec_50,2019-07-06,2019,7,,,,544.0
+Maharashtra,Thane,4,Writ Petition,Motor Vehicles Act,Sec_281,2019-01-22,2019,1,,,,709.0
+Uttar Pradesh,Agra,16,Writ Petition,Negotiable Instruments Act,Sec_406,2019-11-09,2019,11,,,,418.0
+Uttar Pradesh,Agra,13,Civil Suit,Motor Vehicles Act,Sec_342,2019-09-25,2019,9,,,,463.0
+Delhi,South Delhi,3,Criminal Case,Motor Vehicles Act,Sec_349,2019-08-08,2019,8,,,,511.0
+Uttar Pradesh,Lucknow,5,Family Dispute,Hindu Marriage Act,Sec_470,2019-02-20,2019,2,,,,680.0
+Delhi,Central Delhi,17,Civil Suit,Hindu Marriage Act,Sec_454,2019-05-30,2019,5,,,,581.0
+Maharashtra,Nashik,16,Writ Petition,Negotiable Instruments Act,Sec_445,2019-06-22,2019,6,,,,558.0
+Maharashtra,Thane,19,Writ Petition,IPC,,2019-05-10,2019,5,,,,601.0
+Maharashtra,Nagpur,20,Criminal Case,IPC,Sec_111,2019-08-17,2019,8,,,,502.0
+Karnataka,Belagavi,2,Criminal Case,Hindu Marriage Act,Sec_119,2019-09-30,2019,9,,,,458.0
+Delhi,South Delhi,14,Family Dispute,Negotiable Instruments Act,Sec_321,2019-09-22,2019,9,,,,466.0
+Karnataka,Hubballi,13,Writ Petition,,Sec_244,2019-08-18,2019,8,,,,501.0
+Maharashtra,Mumbai,5,Family Dispute,IPC,Sec_179,2019-07-27,2019,7,,,,523.0
+Delhi,Central Delhi,20,Civil Suit,Negotiable Instruments Act,Sec_288,2019-05-15,2019,5,,,,596.0
+Delhi,East Delhi,8,Motor Accident Claim,Negotiable Instruments Act,Sec_463,2019-03-15,2019,3,,,,657.0
+Delhi,South Delhi,1,Civil Suit,Hindu Marriage Act,Sec_126,2019-01-25,2019,1,,,,706.0
+Maharashtra,Mumbai,3,Motor Accident Claim,Hindu Marriage Act,Sec_370,2019-12-09,2019,12,,,,388.0
+Maharashtra,Nagpur,16,Writ Petition,Negotiable Instruments Act,Sec_369,2019-01-29,2019,1,,,,702.0
+Karnataka,Mangaluru,18,Criminal Case,Motor Vehicles Act,Sec_228,2019-05-24,2019,5,,,,587.0
+Maharashtra,Pune,14,Motor Accident Claim,Negotiable Instruments Act,Sec_123,2019-12-06,2019,12,,,,391.0
+Maharashtra,Pune,13,Motor Accident Claim,Hindu Marriage Act,Sec_272,2019-12-08,2019,12,,,,389.0
+Karnataka,Bengaluru Urban,2,Civil Suit,Hindu Marriage Act,Sec_271,2019-05-13,2019,5,,,,598.0
+Uttar Pradesh,Agra,15,Civil Suit,Hindu Marriage Act,Sec_470,2019-02-27,2019,2,,,,673.0
+Maharashtra,Thane,1,Writ Petition,Negotiable Instruments Act,,2019-10-13,2019,10,,,,445.0
+Uttar Pradesh,Agra,5,Criminal Case,Negotiable Instruments Act,Sec_381,2019-10-13,2019,10,,,,445.0
+Delhi,North Delhi,7,Writ Petition,IPC,Sec_55,2019-10-28,2019,10,,,,430.0
+Maharashtra,Nagpur,20,Motor Accident Claim,Negotiable Instruments Act,Sec_477,2019-08-22,2019,8,,,,497.0
+Karnataka,Belagavi,20,Writ Petition,Motor Vehicles Act,Sec_139,2019-01-23,2019,1,,,,708.0
+Uttar Pradesh,Varanasi,7,Civil Suit,Negotiable Instruments Act,Sec_3,2019-03-02,2019,3,,,,670.0
+Delhi,East Delhi,3,Writ Petition,Negotiable Instruments Act,Sec_228,2019-04-02,2019,4,,,,639.0
+Uttar Pradesh,Lucknow,4,Writ Petition,Negotiable Instruments Act,,2019-08-27,2019,8,,,,492.0
+Maharashtra,Nashik,6,Civil Suit,IPC,Sec_182,2019-09-15,2019,9,,,,473.0
+Uttar Pradesh,Agra,16,Family Dispute,Motor Vehicles Act,Sec_192,2019-09-07,2019,9,,,,481.0
+Karnataka,Mysuru,20,Motor Accident Claim,Negotiable Instruments Act,Sec_387,2019-08-27,2019,8,,,,492.0
+Delhi,South Delhi,14,Civil Suit,Hindu Marriage Act,Sec_154,2019-03-28,2019,3,,,,644.0
+Maharashtra,Mumbai,1,Civil Suit,Hindu Marriage Act,Sec_38,2019-03-18,2019,3,,,,654.0
+Karnataka,Hubballi,13,Writ Petition,Motor Vehicles Act,Sec_108,2019-01-20,2019,1,,,,711.0
+Uttar Pradesh,Varanasi,4,Writ Petition,Hindu Marriage Act,Sec_25,2019-02-14,2019,2,,,,686.0
+Uttar Pradesh,Kanpur,1,Civil Suit,IPC,Sec_463,2019-08-16,2019,8,,,,503.0
+Karnataka,Mysuru,13,Motor Accident Claim,IPC,Sec_264,2019-04-04,2019,4,,,,637.0
+Maharashtra,Mumbai,5,Motor Accident Claim,Motor Vehicles Act,Sec_199,2019-07-04,2019,7,,,,546.0
+Maharashtra,Nashik,11,Criminal Case,Hindu Marriage Act,,2019-12-20,2019,12,,,,377.0
+Karnataka,Mysuru,20,Civil Suit,Motor Vehicles Act,Sec_481,2019-11-28,2019,11,,,,399.0
+Maharashtra,Mumbai,14,Civil Suit,Motor Vehicles Act,Sec_160,2019-09-05,2019,9,,,,483.0
+Delhi,East Delhi,5,Writ Petition,Motor Vehicles Act,Sec_399,2019-04-07,2019,4,,,,634.0
+Delhi,East Delhi,5,Motor Accident Claim,Motor Vehicles Act,,2019-10-04,2019,10,,,,454.0
+Uttar Pradesh,Lucknow,19,Motor Accident Claim,Motor Vehicles Act,,2019-04-27,2019,4,,,,614.0
+Delhi,Central Delhi,11,Motor Accident Claim,Negotiable Instruments Act,Sec_200,2019-05-07,2019,5,,,,604.0
+Uttar Pradesh,Varanasi,20,Writ Petition,Motor Vehicles Act,Sec_143,2019-09-01,2019,9,,,,487.0
+Maharashtra,Thane,14,Criminal Case,IPC,Sec_353,2019-04-30,2019,4,,,,611.0
+Maharashtra,Nagpur,10,Family Dispute,IPC,Sec_326,2019-04-25,2019,4,,,,616.0
+Maharashtra,Mumbai,7,Criminal Case,Hindu Marriage Act,Sec_80,2019-02-02,2019,2,,,,698.0
+Karnataka,Mysuru,18,Family Dispute,Motor Vehicles Act,Sec_363,2019-10-08,2019,10,,,,450.0
+Karnataka,Hubballi,15,Criminal Case,Hindu Marriage Act,Sec_231,2019-07-29,2019,7,,,,521.0
+Uttar Pradesh,Kanpur,11,Criminal Case,IPC,Sec_160,2019-06-16,2019,6,,,,564.0
+Uttar Pradesh,Kanpur,1,Civil Suit,IPC,Sec_132,2019-06-25,2019,6,,,,555.0
+Maharashtra,Thane,1,Motor Accident Claim,Negotiable Instruments Act,Sec_31,2019-10-10,2019,10,,,,448.0
+Maharashtra,Pune,19,Writ Petition,Motor Vehicles Act,Sec_381,2019-04-01,2019,4,,,,640.0
+Karnataka,Belagavi,12,Writ Petition,Hindu Marriage Act,Sec_234,2019-06-25,2019,6,,,,555.0
+Uttar Pradesh,Prayagraj,5,Civil Suit,,Sec_433,2019-09-12,2019,9,,,,476.0
+Karnataka,Mangaluru,18,Family Dispute,Motor Vehicles Act,Sec_270,2019-11-29,2019,11,,,,398.0
+Karnataka,Mysuru,9,Family Dispute,Negotiable Instruments Act,,2019-12-24,2019,12,,,,373.0
+Maharashtra,Pune,3,Civil Suit,Negotiable Instruments Act,Sec_418,2019-02-03,2019,2,,,,697.0
+Karnataka,Hubballi,12,Family Dispute,Negotiable Instruments Act,Sec_2,2019-05-18,2019,5,,,,593.0
+Delhi,South Delhi,13,Family Dispute,Hindu Marriage Act,Sec_388,2019-07-19,2019,7,,,,531.0
+Maharashtra,Nagpur,15,Writ Petition,Motor Vehicles Act,Sec_62,2019-10-11,2019,10,,,,447.0
+Maharashtra,Nashik,4,Writ Petition,Motor Vehicles Act,Sec_287,2019-06-07,2019,6,,,,573.0
+Delhi,Central Delhi,18,Civil Suit,IPC,Sec_264,2019-07-03,2019,7,,,,547.0
+Uttar Pradesh,Lucknow,20,Civil Suit,Negotiable Instruments Act,Sec_329,2019-06-21,2019,6,,,,559.0
+Maharashtra,Pune,14,Criminal Case,Negotiable Instruments Act,Sec_25,2019-12-28,2019,12,,,,369.0
+Karnataka,Mangaluru,20,Motor Accident Claim,Hindu Marriage Act,Sec_189,2019-10-29,2019,10,,,,429.0
+Uttar Pradesh,Varanasi,14,Writ Petition,Negotiable Instruments Act,Sec_415,2019-12-15,2019,12,,,,382.0
+Delhi,South Delhi,1,Motor Accident Claim,IPC,Sec_341,2019-03-15,2019,3,,,,657.0
+Karnataka,Belagavi,9,Motor Accident Claim,Hindu Marriage Act,Sec_377,2019-04-06,2019,4,,,,635.0
+Maharashtra,Mumbai,10,Motor Accident Claim,IPC,Sec_202,2019-03-23,2019,3,,,,649.0
+Uttar Pradesh,Lucknow,20,Motor Accident Claim,Negotiable Instruments Act,Sec_207,2019-09-09,2019,9,,,,479.0
+Maharashtra,Thane,9,Criminal Case,Hindu Marriage Act,Sec_209,2019-05-15,2019,5,,,,596.0
+Uttar Pradesh,Lucknow,14,Family Dispute,Motor Vehicles Act,Sec_106,2019-08-10,2019,8,,,,509.0
+Maharashtra,Mumbai,11,Civil Suit,IPC,Sec_142,2019-04-23,2019,4,,,,618.0
+Delhi,Central Delhi,11,Criminal Case,Motor Vehicles Act,Sec_199,2019-03-29,2019,3,,,,643.0
+Uttar Pradesh,Lucknow,17,Family Dispute,Motor Vehicles Act,Sec_107,2019-04-14,2019,4,,,,627.0
+Maharashtra,Mumbai,12,Motor Accident Claim,Motor Vehicles Act,Sec_54,2019-04-10,2019,4,,,,631.0
+Uttar Pradesh,Lucknow,15,Family Dispute,Negotiable Instruments Act,Sec_434,2019-10-18,2019,10,,,,440.0
+Uttar Pradesh,Prayagraj,20,Family Dispute,Motor Vehicles Act,Sec_72,2019-09-08,2019,9,,,,480.0
+Karnataka,Mangaluru,5,Writ Petition,Motor Vehicles Act,Sec_101,2019-10-17,2019,10,,,,441.0
+Delhi,South Delhi,4,Family Dispute,Hindu Marriage Act,Sec_68,2019-03-02,2019,3,,,,670.0
+Karnataka,Hubballi,2,Motor Accident Claim,Hindu Marriage Act,Sec_123,2019-10-31,2019,10,,,,427.0
+Uttar Pradesh,Agra,5,Writ Petition,Motor Vehicles Act,Sec_3,2019-02-03,2019,2,,,,697.0
+Delhi,New Delhi,6,Writ Petition,,Sec_68,2019-12-26,2019,12,,,,371.0
+Delhi,North Delhi,10,Family Dispute,Negotiable Instruments Act,Sec_162,2019-08-16,2019,8,,,,503.0
+Delhi,North Delhi,1,Motor Accident Claim,Negotiable Instruments Act,Sec_302,2019-02-13,2019,2,,,,687.0
+Uttar Pradesh,Varanasi,20,Writ Petition,Hindu Marriage Act,Sec_338,2019-04-28,2019,4,,,,613.0
+Maharashtra,Nagpur,8,Criminal Case,Motor Vehicles Act,,2019-01-22,2019,1,,,,709.0
+Uttar Pradesh,Prayagraj,12,Civil Suit,Hindu Marriage Act,Sec_126,2019-06-12,2019,6,,,,568.0
+Maharashtra,Nagpur,10,Civil Suit,,Sec_383,2019-01-24,2019,1,,,,707.0
+Uttar Pradesh,Varanasi,18,Criminal Case,IPC,Sec_420,2019-05-06,2019,5,,,,605.0
+Maharashtra,Nashik,17,Family Dispute,Negotiable Instruments Act,Sec_253,2019-02-09,2019,2,,,,691.0
+Delhi,North Delhi,20,Motor Accident Claim,IPC,Sec_34,2019-10-04,2019,10,,,,454.0
+Uttar Pradesh,Lucknow,16,Criminal Case,Motor Vehicles Act,Sec_250,2019-08-15,2019,8,,,,504.0
+Karnataka,Belagavi,13,Family Dispute,Motor Vehicles Act,Sec_46,2019-04-13,2019,4,,,,628.0
+Karnataka,Mysuru,15,Writ Petition,IPC,Sec_132,2019-05-18,2019,5,,,,593.0
+Delhi,New Delhi,4,Civil Suit,Motor Vehicles Act,Sec_100,2019-02-23,2019,2,,,,677.0
+Maharashtra,Thane,3,Criminal Case,IPC,Sec_308,2019-03-25,2019,3,,,,647.0
+Uttar Pradesh,Varanasi,9,Criminal Case,Negotiable Instruments Act,Sec_63,2019-01-20,2019,1,,,,711.0
+Delhi,North Delhi,13,Family Dispute,,Sec_172,2019-11-29,2019,11,,,,398.0
+Delhi,East Delhi,15,Civil Suit,IPC,Sec_452,2019-12-07,2019,12,,,,390.0
+Karnataka,Bengaluru Urban,6,Writ Petition,IPC,Sec_160,2019-10-18,2019,10,,,,440.0
+Karnataka,Hubballi,14,Writ Petition,Negotiable Instruments Act,Sec_159,2019-07-07,2019,7,,,,543.0
+Uttar Pradesh,Agra,4,Motor Accident Claim,Motor Vehicles Act,Sec_198,2019-08-03,2019,8,,,,516.0
+Uttar Pradesh,Agra,4,Criminal Case,Motor Vehicles Act,Sec_75,2019-02-05,2019,2,,,,695.0
+Karnataka,Hubballi,10,Motor Accident Claim,IPC,,2019-10-19,2019,10,,,,439.0
+Karnataka,Bengaluru Urban,13,Writ Petition,Motor Vehicles Act,Sec_453,2019-11-03,2019,11,,,,424.0
+Maharashtra,Thane,16,Motor Accident Claim,IPC,Sec_493,2019-11-12,2019,11,,,,415.0
+Maharashtra,Thane,3,Criminal Case,Motor Vehicles Act,Sec_74,2019-04-22,2019,4,,,,619.0
+Maharashtra,Nashik,10,Civil Suit,Motor Vehicles Act,Sec_144,2019-02-23,2019,2,,,,677.0
+Maharashtra,Thane,6,Civil Suit,Hindu Marriage Act,Sec_417,2019-05-29,2019,5,,,,582.0
+Uttar Pradesh,Lucknow,15,Civil Suit,Hindu Marriage Act,Sec_32,2019-06-07,2019,6,,,,573.0
+Uttar Pradesh,Kanpur,14,Criminal Case,Negotiable Instruments Act,Sec_358,2019-09-04,2019,9,,,,484.0
+Maharashtra,Pune,5,Criminal Case,Motor Vehicles Act,Sec_87,2019-08-03,2019,8,,,,516.0
+Delhi,North Delhi,7,Motor Accident Claim,Negotiable Instruments Act,Sec_51,2019-02-15,2019,2,,,,685.0
+Uttar Pradesh,Kanpur,17,Civil Suit,Hindu Marriage Act,Sec_54,2019-03-05,2019,3,,,,667.0
+Uttar Pradesh,Agra,10,Motor Accident Claim,IPC,Sec_477,2019-08-21,2019,8,,,,498.0
+Delhi,South Delhi,12,Writ Petition,IPC,Sec_282,2019-05-01,2019,5,,,,610.0
+Karnataka,Belagavi,15,Family Dispute,IPC,Sec_326,2019-09-09,2019,9,,,,479.0
+Karnataka,Hubballi,18,Motor Accident Claim,IPC,Sec_468,2019-08-12,2019,8,,,,507.0
+Delhi,East Delhi,14,Writ Petition,,Sec_32,2019-11-12,2019,11,,,,415.0
+Delhi,New Delhi,5,Motor Accident Claim,Hindu Marriage Act,Sec_483,2019-09-19,2019,9,,,,469.0
+Uttar Pradesh,Prayagraj,6,Writ Petition,IPC,Sec_205,2019-03-20,2019,3,,,,652.0
+Uttar Pradesh,Prayagraj,1,Motor Accident Claim,Motor Vehicles Act,Sec_198,2019-03-22,2019,3,,,,650.0
+Maharashtra,Pune,2,Criminal Case,Hindu Marriage Act,Sec_312,2019-11-11,2019,11,,,,416.0
+Maharashtra,Nashik,4,Civil Suit,Motor Vehicles Act,Sec_5,2019-12-14,2019,12,,,,383.0
+Maharashtra,Nagpur,10,Criminal Case,,Sec_270,2019-06-14,2019,6,,,,566.0
+Uttar Pradesh,Kanpur,3,Motor Accident Claim,Motor Vehicles Act,Sec_408,2019-10-10,2019,10,,,,448.0
+Uttar Pradesh,Varanasi,14,Motor Accident Claim,IPC,Sec_174,2019-10-05,2019,10,,,,453.0
+Karnataka,Belagavi,2,Writ Petition,IPC,Sec_309,2019-06-03,2019,6,,,,577.0
+Maharashtra,Nagpur,15,Motor Accident Claim,Hindu Marriage Act,Sec_71,2019-04-02,2019,4,,,,639.0
+Uttar Pradesh,Varanasi,14,Motor Accident Claim,Hindu Marriage Act,Sec_24,2019-02-08,2019,2,,,,692.0
+Karnataka,Belagavi,8,Writ Petition,IPC,Sec_176,2019-11-04,2019,11,,,,423.0
+Uttar Pradesh,Agra,14,Family Dispute,Hindu Marriage Act,Sec_367,2019-07-11,2019,7,,,,539.0
+Delhi,East Delhi,18,Writ Petition,Motor Vehicles Act,Sec_355,2019-06-03,2019,6,,,,577.0
+Delhi,South Delhi,5,Motor Accident Claim,Hindu Marriage Act,Sec_46,2019-09-11,2019,9,,,,477.0
+Delhi,New Delhi,6,Criminal Case,Hindu Marriage Act,Sec_138,2019-01-24,2019,1,,,,707.0
+Delhi,New Delhi,11,Criminal Case,Negotiable Instruments Act,Sec_211,2019-10-11,2019,10,,,,447.0
+Uttar Pradesh,Varanasi,14,Writ Petition,Negotiable Instruments Act,Sec_302,2019-09-11,2019,9,,,,477.0
+Karnataka,Hubballi,9,Writ Petition,Negotiable Instruments Act,Sec_221,2019-10-18,2019,10,,,,440.0
+Karnataka,Hubballi,6,Motor Accident Claim,Hindu Marriage Act,,2019-02-04,2019,2,,,,696.0
+Maharashtra,Thane,12,Criminal Case,IPC,Sec_222,2019-09-04,2019,9,,,,484.0
+Delhi,Central Delhi,9,Motor Accident Claim,IPC,Sec_340,2019-09-14,2019,9,,,,474.0
+Uttar Pradesh,Lucknow,11,Writ Petition,IPC,,2019-11-22,2019,11,,,,405.0
+Maharashtra,Pune,15,Family Dispute,Hindu Marriage Act,Sec_122,2019-01-29,2019,1,,,,702.0
+Maharashtra,Nagpur,5,Criminal Case,IPC,Sec_340,2019-06-09,2019,6,,,,571.0
+Uttar Pradesh,Varanasi,13,Criminal Case,Motor Vehicles Act,Sec_225,2019-04-30,2019,4,,,,611.0
+Karnataka,Belagavi,10,Criminal Case,Motor Vehicles Act,Sec_396,2019-11-22,2019,11,,,,405.0
+Delhi,North Delhi,2,Family Dispute,Negotiable Instruments Act,Sec_288,2019-06-28,2019,6,,,,552.0
+Delhi,South Delhi,5,Motor Accident Claim,Motor Vehicles Act,Sec_163,2019-08-31,2019,8,,,,488.0
+Uttar Pradesh,Agra,1,Motor Accident Claim,Negotiable Instruments Act,Sec_30,2019-09-26,2019,9,,,,462.0
+Maharashtra,Thane,10,Writ Petition,Hindu Marriage Act,Sec_424,2019-04-29,2019,4,,,,612.0
+Delhi,Central Delhi,18,Family Dispute,IPC,Sec_221,2019-02-13,2019,2,,,,687.0
+Delhi,East Delhi,18,Civil Suit,Negotiable Instruments Act,Sec_251,2019-05-11,2019,5,,,,600.0
+Delhi,North Delhi,19,Civil Suit,,Sec_198,2019-03-07,2019,3,,,,665.0
+Delhi,South Delhi,20,Criminal Case,Motor Vehicles Act,Sec_30,2019-06-02,2019,6,,,,578.0
+Karnataka,Bengaluru Urban,13,Criminal Case,IPC,Sec_471,2019-10-01,2019,10,,,,457.0
+Karnataka,Hubballi,17,Civil Suit,IPC,Sec_216,2019-09-02,2019,9,,,,486.0
+Uttar Pradesh,Agra,12,Family Dispute,IPC,Sec_339,2019-07-13,2019,7,,,,537.0
+Uttar Pradesh,Agra,3,Family Dispute,Negotiable Instruments Act,Sec_368,2019-07-19,2019,7,,,,531.0
+Karnataka,Mangaluru,4,Civil Suit,IPC,Sec_127,2019-04-25,2019,4,,,,616.0
+Karnataka,Belagavi,4,Civil Suit,Hindu Marriage Act,,2019-03-14,2019,3,,,,658.0
+Delhi,South Delhi,13,Civil Suit,Negotiable Instruments Act,Sec_408,2019-11-01,2019,11,,,,426.0
+Delhi,New Delhi,7,Family Dispute,Negotiable Instruments Act,Sec_338,2019-01-14,2019,1,,,,717.0
+Karnataka,Hubballi,8,Motor Accident Claim,Negotiable Instruments Act,,2019-02-14,2019,2,,,,686.0
+Delhi,North Delhi,3,Civil Suit,Motor Vehicles Act,Sec_4,2019-09-30,2019,9,,,,458.0
+Karnataka,Bengaluru Urban,17,Criminal Case,Negotiable Instruments Act,Sec_306,2019-06-28,2019,6,,,,552.0
+Delhi,New Delhi,13,Motor Accident Claim,Negotiable Instruments Act,Sec_372,2019-07-28,2019,7,,,,522.0
+Uttar Pradesh,Kanpur,2,Criminal Case,,Sec_69,2019-05-24,2019,5,,,,587.0
+Maharashtra,Mumbai,8,Civil Suit,Negotiable Instruments Act,Sec_167,2019-12-23,2019,12,,,,374.0
+Karnataka,Belagavi,5,Writ Petition,IPC,Sec_452,2019-09-06,2019,9,,,,482.0
+Delhi,Central Delhi,18,Criminal Case,Negotiable Instruments Act,Sec_154,2019-10-01,2019,10,,,,457.0
+Uttar Pradesh,Agra,2,Writ Petition,,Sec_199,2019-11-16,2019,11,,,,411.0
+Uttar Pradesh,Prayagraj,1,Motor Accident Claim,Negotiable Instruments Act,Sec_48,2019-02-10,2019,2,,,,690.0
+Karnataka,Hubballi,4,Criminal Case,Hindu Marriage Act,Sec_390,2019-10-01,2019,10,,,,457.0
+Karnataka,Mysuru,1,Writ Petition,IPC,Sec_161,2019-03-03,2019,3,,,,669.0
+Uttar Pradesh,Prayagraj,4,Criminal Case,Motor Vehicles Act,Sec_96,2019-08-29,2019,8,,,,490.0
+Maharashtra,Pune,2,Motor Accident Claim,Motor Vehicles Act,Sec_25,2019-03-30,2019,3,,,,642.0
+Delhi,East Delhi,20,Family Dispute,Motor Vehicles Act,Sec_188,2019-04-05,2019,4,,,,636.0
+Karnataka,Mysuru,8,Civil Suit,Motor Vehicles Act,Sec_189,2019-04-16,2019,4,,,,625.0
+Maharashtra,Nashik,19,Writ Petition,Hindu Marriage Act,,2019-06-01,2019,6,,,,579.0
+Uttar Pradesh,Prayagraj,5,Writ Petition,Negotiable Instruments Act,Sec_5,2019-07-26,2019,7,,,,524.0
+Delhi,South Delhi,19,Motor Accident Claim,Motor Vehicles Act,Sec_68,2019-07-09,2019,7,,,,541.0
+Uttar Pradesh,Agra,16,Civil Suit,Negotiable Instruments Act,Sec_490,2019-11-19,2019,11,,,,408.0
+Maharashtra,Nagpur,17,Criminal Case,Hindu Marriage Act,Sec_240,2019-06-27,2019,6,,,,553.0
+Karnataka,Mangaluru,14,Motor Accident Claim,Hindu Marriage Act,Sec_131,2019-08-27,2019,8,,,,492.0
+Maharashtra,Thane,14,Writ Petition,Hindu Marriage Act,Sec_460,2019-07-02,2019,7,,,,548.0
+Karnataka,Mysuru,16,Civil Suit,IPC,,2019-10-19,2019,10,,,,439.0
+Maharashtra,Nagpur,4,Civil Suit,Motor Vehicles Act,Sec_243,2019-11-17,2019,11,,,,410.0
+Delhi,Central Delhi,1,Family Dispute,IPC,,2019-01-27,2019,1,,,,704.0
+Uttar Pradesh,Varanasi,5,Civil Suit,Motor Vehicles Act,Sec_105,2019-05-30,2019,5,,,,581.0
+Delhi,East Delhi,19,Family Dispute,Hindu Marriage Act,Sec_382,2019-04-22,2019,4,,,,619.0
+Delhi,Central Delhi,9,Writ Petition,IPC,Sec_277,2019-06-05,2019,6,,,,575.0
+Delhi,Central Delhi,16,Family Dispute,Hindu Marriage Act,Sec_42,2019-06-10,2019,6,,,,570.0
+Delhi,New Delhi,13,Family Dispute,Hindu Marriage Act,,2019-05-05,2019,5,,,,606.0
+Maharashtra,Pune,2,Criminal Case,IPC,Sec_372,2019-02-18,2019,2,,,,682.0
+Delhi,Central Delhi,2,Writ Petition,Motor Vehicles Act,Sec_252,2019-07-18,2019,7,,,,532.0
+Maharashtra,Pune,8,Civil Suit,Motor Vehicles Act,Sec_167,2019-05-28,2019,5,,,,583.0
+Maharashtra,Nashik,5,Motor Accident Claim,Negotiable Instruments Act,Sec_224,2019-12-23,2019,12,,,,374.0
+Maharashtra,Mumbai,10,Criminal Case,Motor Vehicles Act,Sec_465,2019-01-13,2019,1,,,,718.0
+Delhi,New Delhi,15,Civil Suit,Hindu Marriage Act,Sec_77,2019-06-15,2019,6,,,,565.0
+Karnataka,Belagavi,5,Writ Petition,IPC,Sec_493,2019-02-06,2019,2,,,,694.0
+Delhi,New Delhi,2,Motor Accident Claim,Hindu Marriage Act,Sec_90,2019-09-16,2019,9,,,,472.0
+Maharashtra,Nagpur,2,Writ Petition,Hindu Marriage Act,Sec_463,2019-09-09,2019,9,,,,479.0
+Karnataka,Mysuru,3,Civil Suit,Motor Vehicles Act,Sec_96,2019-05-13,2019,5,,,,598.0
+Maharashtra,Nashik,15,Criminal Case,Motor Vehicles Act,Sec_356,2019-02-12,2019,2,,,,688.0
+Karnataka,Hubballi,7,Family Dispute,Motor Vehicles Act,Sec_334,2019-09-27,2019,9,,,,461.0
+Karnataka,Mangaluru,17,Writ Petition,Negotiable Instruments Act,Sec_141,2019-06-06,2019,6,,,,574.0
+Uttar Pradesh,Kanpur,7,Writ Petition,,Sec_82,2019-05-05,2019,5,,,,606.0
+Uttar Pradesh,Lucknow,3,Civil Suit,Negotiable Instruments Act,,2019-12-12,2019,12,,,,385.0
+Maharashtra,Thane,19,Family Dispute,Negotiable Instruments Act,Sec_420,2019-07-15,2019,7,,,,535.0
+Uttar Pradesh,Kanpur,15,Writ Petition,Motor Vehicles Act,Sec_118,2019-12-01,2019,12,,,,396.0
+Uttar Pradesh,Lucknow,6,Family Dispute,Negotiable Instruments Act,Sec_436,2019-11-07,2019,11,,,,420.0
+Delhi,South Delhi,9,Motor Accident Claim,Motor Vehicles Act,Sec_158,2019-11-06,2019,11,,,,421.0
+Maharashtra,Nagpur,17,Civil Suit,IPC,Sec_246,2019-02-21,2019,2,,,,679.0
+Karnataka,Mysuru,7,Civil Suit,IPC,Sec_489,2019-08-14,2019,8,,,,505.0
+Uttar Pradesh,Varanasi,3,Family Dispute,Negotiable Instruments Act,,2019-08-12,2019,8,,,,507.0
+Maharashtra,Nashik,5,Motor Accident Claim,Motor Vehicles Act,Sec_453,2019-12-30,2019,12,,,,367.0
+Maharashtra,Thane,12,Criminal Case,Hindu Marriage Act,Sec_406,2019-07-15,2019,7,,,,535.0
+Uttar Pradesh,Agra,19,Civil Suit,Hindu Marriage Act,Sec_457,2019-06-08,2019,6,,,,572.0
+Maharashtra,Nashik,20,Family Dispute,Hindu Marriage Act,Sec_418,2019-05-24,2019,5,,,,587.0
+Delhi,North Delhi,19,Civil Suit,Motor Vehicles Act,Sec_329,2019-03-05,2019,3,,,,667.0
+Maharashtra,Nagpur,7,Civil Suit,Negotiable Instruments Act,Sec_386,2019-09-16,2019,9,,,,472.0
+Maharashtra,Mumbai,10,Motor Accident Claim,Hindu Marriage Act,Sec_281,2019-07-16,2019,7,,,,534.0
+Delhi,North Delhi,4,Criminal Case,Negotiable Instruments Act,Sec_160,2019-03-18,2019,3,,,,654.0
+Karnataka,Hubballi,19,Writ Petition,Motor Vehicles Act,Sec_166,2019-10-09,2019,10,,,,449.0
+Karnataka,Belagavi,4,Motor Accident Claim,Hindu Marriage Act,Sec_335,2019-11-16,2019,11,,,,411.0
+Maharashtra,Mumbai,8,Civil Suit,Negotiable Instruments Act,Sec_177,2019-11-26,2019,11,,,,401.0
+Uttar Pradesh,Varanasi,15,Family Dispute,Motor Vehicles Act,Sec_202,2019-08-16,2019,8,,,,503.0
+Uttar Pradesh,Prayagraj,4,Criminal Case,Motor Vehicles Act,Sec_347,2019-03-09,2019,3,,,,663.0
+Maharashtra,Nagpur,16,Motor Accident Claim,Motor Vehicles Act,Sec_397,2019-05-01,2019,5,,,,610.0
+Uttar Pradesh,Prayagraj,4,Motor Accident Claim,Hindu Marriage Act,Sec_448,2019-08-31,2019,8,,,,488.0
+Maharashtra,Nagpur,18,Criminal Case,Hindu Marriage Act,,2019-10-08,2019,10,,,,450.0
+Uttar Pradesh,Varanasi,8,Civil Suit,IPC,Sec_184,2019-10-26,2019,10,,,,432.0
+Delhi,New Delhi,18,Writ Petition,Negotiable Instruments Act,Sec_317,2019-12-23,2019,12,,,,374.0
+Maharashtra,Pune,1,Criminal Case,Hindu Marriage Act,Sec_368,2019-10-13,2019,10,,,,445.0
+Delhi,South Delhi,18,Motor Accident Claim,IPC,Sec_458,2019-04-19,2019,4,,,,622.0
+Uttar Pradesh,Prayagraj,3,Family Dispute,Hindu Marriage Act,Sec_75,2019-11-21,2019,11,,,,406.0
+Delhi,North Delhi,9,Writ Petition,IPC,Sec_448,2019-03-27,2019,3,,,,645.0
+Maharashtra,Nashik,1,Writ Petition,Negotiable Instruments Act,Sec_82,2019-03-02,2019,3,,,,670.0
+Uttar Pradesh,Lucknow,20,Criminal Case,Hindu Marriage Act,Sec_441,2019-03-15,2019,3,,,,657.0
+Delhi,East Delhi,20,Motor Accident Claim,Motor Vehicles Act,Sec_352,2019-05-22,2019,5,,,,589.0
+Delhi,North Delhi,10,Family Dispute,Motor Vehicles Act,Sec_457,2019-11-21,2019,11,,,,406.0
+Maharashtra,Pune,9,Civil Suit,Motor Vehicles Act,Sec_461,2019-06-14,2019,6,,,,566.0
+Karnataka,Belagavi,9,Criminal Case,Negotiable Instruments Act,Sec_16,2019-01-25,2019,1,,,,706.0
+Maharashtra,Nagpur,9,Motor Accident Claim,Negotiable Instruments Act,Sec_191,2019-05-27,2019,5,,,,584.0
+Maharashtra,Nashik,13,Family Dispute,IPC,Sec_227,2019-04-29,2019,4,,,,612.0
+Karnataka,Bengaluru Urban,7,Motor Accident Claim,Negotiable Instruments Act,Sec_331,2019-10-06,2019,10,,,,452.0
+Delhi,North Delhi,16,Motor Accident Claim,Motor Vehicles Act,Sec_398,2019-12-26,2019,12,,,,371.0
+Karnataka,Belagavi,16,Family Dispute,Motor Vehicles Act,Sec_108,2019-07-16,2019,7,,,,534.0
+Delhi,South Delhi,4,Family Dispute,Motor Vehicles Act,Sec_95,2019-05-20,2019,5,,,,591.0
+Uttar Pradesh,Kanpur,12,Criminal Case,Motor Vehicles Act,Sec_53,2019-07-25,2019,7,,,,525.0
+Uttar Pradesh,Kanpur,13,Criminal Case,Motor Vehicles Act,Sec_390,2019-09-11,2019,9,,,,477.0
+Maharashtra,Mumbai,10,Motor Accident Claim,IPC,Sec_433,2019-09-04,2019,9,,,,484.0
+Delhi,South Delhi,11,Family Dispute,Negotiable Instruments Act,Sec_165,2019-10-07,2019,10,,,,451.0
+Karnataka,Bengaluru Urban,2,Motor Accident Claim,Negotiable Instruments Act,Sec_67,2019-04-02,2019,4,,,,639.0
+Karnataka,Hubballi,2,Criminal Case,Hindu Marriage Act,Sec_382,2019-09-16,2019,9,,,,472.0
+Karnataka,Mangaluru,4,Criminal Case,Hindu Marriage Act,Sec_54,2019-08-04,2019,8,,,,515.0
+Uttar Pradesh,Kanpur,17,Motor Accident Claim,,Sec_129,2019-11-22,2019,11,,,,405.0
+Karnataka,Mangaluru,13,Motor Accident Claim,,Sec_329,2019-08-09,2019,8,,,,510.0
+Karnataka,Hubballi,8,Family Dispute,Hindu Marriage Act,Sec_156,2019-11-21,2019,11,,,,406.0
+Maharashtra,Nashik,19,Criminal Case,Negotiable Instruments Act,,2019-11-04,2019,11,,,,423.0
+Delhi,Central Delhi,9,Family Dispute,IPC,Sec_179,2019-05-02,2019,5,,,,609.0
+Karnataka,Belagavi,6,Writ Petition,Motor Vehicles Act,Sec_421,2019-05-13,2019,5,,,,598.0
+Karnataka,Bengaluru Urban,16,Writ Petition,Motor Vehicles Act,Sec_473,2019-02-21,2019,2,,,,679.0
+Delhi,Central Delhi,6,Criminal Case,Negotiable Instruments Act,Sec_358,2019-03-12,2019,3,,,,660.0
+Delhi,New Delhi,6,Civil Suit,IPC,Sec_137,2019-03-04,2019,3,,,,668.0
+Maharashtra,Nashik,11,Writ Petition,Motor Vehicles Act,Sec_20,2019-03-22,2019,3,,,,650.0
+Maharashtra,Thane,14,Family Dispute,Hindu Marriage Act,,2019-06-05,2019,6,,,,575.0
+Karnataka,Hubballi,2,Criminal Case,Motor Vehicles Act,Sec_460,2019-09-30,2019,9,,,,458.0
+Delhi,South Delhi,9,Criminal Case,Hindu Marriage Act,Sec_403,2019-12-18,2019,12,,,,379.0
+Karnataka,Mysuru,13,Family Dispute,IPC,Sec_143,2019-12-09,2019,12,,,,388.0
+Maharashtra,Pune,19,Criminal Case,Negotiable Instruments Act,,2019-02-28,2019,2,,,,672.0
+Karnataka,Mysuru,8,Civil Suit,Hindu Marriage Act,Sec_499,2019-05-22,2019,5,,,,589.0
+Delhi,East Delhi,18,Criminal Case,Motor Vehicles Act,Sec_260,2019-07-03,2019,7,,,,547.0
+Delhi,New Delhi,12,Civil Suit,Motor Vehicles Act,,2019-03-07,2019,3,,,,665.0
+Karnataka,Mysuru,7,Writ Petition,Hindu Marriage Act,Sec_388,2019-12-15,2019,12,,,,382.0
+Karnataka,Bengaluru Urban,8,Writ Petition,IPC,,2019-11-10,2019,11,,,,417.0
+Delhi,North Delhi,8,Civil Suit,Motor Vehicles Act,Sec_60,2019-02-01,2019,2,,,,699.0
+Karnataka,Hubballi,2,Criminal Case,Hindu Marriage Act,Sec_242,2019-06-14,2019,6,,,,566.0
+Maharashtra,Nagpur,20,Motor Accident Claim,Hindu Marriage Act,Sec_375,2019-08-22,2019,8,,,,497.0
+Uttar Pradesh,Agra,4,Criminal Case,Motor Vehicles Act,Sec_128,2019-01-12,2019,1,,,,719.0
+Karnataka,Mangaluru,16,Criminal Case,Motor Vehicles Act,Sec_48,2019-03-25,2019,3,,,,647.0
+Maharashtra,Nagpur,2,Motor Accident Claim,Negotiable Instruments Act,Sec_292,2019-02-17,2019,2,,,,683.0
+Maharashtra,Pune,4,Motor Accident Claim,Hindu Marriage Act,Sec_113,2019-08-22,2019,8,,,,497.0
+Maharashtra,Nashik,20,Motor Accident Claim,Motor Vehicles Act,,2019-06-18,2019,6,,,,562.0
+Karnataka,Mangaluru,8,Criminal Case,Negotiable Instruments Act,Sec_394,2019-07-25,2019,7,,,,525.0
+Maharashtra,Mumbai,7,Civil Suit,Motor Vehicles Act,Sec_113,2019-04-19,2019,4,,,,622.0
+Delhi,South Delhi,4,Writ Petition,Motor Vehicles Act,Sec_63,2019-10-29,2019,10,,,,429.0
+Karnataka,Mysuru,11,Civil Suit,Negotiable Instruments Act,Sec_397,2019-04-14,2019,4,,,,627.0
+Uttar Pradesh,Kanpur,11,Motor Accident Claim,Negotiable Instruments Act,Sec_464,2019-02-13,2019,2,,,,687.0
+Maharashtra,Nagpur,14,Civil Suit,Negotiable Instruments Act,Sec_295,2019-06-06,2019,6,,,,574.0
+Maharashtra,Mumbai,3,Criminal Case,IPC,Sec_369,2019-11-10,2019,11,,,,417.0
+Maharashtra,Pune,3,Writ Petition,Motor Vehicles Act,Sec_440,2019-07-10,2019,7,,,,540.0
+Uttar Pradesh,Prayagraj,10,Family Dispute,Motor Vehicles Act,Sec_53,2019-02-27,2019,2,,,,673.0
+Uttar Pradesh,Prayagraj,18,Family Dispute,Motor Vehicles Act,Sec_286,2019-09-30,2019,9,,,,458.0
+Uttar Pradesh,Agra,12,Motor Accident Claim,Hindu Marriage Act,Sec_390,2019-07-02,2019,7,,,,548.0
+Delhi,Central Delhi,4,Motor Accident Claim,IPC,Sec_222,2019-08-07,2019,8,,,,512.0
+Maharashtra,Pune,8,Criminal Case,Negotiable Instruments Act,Sec_471,2019-06-01,2019,6,,,,579.0
+Maharashtra,Mumbai,15,Family Dispute,IPC,Sec_22,2019-10-12,2019,10,,,,446.0
+Uttar Pradesh,Varanasi,19,Civil Suit,Negotiable Instruments Act,Sec_73,2019-07-10,2019,7,,,,540.0
+Karnataka,Hubballi,17,Family Dispute,IPC,Sec_337,2019-01-13,2019,1,,,,718.0
+Uttar Pradesh,Lucknow,13,Family Dispute,Motor Vehicles Act,Sec_353,2019-04-04,2019,4,,,,637.0
+Maharashtra,Thane,15,Writ Petition,Negotiable Instruments Act,Sec_295,2019-08-26,2019,8,,,,493.0
+Karnataka,Hubballi,8,Civil Suit,Hindu Marriage Act,Sec_140,2019-06-25,2019,6,,,,555.0
+Delhi,South Delhi,10,Civil Suit,IPC,Sec_436,2019-02-08,2019,2,,,,692.0
+Karnataka,Belagavi,18,Civil Suit,Negotiable Instruments Act,Sec_171,2019-09-30,2019,9,,,,458.0
+Maharashtra,Thane,14,Civil Suit,Hindu Marriage Act,,2019-06-23,2019,6,,,,557.0
+Delhi,South Delhi,12,Motor Accident Claim,Negotiable Instruments Act,,2019-01-19,2019,1,,,,712.0
+Delhi,Central Delhi,12,Family Dispute,IPC,Sec_464,2019-11-14,2019,11,,,,413.0
+Maharashtra,Mumbai,19,Civil Suit,,Sec_128,2019-04-19,2019,4,,,,622.0
+Karnataka,Bengaluru Urban,11,Family Dispute,Motor Vehicles Act,Sec_471,2019-09-13,2019,9,,,,475.0
+Karnataka,Mysuru,3,Motor Accident Claim,IPC,Sec_11,2019-09-06,2019,9,,,,482.0
+Delhi,Central Delhi,14,Civil Suit,Motor Vehicles Act,Sec_110,2019-12-08,2019,12,,,,389.0
+Uttar Pradesh,Lucknow,1,Criminal Case,Negotiable Instruments Act,Sec_268,2019-10-28,2019,10,,,,430.0
+Uttar Pradesh,Agra,9,Family Dispute,Motor Vehicles Act,Sec_66,2019-11-28,2019,11,,,,399.0
+Karnataka,Hubballi,8,Criminal Case,Negotiable Instruments Act,Sec_271,2019-10-18,2019,10,,,,440.0
+Karnataka,Bengaluru Urban,3,Civil Suit,Hindu Marriage Act,Sec_18,2019-08-29,2019,8,,,,490.0
+Uttar Pradesh,Agra,1,Civil Suit,Hindu Marriage Act,Sec_462,2019-12-15,2019,12,,,,382.0
+Uttar Pradesh,Varanasi,15,Motor Accident Claim,Hindu Marriage Act,Sec_303,2019-10-30,2019,10,,,,428.0
+Delhi,East Delhi,7,Civil Suit,Hindu Marriage Act,Sec_372,2019-02-08,2019,2,,,,692.0
+Maharashtra,Thane,15,Criminal Case,Hindu Marriage Act,Sec_270,2019-03-18,2019,3,,,,654.0
+Karnataka,Belagavi,15,Writ Petition,,Sec_355,2019-12-11,2019,12,,,,386.0
+Uttar Pradesh,Lucknow,20,Family Dispute,IPC,,2019-07-14,2019,7,,,,536.0
+Uttar Pradesh,Prayagraj,9,Family Dispute,Negotiable Instruments Act,Sec_348,2019-01-16,2019,1,,,,715.0
+Maharashtra,Nagpur,4,Family Dispute,Hindu Marriage Act,Sec_84,2019-03-01,2019,3,,,,671.0
+Delhi,East Delhi,11,Family Dispute,Hindu Marriage Act,Sec_330,2019-12-28,2019,12,,,,369.0
+Uttar Pradesh,Agra,1,Writ Petition,Negotiable Instruments Act,Sec_265,2019-11-23,2019,11,,,,404.0
+Maharashtra,Nashik,3,Motor Accident Claim,Negotiable Instruments Act,Sec_166,2019-06-16,2019,6,,,,564.0
+Karnataka,Mysuru,10,Family Dispute,Hindu Marriage Act,Sec_307,2019-11-08,2019,11,,,,419.0
+Delhi,East Delhi,9,Civil Suit,Negotiable Instruments Act,Sec_449,2019-07-11,2019,7,,,,539.0
+Uttar Pradesh,Prayagraj,8,Family Dispute,IPC,,2019-04-25,2019,4,,,,616.0
+Maharashtra,Mumbai,6,Motor Accident Claim,IPC,Sec_387,2019-04-22,2019,4,,,,619.0
+Uttar Pradesh,Prayagraj,4,Family Dispute,Motor Vehicles Act,Sec_45,2019-12-21,2019,12,,,,376.0
+Karnataka,Mangaluru,15,Motor Accident Claim,Negotiable Instruments Act,Sec_476,2019-08-25,2019,8,,,,494.0
+Karnataka,Hubballi,18,Family Dispute,Motor Vehicles Act,Sec_461,2019-10-24,2019,10,,,,434.0
+Maharashtra,Mumbai,10,Criminal Case,Hindu Marriage Act,Sec_494,2019-08-25,2019,8,,,,494.0
+Uttar Pradesh,Prayagraj,15,Writ Petition,Negotiable Instruments Act,Sec_110,2019-12-06,2019,12,,,,391.0
+Maharashtra,Pune,5,Criminal Case,Negotiable Instruments Act,Sec_392,2019-11-20,2019,11,,,,407.0
+Karnataka,Bengaluru Urban,16,Criminal Case,IPC,Sec_261,2019-03-06,2019,3,,,,666.0
+Maharashtra,Nagpur,17,Writ Petition,Negotiable Instruments Act,Sec_424,2019-12-20,2019,12,,,,377.0
+Uttar Pradesh,Kanpur,7,Criminal Case,IPC,,2019-07-14,2019,7,,,,536.0
+Delhi,South Delhi,15,Writ Petition,Negotiable Instruments Act,,2019-11-12,2019,11,,,,415.0
+Maharashtra,Pune,11,Writ Petition,Motor Vehicles Act,Sec_275,2019-05-15,2019,5,,,,596.0
+Delhi,North Delhi,11,Family Dispute,Motor Vehicles Act,Sec_34,2019-09-06,2019,9,,,,482.0
+Karnataka,Belagavi,10,Motor Accident Claim,Motor Vehicles Act,,2019-11-11,2019,11,,,,416.0
+Uttar Pradesh,Prayagraj,4,Family Dispute,IPC,,2019-03-23,2019,3,,,,649.0
+Karnataka,Mysuru,8,Civil Suit,Negotiable Instruments Act,Sec_272,2019-06-05,2019,6,,,,575.0
+Uttar Pradesh,Kanpur,9,Writ Petition,Negotiable Instruments Act,Sec_184,2019-11-25,2019,11,,,,402.0
+Delhi,New Delhi,8,Criminal Case,IPC,Sec_369,2019-09-27,2019,9,,,,461.0
+Maharashtra,Nashik,9,Family Dispute,Negotiable Instruments Act,Sec_23,2019-05-26,2019,5,,,,585.0
+Delhi,North Delhi,15,Family Dispute,Negotiable Instruments Act,Sec_300,2019-09-16,2019,9,,,,472.0
+Delhi,Central Delhi,14,Writ Petition,Hindu Marriage Act,Sec_466,2019-01-30,2019,1,,,,701.0
+Karnataka,Belagavi,16,Writ Petition,Hindu Marriage Act,Sec_87,2019-01-13,2019,1,,,,718.0
+Maharashtra,Nagpur,6,Writ Petition,Hindu Marriage Act,Sec_263,2019-11-01,2019,11,,,,426.0
+Delhi,South Delhi,20,Criminal Case,IPC,Sec_397,2019-02-26,2019,2,,,,674.0
+Maharashtra,Mumbai,8,Civil Suit,IPC,Sec_374,2019-09-22,2019,9,,,,466.0
+Uttar Pradesh,Varanasi,1,Family Dispute,IPC,Sec_160,2019-04-25,2019,4,,,,616.0
+Uttar Pradesh,Prayagraj,1,Criminal Case,Hindu Marriage Act,Sec_499,2019-04-18,2019,4,,,,623.0
+Uttar Pradesh,Prayagraj,12,Civil Suit,Motor Vehicles Act,Sec_56,2019-04-21,2019,4,,,,620.0
+Karnataka,Hubballi,17,Motor Accident Claim,Hindu Marriage Act,Sec_488,2019-02-21,2019,2,,,,679.0
+Karnataka,Mysuru,2,Civil Suit,Hindu Marriage Act,Sec_152,2019-05-15,2019,5,,,,596.0
+Delhi,North Delhi,1,Criminal Case,IPC,Sec_250,2019-03-07,2019,3,,,,665.0
+Maharashtra,Nashik,11,Writ Petition,IPC,Sec_482,2019-05-16,2019,5,,,,595.0
+Delhi,New Delhi,10,Civil Suit,Motor Vehicles Act,Sec_431,2019-03-14,2019,3,,,,658.0
+Karnataka,Bengaluru Urban,8,Civil Suit,IPC,Sec_210,2019-03-01,2019,3,,,,671.0
+Karnataka,Hubballi,6,Writ Petition,Motor Vehicles Act,Sec_196,2019-04-07,2019,4,,,,634.0
+Uttar Pradesh,Lucknow,5,Family Dispute,IPC,Sec_331,2019-04-12,2019,4,,,,629.0
+Delhi,Central Delhi,12,Criminal Case,Negotiable Instruments Act,Sec_206,2019-06-28,2019,6,,,,552.0
+Maharashtra,Nagpur,12,Writ Petition,Motor Vehicles Act,Sec_132,2019-10-19,2019,10,,,,439.0
+Uttar Pradesh,Agra,12,Criminal Case,Negotiable Instruments Act,Sec_228,2019-06-07,2019,6,,,,573.0
+Maharashtra,Thane,15,Writ Petition,Motor Vehicles Act,,2019-09-08,2019,9,,,,480.0
+Maharashtra,Pune,5,Criminal Case,Negotiable Instruments Act,Sec_264,2019-02-20,2019,2,,,,680.0
+Karnataka,Belagavi,12,Motor Accident Claim,Motor Vehicles Act,Sec_27,2019-03-29,2019,3,,,,643.0
+Maharashtra,Mumbai,7,Family Dispute,Hindu Marriage Act,Sec_15,2019-02-21,2019,2,,,,679.0
+Karnataka,Bengaluru Urban,15,Civil Suit,IPC,,2019-11-08,2019,11,,,,419.0
+Delhi,Central Delhi,13,Family Dispute,Motor Vehicles Act,Sec_216,2019-11-25,2019,11,,,,402.0
+Karnataka,Bengaluru Urban,10,Family Dispute,IPC,Sec_109,2019-11-12,2019,11,,,,415.0
+Karnataka,Hubballi,8,Civil Suit,Hindu Marriage Act,Sec_78,2019-09-27,2019,9,,,,461.0
+Karnataka,Bengaluru Urban,2,Civil Suit,Hindu Marriage Act,Sec_105,2019-10-21,2019,10,,,,437.0
+Delhi,New Delhi,13,Civil Suit,Motor Vehicles Act,Sec_4,2019-02-24,2019,2,,,,676.0
+Karnataka,Bengaluru Urban,7,Criminal Case,IPC,Sec_202,2019-03-06,2019,3,,,,666.0
+Uttar Pradesh,Agra,5,Civil Suit,Negotiable Instruments Act,,2019-10-12,2019,10,,,,446.0
+Karnataka,Bengaluru Urban,3,Criminal Case,Negotiable Instruments Act,Sec_33,2019-05-31,2019,5,,,,580.0
+Uttar Pradesh,Agra,3,Writ Petition,Hindu Marriage Act,Sec_497,2019-04-17,2019,4,,,,624.0
+Karnataka,Hubballi,8,Civil Suit,Motor Vehicles Act,Sec_115,2019-01-11,2019,1,,,,720.0
+Karnataka,Mysuru,9,Writ Petition,IPC,Sec_359,2019-10-19,2019,10,,,,439.0
+Delhi,East Delhi,17,Criminal Case,Motor Vehicles Act,Sec_332,2019-04-06,2019,4,,,,635.0
+Uttar Pradesh,Prayagraj,11,Writ Petition,IPC,Sec_412,2019-05-13,2019,5,,,,598.0
+Delhi,South Delhi,7,Writ Petition,IPC,Sec_332,2019-07-26,2019,7,,,,524.0
+Karnataka,Mysuru,2,Family Dispute,Hindu Marriage Act,Sec_297,2019-03-11,2019,3,,,,661.0
+Karnataka,Belagavi,5,Family Dispute,Negotiable Instruments Act,Sec_479,2019-10-14,2019,10,,,,444.0
+Maharashtra,Nashik,11,Motor Accident Claim,Hindu Marriage Act,Sec_309,2019-11-12,2019,11,,,,415.0
+Karnataka,Mysuru,4,Criminal Case,IPC,Sec_256,2019-06-28,2019,6,,,,552.0
+Delhi,North Delhi,12,Writ Petition,Motor Vehicles Act,Sec_493,2019-02-28,2019,2,,,,672.0
+Maharashtra,Nagpur,16,Criminal Case,Negotiable Instruments Act,Sec_342,2019-09-08,2019,9,,,,480.0
+Karnataka,Bengaluru Urban,19,Civil Suit,Hindu Marriage Act,Sec_20,2019-10-17,2019,10,,,,441.0
+Delhi,South Delhi,7,Family Dispute,Negotiable Instruments Act,Sec_403,2019-07-30,2019,7,,,,520.0
+Maharashtra,Nashik,8,Writ Petition,Motor Vehicles Act,Sec_164,2019-07-08,2019,7,,,,542.0
+Maharashtra,Thane,4,Writ Petition,Motor Vehicles Act,Sec_426,2019-09-27,2019,9,,,,461.0
+Uttar Pradesh,Agra,5,Family Dispute,IPC,Sec_140,2019-04-24,2019,4,,,,617.0
+Maharashtra,Thane,16,Writ Petition,Motor Vehicles Act,Sec_426,2019-11-19,2019,11,,,,408.0
+Uttar Pradesh,Varanasi,3,Criminal Case,Hindu Marriage Act,Sec_392,2019-12-07,2019,12,,,,390.0
+Maharashtra,Thane,4,Motor Accident Claim,Motor Vehicles Act,Sec_321,2019-02-07,2019,2,,,,693.0
+Delhi,New Delhi,10,Family Dispute,,Sec_392,2019-02-11,2019,2,,,,689.0
+Maharashtra,Mumbai,1,Writ Petition,Hindu Marriage Act,Sec_91,2019-03-28,2019,3,,,,644.0
+Maharashtra,Thane,14,Criminal Case,,Sec_163,2019-08-20,2019,8,,,,499.0
+Uttar Pradesh,Varanasi,6,Writ Petition,,Sec_27,2019-07-30,2019,7,,,,520.0
+Karnataka,Belagavi,4,Motor Accident Claim,Motor Vehicles Act,Sec_360,2019-12-09,2019,12,,,,388.0
+Karnataka,Mangaluru,7,Motor Accident Claim,Motor Vehicles Act,Sec_371,2019-10-29,2019,10,,,,429.0
+Karnataka,Bengaluru Urban,7,Civil Suit,IPC,Sec_206,2019-12-27,2019,12,,,,370.0
+Maharashtra,Nagpur,1,Motor Accident Claim,Motor Vehicles Act,Sec_273,2019-12-04,2019,12,,,,393.0
+Karnataka,Mangaluru,14,Motor Accident Claim,Negotiable Instruments Act,Sec_342,2019-11-28,2019,11,,,,399.0
+Delhi,Central Delhi,1,Family Dispute,Hindu Marriage Act,Sec_95,2019-10-08,2019,10,,,,450.0
+Delhi,Central Delhi,9,Writ Petition,IPC,Sec_400,2019-04-20,2019,4,,,,621.0
+Uttar Pradesh,Varanasi,10,Criminal Case,Negotiable Instruments Act,Sec_167,2019-05-16,2019,5,,,,595.0
+Uttar Pradesh,Kanpur,2,Motor Accident Claim,Negotiable Instruments Act,Sec_60,2019-05-29,2019,5,,,,582.0
+Delhi,North Delhi,18,Writ Petition,Negotiable Instruments Act,Sec_97,2019-04-23,2019,4,,,,618.0
+Maharashtra,Pune,18,Criminal Case,IPC,,2019-05-01,2019,5,,,,610.0
+Uttar Pradesh,Prayagraj,10,Civil Suit,Hindu Marriage Act,Sec_475,2019-09-09,2019,9,,,,479.0
+Karnataka,Mangaluru,4,Civil Suit,Motor Vehicles Act,Sec_375,2019-02-03,2019,2,,,,697.0
+Maharashtra,Mumbai,12,Family Dispute,Motor Vehicles Act,Sec_175,2019-03-28,2019,3,,,,644.0
+Uttar Pradesh,Agra,13,Writ Petition,Motor Vehicles Act,Sec_240,2019-03-09,2019,3,,,,663.0
+Karnataka,Mysuru,4,Family Dispute,Motor Vehicles Act,Sec_350,2019-04-17,2019,4,,,,624.0
+Karnataka,Mysuru,13,Criminal Case,Negotiable Instruments Act,Sec_118,2019-10-06,2019,10,,,,452.0
+Karnataka,Hubballi,11,Civil Suit,Negotiable Instruments Act,Sec_431,2019-11-01,2019,11,,,,426.0
+Karnataka,Bengaluru Urban,11,Motor Accident Claim,IPC,Sec_491,2019-08-06,2019,8,,,,513.0
+Karnataka,Hubballi,11,Civil Suit,Hindu Marriage Act,Sec_339,2019-06-01,2019,6,,,,579.0
+Delhi,New Delhi,10,Criminal Case,Hindu Marriage Act,Sec_197,2019-11-03,2019,11,,,,424.0
+Maharashtra,Thane,15,Family Dispute,Negotiable Instruments Act,Sec_338,2019-07-31,2019,7,,,,519.0
+Delhi,Central Delhi,15,Criminal Case,Hindu Marriage Act,Sec_180,2019-11-17,2019,11,,,,410.0
+Karnataka,Hubballi,12,Criminal Case,Negotiable Instruments Act,Sec_444,2019-08-13,2019,8,,,,506.0
+Uttar Pradesh,Kanpur,20,Writ Petition,IPC,Sec_213,2019-05-30,2019,5,,,,581.0
+Karnataka,Belagavi,15,Criminal Case,IPC,Sec_118,2019-09-23,2019,9,,,,465.0
+Delhi,South Delhi,7,Civil Suit,Motor Vehicles Act,Sec_127,2019-06-19,2019,6,,,,561.0
+Karnataka,Hubballi,2,Writ Petition,Hindu Marriage Act,Sec_318,2019-06-16,2019,6,,,,564.0
+Uttar Pradesh,Kanpur,20,Motor Accident Claim,Motor Vehicles Act,Sec_481,2019-04-09,2019,4,,,,632.0
+Delhi,South Delhi,9,Criminal Case,Hindu Marriage Act,Sec_71,2019-09-21,2019,9,,,,467.0
+Maharashtra,Pune,15,Family Dispute,IPC,Sec_422,2019-10-01,2019,10,,,,457.0
+Delhi,South Delhi,6,Writ Petition,IPC,Sec_494,2019-07-28,2019,7,,,,522.0
+Uttar Pradesh,Prayagraj,12,Writ Petition,IPC,,2019-05-13,2019,5,,,,598.0
+Maharashtra,Mumbai,20,Civil Suit,IPC,Sec_276,2019-04-21,2019,4,,,,620.0
+Delhi,East Delhi,6,Family Dispute,IPC,Sec_314,2019-08-26,2019,8,,,,493.0
+Maharashtra,Pune,10,Civil Suit,Hindu Marriage Act,Sec_494,2019-06-15,2019,6,,,,565.0
+Uttar Pradesh,Kanpur,2,Civil Suit,Motor Vehicles Act,,2019-08-06,2019,8,,,,513.0
+Delhi,New Delhi,14,Criminal Case,IPC,Sec_254,2019-12-16,2019,12,,,,381.0
+Maharashtra,Nashik,5,Motor Accident Claim,Motor Vehicles Act,Sec_359,2019-04-26,2019,4,,,,615.0
+Maharashtra,Mumbai,4,Motor Accident Claim,Hindu Marriage Act,Sec_335,2019-03-13,2019,3,,,,659.0
+Uttar Pradesh,Varanasi,14,Motor Accident Claim,Motor Vehicles Act,,2019-05-21,2019,5,,,,590.0
+Karnataka,Hubballi,14,Civil Suit,Hindu Marriage Act,Sec_492,2019-08-01,2019,8,,,,518.0
+Delhi,East Delhi,5,Criminal Case,Hindu Marriage Act,Sec_463,2019-03-24,2019,3,,,,648.0
+Maharashtra,Mumbai,3,Criminal Case,Motor Vehicles Act,Sec_92,2019-07-19,2019,7,,,,531.0
+Uttar Pradesh,Lucknow,5,Family Dispute,IPC,Sec_174,2019-09-05,2019,9,,,,483.0
+Karnataka,Mysuru,7,Civil Suit,Hindu Marriage Act,Sec_327,2019-08-06,2019,8,,,,513.0
+Maharashtra,Nagpur,18,Civil Suit,Hindu Marriage Act,,2019-10-10,2019,10,,,,448.0
+Karnataka,Belagavi,6,Writ Petition,Negotiable Instruments Act,Sec_423,2019-09-26,2019,9,,,,462.0
+Maharashtra,Mumbai,6,Criminal Case,IPC,Sec_10,2019-09-24,2019,9,,,,464.0
+Uttar Pradesh,Varanasi,4,Writ Petition,Motor Vehicles Act,Sec_147,2019-11-19,2019,11,,,,408.0
+Delhi,East Delhi,3,Family Dispute,,Sec_234,2019-04-29,2019,4,,,,612.0
+Maharashtra,Pune,11,Family Dispute,Hindu Marriage Act,Sec_9,2019-06-07,2019,6,,,,573.0
+Uttar Pradesh,Varanasi,14,Writ Petition,Negotiable Instruments Act,Sec_264,2019-02-05,2019,2,,,,695.0
+Uttar Pradesh,Lucknow,12,Civil Suit,IPC,Sec_221,2019-09-01,2019,9,,,,487.0
+Uttar Pradesh,Agra,4,Writ Petition,,,2019-10-12,2019,10,,,,446.0
+Maharashtra,Pune,15,Criminal Case,IPC,Sec_414,2019-11-25,2019,11,,,,402.0
+Delhi,South Delhi,6,Writ Petition,Motor Vehicles Act,Sec_87,2019-10-31,2019,10,,,,427.0
+Karnataka,Mangaluru,11,Writ Petition,IPC,,2019-02-02,2019,2,,,,698.0
+Uttar Pradesh,Prayagraj,15,Criminal Case,Hindu Marriage Act,Sec_186,2019-05-10,2019,5,,,,601.0
+Karnataka,Mysuru,17,Writ Petition,Hindu Marriage Act,,2019-02-12,2019,2,,,,688.0
+Delhi,East Delhi,11,Criminal Case,IPC,Sec_485,2019-05-12,2019,5,,,,599.0
+Delhi,New Delhi,17,Civil Suit,IPC,Sec_84,2019-03-08,2019,3,,,,664.0
+Karnataka,Belagavi,18,Family Dispute,IPC,Sec_226,2019-09-18,2019,9,,,,470.0
+Maharashtra,Thane,15,Motor Accident Claim,Hindu Marriage Act,Sec_79,2019-01-15,2019,1,,,,716.0
+Maharashtra,Thane,2,Writ Petition,Motor Vehicles Act,Sec_476,2019-06-06,2019,6,,,,574.0
+Uttar Pradesh,Kanpur,4,Criminal Case,IPC,,2019-06-03,2019,6,,,,577.0
+Maharashtra,Pune,5,Family Dispute,Motor Vehicles Act,Sec_431,2019-09-21,2019,9,,,,467.0
+Uttar Pradesh,Varanasi,6,Writ Petition,Negotiable Instruments Act,Sec_127,2019-07-15,2019,7,,,,535.0
+Delhi,New Delhi,17,Motor Accident Claim,Negotiable Instruments Act,Sec_365,2019-06-23,2019,6,,,,557.0
+Uttar Pradesh,Agra,11,Writ Petition,Hindu Marriage Act,Sec_81,2019-07-21,2019,7,,,,529.0
+Karnataka,Mangaluru,8,Writ Petition,Motor Vehicles Act,Sec_218,2019-09-28,2019,9,,,,460.0
+Delhi,South Delhi,6,Criminal Case,Hindu Marriage Act,Sec_314,2019-08-13,2019,8,,,,506.0
+Maharashtra,Thane,4,Motor Accident Claim,IPC,Sec_42,2019-11-05,2019,11,,,,422.0
+Uttar Pradesh,Kanpur,10,Civil Suit,,Sec_453,2019-09-29,2019,9,,,,459.0
+Maharashtra,Pune,6,Motor Accident Claim,Motor Vehicles Act,Sec_25,2019-12-28,2019,12,,,,369.0
+Delhi,East Delhi,18,Writ Petition,Negotiable Instruments Act,Sec_224,2019-07-17,2019,7,,,,533.0
+Karnataka,Hubballi,2,Motor Accident Claim,Motor Vehicles Act,Sec_271,2019-10-21,2019,10,,,,437.0
+Karnataka,Belagavi,7,Criminal Case,Negotiable Instruments Act,Sec_334,2019-01-20,2019,1,,,,711.0
+Maharashtra,Thane,10,Family Dispute,Negotiable Instruments Act,,2019-12-20,2019,12,,,,377.0
+Maharashtra,Pune,10,Civil Suit,IPC,Sec_181,2019-09-09,2019,9,,,,479.0
+Karnataka,Bengaluru Urban,15,Writ Petition,Motor Vehicles Act,Sec_481,2019-10-16,2019,10,,,,442.0
+Delhi,North Delhi,19,Criminal Case,Motor Vehicles Act,Sec_491,2019-01-25,2019,1,,,,706.0
+Uttar Pradesh,Kanpur,6,Motor Accident Claim,Negotiable Instruments Act,Sec_278,2019-11-14,2019,11,,,,413.0
+Karnataka,Mangaluru,5,Family Dispute,Hindu Marriage Act,Sec_487,2019-12-27,2019,12,,,,370.0
+Karnataka,Belagavi,17,Motor Accident Claim,Hindu Marriage Act,Sec_424,2019-05-29,2019,5,,,,582.0
+Karnataka,Hubballi,10,Criminal Case,,Sec_222,2019-05-24,2019,5,,,,587.0
+Uttar Pradesh,Kanpur,19,Writ Petition,IPC,Sec_87,2019-01-19,2019,1,,,,712.0
+Delhi,South Delhi,18,Criminal Case,IPC,Sec_441,2019-03-17,2019,3,,,,655.0
+Maharashtra,Thane,20,Motor Accident Claim,Hindu Marriage Act,Sec_352,2019-11-21,2019,11,,,,406.0
+Uttar Pradesh,Lucknow,13,Criminal Case,Hindu Marriage Act,Sec_40,2019-11-11,2019,11,,,,416.0
+Maharashtra,Pune,1,Motor Accident Claim,Hindu Marriage Act,,2019-10-29,2019,10,,,,429.0
+Delhi,South Delhi,8,Civil Suit,IPC,Sec_434,2019-10-29,2019,10,,,,429.0
+Karnataka,Hubballi,12,Criminal Case,Hindu Marriage Act,Sec_455,2019-05-20,2019,5,,,,591.0
+Maharashtra,Nashik,16,Civil Suit,Negotiable Instruments Act,Sec_52,2019-11-28,2019,11,,,,399.0
+Karnataka,Bengaluru Urban,8,Civil Suit,IPC,Sec_368,2019-06-08,2019,6,,,,572.0
+Uttar Pradesh,Prayagraj,11,Criminal Case,,Sec_478,2019-05-17,2019,5,,,,594.0
+Delhi,New Delhi,9,Civil Suit,,Sec_92,2019-07-03,2019,7,,,,547.0
+Delhi,East Delhi,12,Civil Suit,Negotiable Instruments Act,Sec_151,2019-07-30,2019,7,,,,520.0
+Maharashtra,Mumbai,18,Family Dispute,Hindu Marriage Act,Sec_480,2019-06-09,2019,6,,,,571.0
+Karnataka,Mangaluru,12,Writ Petition,Negotiable Instruments Act,Sec_73,2019-02-05,2019,2,,,,695.0
+Delhi,New Delhi,1,Writ Petition,IPC,Sec_88,2019-03-11,2019,3,,,,661.0
+Uttar Pradesh,Varanasi,20,Motor Accident Claim,IPC,,2019-08-03,2019,8,,,,516.0
+Uttar Pradesh,Varanasi,14,Motor Accident Claim,Negotiable Instruments Act,Sec_30,2019-07-02,2019,7,,,,548.0
+Maharashtra,Thane,11,Family Dispute,Motor Vehicles Act,Sec_59,2019-12-27,2019,12,,,,370.0
+Delhi,East Delhi,5,Motor Accident Claim,Hindu Marriage Act,Sec_480,2019-09-08,2019,9,,,,480.0
+Uttar Pradesh,Prayagraj,2,Civil Suit,IPC,Sec_269,2019-12-24,2019,12,,,,373.0
+Uttar Pradesh,Agra,14,Motor Accident Claim,Hindu Marriage Act,Sec_426,2019-10-14,2019,10,,,,444.0
+Delhi,North Delhi,2,Motor Accident Claim,Motor Vehicles Act,Sec_242,2019-08-06,2019,8,,,,513.0
+Delhi,East Delhi,2,Motor Accident Claim,IPC,Sec_148,2019-06-11,2019,6,,,,569.0
+Karnataka,Mysuru,1,Writ Petition,Negotiable Instruments Act,,2019-08-10,2019,8,,,,509.0
+Uttar Pradesh,Prayagraj,14,Family Dispute,Negotiable Instruments Act,Sec_52,2019-01-19,2019,1,,,,712.0
+Delhi,New Delhi,17,Writ Petition,Negotiable Instruments Act,Sec_211,2019-09-30,2019,9,,,,458.0
+Maharashtra,Pune,9,Family Dispute,IPC,Sec_395,2019-04-15,2019,4,,,,626.0
+Delhi,New Delhi,14,Motor Accident Claim,Negotiable Instruments Act,Sec_488,2019-11-08,2019,11,,,,419.0
+Delhi,East Delhi,4,Criminal Case,Motor Vehicles Act,Sec_122,2019-03-28,2019,3,,,,644.0
+Uttar Pradesh,Prayagraj,15,Civil Suit,IPC,Sec_368,2019-09-26,2019,9,,,,462.0
+Delhi,Central Delhi,10,Civil Suit,IPC,,2019-02-03,2019,2,,,,697.0
+Karnataka,Hubballi,18,Criminal Case,Hindu Marriage Act,,2019-05-21,2019,5,,,,590.0
+Karnataka,Mangaluru,5,Criminal Case,IPC,Sec_474,2019-12-16,2019,12,,,,381.0
+Karnataka,Belagavi,6,Civil Suit,Hindu Marriage Act,Sec_467,2019-03-10,2019,3,,,,662.0
+Karnataka,Mangaluru,5,Family Dispute,Hindu Marriage Act,Sec_108,2019-07-13,2019,7,,,,537.0
+Maharashtra,Pune,2,Criminal Case,Motor Vehicles Act,Sec_301,2019-01-20,2019,1,,,,711.0
+Uttar Pradesh,Varanasi,10,Writ Petition,Hindu Marriage Act,Sec_328,2019-11-05,2019,11,,,,422.0
+Maharashtra,Mumbai,10,Civil Suit,Hindu Marriage Act,Sec_393,2019-09-17,2019,9,,,,471.0
+Maharashtra,Pune,13,Writ Petition,Motor Vehicles Act,Sec_26,2019-09-03,2019,9,,,,485.0
+Delhi,North Delhi,18,Motor Accident Claim,IPC,Sec_402,2019-10-26,2019,10,,,,432.0
+Maharashtra,Mumbai,11,Criminal Case,Motor Vehicles Act,Sec_114,2019-08-28,2019,8,,,,491.0
+Maharashtra,Nagpur,3,Motor Accident Claim,IPC,Sec_159,2019-05-22,2019,5,,,,589.0
+Maharashtra,Mumbai,12,Writ Petition,Negotiable Instruments Act,Sec_341,2019-02-19,2019,2,,,,681.0
+Delhi,Central Delhi,2,Civil Suit,Motor Vehicles Act,,2019-02-21,2019,2,,,,679.0
+Delhi,Central Delhi,1,Family Dispute,Hindu Marriage Act,Sec_290,2019-08-27,2019,8,,,,492.0
+Maharashtra,Mumbai,14,Motor Accident Claim,IPC,Sec_165,2019-09-21,2019,9,,,,467.0
+Delhi,North Delhi,1,Criminal Case,Hindu Marriage Act,Sec_4,2019-03-08,2019,3,,,,664.0
+Maharashtra,Thane,8,Motor Accident Claim,IPC,Sec_286,2019-01-20,2019,1,,,,711.0
+Uttar Pradesh,Varanasi,2,Writ Petition,IPC,Sec_52,2019-10-11,2019,10,,,,447.0
+Karnataka,Mangaluru,13,Civil Suit,Hindu Marriage Act,Sec_391,2019-11-11,2019,11,,,,416.0
+Delhi,South Delhi,9,Family Dispute,Negotiable Instruments Act,Sec_450,2019-10-30,2019,10,,,,428.0
+Karnataka,Bengaluru Urban,18,Writ Petition,Hindu Marriage Act,Sec_370,2019-09-25,2019,9,,,,463.0
+Maharashtra,Thane,7,Family Dispute,Negotiable Instruments Act,Sec_131,2019-12-08,2019,12,,,,389.0
+Uttar Pradesh,Lucknow,12,Writ Petition,Hindu Marriage Act,Sec_345,2019-08-25,2019,8,,,,494.0
+Delhi,New Delhi,2,Motor Accident Claim,Motor Vehicles Act,Sec_108,2019-05-08,2019,5,,,,603.0
+Delhi,North Delhi,11,Civil Suit,Motor Vehicles Act,Sec_139,2019-11-21,2019,11,,,,406.0
+Maharashtra,Mumbai,2,Family Dispute,Negotiable Instruments Act,Sec_465,2019-09-10,2019,9,,,,478.0
+Uttar Pradesh,Varanasi,7,Motor Accident Claim,IPC,,2019-11-10,2019,11,,,,417.0
+Uttar Pradesh,Agra,11,Family Dispute,Negotiable Instruments Act,,2019-10-11,2019,10,,,,447.0
+Delhi,East Delhi,8,Family Dispute,Negotiable Instruments Act,,2019-03-01,2019,3,,,,671.0
+Maharashtra,Nagpur,13,Motor Accident Claim,IPC,Sec_166,2019-04-14,2019,4,,,,627.0
+Karnataka,Hubballi,10,Motor Accident Claim,Motor Vehicles Act,Sec_54,2019-06-05,2019,6,,,,575.0
+Uttar Pradesh,Lucknow,3,Criminal Case,,Sec_252,2019-10-18,2019,10,,,,440.0
+Karnataka,Mangaluru,1,Writ Petition,Hindu Marriage Act,Sec_69,2019-10-27,2019,10,,,,431.0
+Delhi,Central Delhi,17,Motor Accident Claim,Negotiable Instruments Act,Sec_440,2019-06-10,2019,6,,,,570.0
+Karnataka,Mysuru,12,Civil Suit,IPC,Sec_153,2019-06-02,2019,6,,,,578.0
+Maharashtra,Nashik,9,Civil Suit,Hindu Marriage Act,Sec_238,2019-04-25,2019,4,,,,616.0
+Delhi,Central Delhi,15,Civil Suit,Motor Vehicles Act,Sec_442,2019-04-06,2019,4,,,,635.0
+Maharashtra,Pune,15,Writ Petition,Hindu Marriage Act,,2019-10-30,2019,10,,,,428.0
+Karnataka,Mysuru,8,Motor Accident Claim,Motor Vehicles Act,Sec_326,2019-05-05,2019,5,,,,606.0
+Delhi,New Delhi,12,Criminal Case,Motor Vehicles Act,Sec_498,2019-02-07,2019,2,,,,693.0
+Delhi,East Delhi,13,Family Dispute,IPC,Sec_34,2019-01-17,2019,1,,,,714.0
+Karnataka,Mangaluru,19,Civil Suit,IPC,Sec_253,2019-02-25,2019,2,,,,675.0
+Maharashtra,Pune,16,Motor Accident Claim,IPC,Sec_353,2019-12-09,2019,12,,,,388.0
+Maharashtra,Mumbai,15,Civil Suit,Negotiable Instruments Act,Sec_346,2019-03-10,2019,3,,,,662.0
+Delhi,New Delhi,14,Criminal Case,Motor Vehicles Act,Sec_465,2019-08-06,2019,8,,,,513.0
+Uttar Pradesh,Varanasi,14,Criminal Case,IPC,Sec_468,2019-07-20,2019,7,,,,530.0
+Uttar Pradesh,Varanasi,19,Motor Accident Claim,,Sec_448,2019-01-31,2019,1,,,,700.0
+Delhi,New Delhi,4,Criminal Case,Hindu Marriage Act,Sec_405,2019-01-29,2019,1,,,,702.0
+Uttar Pradesh,Kanpur,20,Civil Suit,Hindu Marriage Act,Sec_44,2019-07-20,2019,7,,,,530.0
+Maharashtra,Nagpur,15,Criminal Case,Motor Vehicles Act,Sec_23,2019-04-07,2019,4,,,,634.0
+Uttar Pradesh,Varanasi,15,Civil Suit,Motor Vehicles Act,Sec_275,2019-11-30,2019,11,,,,397.0
+Karnataka,Bengaluru Urban,18,Civil Suit,IPC,Sec_217,2019-04-05,2019,4,,,,636.0
+Uttar Pradesh,Prayagraj,17,Writ Petition,Negotiable Instruments Act,Sec_109,2019-06-06,2019,6,,,,574.0
+Delhi,South Delhi,5,Writ Petition,Negotiable Instruments Act,Sec_346,2019-02-09,2019,2,,,,691.0
+Uttar Pradesh,Lucknow,5,Family Dispute,Motor Vehicles Act,Sec_301,2019-07-29,2019,7,,,,521.0
+Karnataka,Mysuru,6,Family Dispute,,Sec_17,2019-02-16,2019,2,,,,684.0
+Uttar Pradesh,Lucknow,20,Writ Petition,Negotiable Instruments Act,Sec_455,2019-01-18,2019,1,,,,713.0
+Delhi,Central Delhi,18,Criminal Case,IPC,,2019-07-10,2019,7,,,,540.0
+Karnataka,Bengaluru Urban,4,Civil Suit,,Sec_403,2019-07-13,2019,7,,,,537.0
+Maharashtra,Thane,20,Family Dispute,Hindu Marriage Act,Sec_168,2019-04-21,2019,4,,,,620.0
+Karnataka,Hubballi,10,Family Dispute,Negotiable Instruments Act,Sec_42,2019-09-21,2019,9,,,,467.0
+Uttar Pradesh,Varanasi,15,Civil Suit,IPC,Sec_22,2019-11-30,2019,11,,,,397.0
+Delhi,East Delhi,6,Civil Suit,Negotiable Instruments Act,Sec_119,2019-06-17,2019,6,,,,563.0
+Uttar Pradesh,Varanasi,19,Criminal Case,Motor Vehicles Act,,2019-03-10,2019,3,,,,662.0
+Uttar Pradesh,Agra,13,Motor Accident Claim,,,2019-03-05,2019,3,,,,667.0
+Delhi,South Delhi,16,Motor Accident Claim,Hindu Marriage Act,Sec_484,2019-08-21,2019,8,,,,498.0
+Delhi,South Delhi,15,Criminal Case,Hindu Marriage Act,,2019-05-12,2019,5,,,,599.0
+Delhi,Central Delhi,9,Family Dispute,Negotiable Instruments Act,Sec_64,2019-10-09,2019,10,,,,449.0
+Karnataka,Mysuru,2,Civil Suit,Hindu Marriage Act,Sec_246,2019-04-13,2019,4,,,,628.0
+Karnataka,Mangaluru,8,Family Dispute,Hindu Marriage Act,Sec_428,2019-09-08,2019,9,,,,480.0
+Uttar Pradesh,Varanasi,20,Civil Suit,Motor Vehicles Act,Sec_474,2019-01-31,2019,1,,,,700.0
+Maharashtra,Thane,3,Family Dispute,IPC,Sec_26,2019-04-17,2019,4,,,,624.0
+Karnataka,Mysuru,4,Criminal Case,IPC,Sec_161,2019-11-27,2019,11,,,,400.0
+Uttar Pradesh,Prayagraj,7,Civil Suit,Hindu Marriage Act,Sec_218,2019-04-06,2019,4,,,,635.0
+Karnataka,Mysuru,5,Civil Suit,Negotiable Instruments Act,Sec_232,2019-05-02,2019,5,,,,609.0
+Delhi,North Delhi,19,Civil Suit,Negotiable Instruments Act,Sec_235,2019-03-08,2019,3,,,,664.0
+Maharashtra,Nashik,10,Criminal Case,IPC,Sec_344,2019-03-28,2019,3,,,,644.0
+Delhi,New Delhi,3,Civil Suit,IPC,Sec_470,2019-12-12,2019,12,,,,385.0
+Karnataka,Belagavi,9,Motor Accident Claim,IPC,Sec_212,2019-05-21,2019,5,,,,590.0
+Karnataka,Hubballi,15,Civil Suit,Negotiable Instruments Act,Sec_147,2019-03-05,2019,3,,,,667.0
+Maharashtra,Mumbai,16,Writ Petition,Hindu Marriage Act,Sec_281,2019-02-26,2019,2,,,,674.0
+Maharashtra,Pune,8,Civil Suit,Negotiable Instruments Act,Sec_487,2019-07-25,2019,7,,,,525.0
+Karnataka,Belagavi,15,Criminal Case,IPC,Sec_175,2019-09-01,2019,9,,,,487.0
+Delhi,South Delhi,11,Motor Accident Claim,IPC,Sec_392,2019-11-20,2019,11,,,,407.0
+Delhi,East Delhi,15,Motor Accident Claim,Motor Vehicles Act,Sec_70,2019-05-28,2019,5,,,,583.0
+Uttar Pradesh,Prayagraj,11,Family Dispute,Motor Vehicles Act,Sec_423,2019-09-27,2019,9,,,,461.0
+Uttar Pradesh,Varanasi,16,Writ Petition,Hindu Marriage Act,Sec_160,2019-07-04,2019,7,,,,546.0
+Uttar Pradesh,Kanpur,6,Criminal Case,Hindu Marriage Act,,2019-08-04,2019,8,,,,515.0
+Karnataka,Mangaluru,1,Family Dispute,Negotiable Instruments Act,,2019-05-13,2019,5,,,,598.0
+Karnataka,Mysuru,20,Criminal Case,Hindu Marriage Act,Sec_358,2019-05-10,2019,5,,,,601.0
+Delhi,North Delhi,12,Criminal Case,Motor Vehicles Act,Sec_74,2019-06-14,2019,6,,,,566.0
+Uttar Pradesh,Lucknow,3,Writ Petition,IPC,Sec_65,2019-10-24,2019,10,,,,434.0
+Karnataka,Bengaluru Urban,4,Civil Suit,Motor Vehicles Act,Sec_177,2019-09-04,2019,9,,,,484.0
+Maharashtra,Nagpur,12,Writ Petition,Motor Vehicles Act,Sec_307,2019-03-08,2019,3,,,,664.0
+Uttar Pradesh,Kanpur,11,Civil Suit,Negotiable Instruments Act,Sec_309,2019-04-14,2019,4,,,,627.0
+Karnataka,Hubballi,7,Family Dispute,IPC,Sec_160,2019-05-28,2019,5,,,,583.0
+Delhi,Central Delhi,19,Criminal Case,Negotiable Instruments Act,Sec_394,2019-08-27,2019,8,,,,492.0
+Delhi,New Delhi,13,Civil Suit,Hindu Marriage Act,Sec_313,2019-01-25,2019,1,,,,706.0
+Karnataka,Belagavi,17,Motor Accident Claim,IPC,Sec_209,2019-04-12,2019,4,,,,629.0
+Maharashtra,Pune,4,Writ Petition,Negotiable Instruments Act,Sec_225,2019-04-24,2019,4,,,,617.0
+Maharashtra,Nashik,3,Motor Accident Claim,Motor Vehicles Act,Sec_59,2019-10-26,2019,10,,,,432.0
+Karnataka,Bengaluru Urban,1,Criminal Case,Hindu Marriage Act,Sec_166,2019-07-21,2019,7,,,,529.0
+Delhi,Central Delhi,17,Writ Petition,IPC,,2019-09-25,2019,9,,,,463.0
+Karnataka,Belagavi,1,Family Dispute,Negotiable Instruments Act,Sec_31,2019-03-14,2019,3,,,,658.0
+Delhi,South Delhi,19,Motor Accident Claim,Negotiable Instruments Act,Sec_72,2019-05-07,2019,5,,,,604.0
+Delhi,East Delhi,15,Civil Suit,Hindu Marriage Act,Sec_350,2019-11-14,2019,11,,,,413.0
+Karnataka,Hubballi,18,Writ Petition,Hindu Marriage Act,Sec_446,2019-06-23,2019,6,,,,557.0
+Karnataka,Hubballi,20,Writ Petition,Motor Vehicles Act,Sec_74,2019-04-24,2019,4,,,,617.0
+Maharashtra,Nashik,2,Family Dispute,Motor Vehicles Act,Sec_377,2019-09-06,2019,9,,,,482.0
+Karnataka,Belagavi,11,Civil Suit,Hindu Marriage Act,Sec_163,2019-02-21,2019,2,,,,679.0
+Delhi,North Delhi,17,Criminal Case,,,2019-10-12,2019,10,,,,446.0
+Maharashtra,Pune,15,Civil Suit,IPC,Sec_73,2019-08-04,2019,8,,,,515.0
+Maharashtra,Thane,6,Family Dispute,Motor Vehicles Act,Sec_224,2019-03-09,2019,3,,,,663.0
+Maharashtra,Nashik,7,Family Dispute,Negotiable Instruments Act,,2019-10-24,2019,10,,,,434.0
+Delhi,North Delhi,3,Criminal Case,Negotiable Instruments Act,Sec_161,2019-12-08,2019,12,,,,389.0
+Maharashtra,Mumbai,3,Writ Petition,Motor Vehicles Act,Sec_98,2019-11-06,2019,11,,,,421.0
+Uttar Pradesh,Agra,14,Family Dispute,Negotiable Instruments Act,Sec_276,2019-03-12,2019,3,,,,660.0
+Maharashtra,Thane,10,Motor Accident Claim,IPC,,2019-12-19,2019,12,,,,378.0
+Delhi,North Delhi,5,Family Dispute,Negotiable Instruments Act,Sec_303,2019-12-13,2019,12,,,,384.0
+Karnataka,Mangaluru,11,Family Dispute,Hindu Marriage Act,Sec_132,2019-03-07,2019,3,,,,665.0
+Karnataka,Bengaluru Urban,18,Civil Suit,IPC,Sec_427,2019-02-02,2019,2,,,,698.0
+Delhi,North Delhi,11,Family Dispute,IPC,Sec_465,2019-11-16,2019,11,,,,411.0
+Karnataka,Bengaluru Urban,15,Writ Petition,,Sec_370,2019-04-25,2019,4,,,,616.0
+Maharashtra,Nagpur,7,Motor Accident Claim,Motor Vehicles Act,,2019-10-23,2019,10,,,,435.0
+Maharashtra,Pune,5,Civil Suit,IPC,Sec_269,2019-03-05,2019,3,,,,667.0
+Delhi,New Delhi,14,Criminal Case,IPC,Sec_111,2019-05-20,2019,5,,,,591.0
+Karnataka,Hubballi,15,Civil Suit,Hindu Marriage Act,Sec_262,2019-08-11,2019,8,,,,508.0
+Karnataka,Belagavi,18,Family Dispute,IPC,Sec_476,2019-09-20,2019,9,,,,468.0
+Uttar Pradesh,Kanpur,18,Writ Petition,Motor Vehicles Act,Sec_22,2019-01-18,2019,1,,,,713.0
+Maharashtra,Nashik,8,Civil Suit,Hindu Marriage Act,Sec_172,2019-10-24,2019,10,,,,434.0
+Delhi,Central Delhi,8,Family Dispute,IPC,Sec_397,2019-05-06,2019,5,,,,605.0
+Delhi,South Delhi,13,Writ Petition,,Sec_170,2019-07-09,2019,7,,,,541.0
+Delhi,South Delhi,9,Family Dispute,IPC,Sec_142,2019-04-21,2019,4,,,,620.0
+Uttar Pradesh,Prayagraj,7,Civil Suit,Motor Vehicles Act,Sec_255,2019-11-04,2019,11,,,,423.0
+Karnataka,Belagavi,15,Family Dispute,Negotiable Instruments Act,Sec_330,2019-02-08,2019,2,,,,692.0
+Maharashtra,Pune,17,Motor Accident Claim,IPC,Sec_59,2019-08-28,2019,8,,,,491.0
+Uttar Pradesh,Lucknow,5,Writ Petition,Hindu Marriage Act,Sec_425,2019-03-30,2019,3,,,,642.0
+Delhi,New Delhi,15,Criminal Case,Motor Vehicles Act,Sec_463,2019-05-02,2019,5,,,,609.0
+Uttar Pradesh,Lucknow,19,Civil Suit,Motor Vehicles Act,Sec_251,2019-04-19,2019,4,,,,622.0
+Delhi,North Delhi,5,Writ Petition,Motor Vehicles Act,Sec_319,2019-01-25,2019,1,,,,706.0
+Uttar Pradesh,Prayagraj,11,Motor Accident Claim,Motor Vehicles Act,Sec_53,2019-02-14,2019,2,,,,686.0
+Karnataka,Hubballi,6,Family Dispute,Negotiable Instruments Act,Sec_399,2019-12-21,2019,12,,,,376.0
+Delhi,New Delhi,17,Family Dispute,IPC,,2019-07-15,2019,7,,,,535.0
+Delhi,North Delhi,20,Motor Accident Claim,Hindu Marriage Act,Sec_195,2019-05-19,2019,5,,,,592.0
+Delhi,Central Delhi,5,Motor Accident Claim,IPC,Sec_397,2019-12-28,2019,12,,,,369.0
+Maharashtra,Thane,20,Motor Accident Claim,,Sec_121,2019-04-17,2019,4,,,,624.0
+Maharashtra,Thane,4,Criminal Case,IPC,Sec_423,2019-06-26,2019,6,,,,554.0
+Karnataka,Mangaluru,4,Civil Suit,Motor Vehicles Act,Sec_231,2019-09-09,2019,9,,,,479.0
+Delhi,East Delhi,8,Criminal Case,Negotiable Instruments Act,,2019-11-09,2019,11,,,,418.0
+Uttar Pradesh,Lucknow,9,Family Dispute,Hindu Marriage Act,Sec_120,2019-08-25,2019,8,,,,494.0
+Uttar Pradesh,Varanasi,4,Family Dispute,IPC,Sec_164,2019-06-12,2019,6,,,,568.0
+Karnataka,Hubballi,5,Family Dispute,Negotiable Instruments Act,Sec_181,2019-04-27,2019,4,,,,614.0
+Delhi,Central Delhi,18,Criminal Case,Hindu Marriage Act,,2019-09-16,2019,9,,,,472.0
+Maharashtra,Pune,16,Motor Accident Claim,Negotiable Instruments Act,Sec_492,2019-03-06,2019,3,,,,666.0
+Maharashtra,Pune,18,Motor Accident Claim,IPC,Sec_343,2019-03-06,2019,3,,,,666.0
+Karnataka,Mysuru,8,Writ Petition,IPC,Sec_285,2019-10-13,2019,10,,,,445.0
+Karnataka,Mysuru,15,Criminal Case,Motor Vehicles Act,Sec_330,2019-01-20,2019,1,,,,711.0
+Uttar Pradesh,Kanpur,12,Writ Petition,Motor Vehicles Act,Sec_428,2019-02-07,2019,2,,,,693.0
+Maharashtra,Pune,3,Writ Petition,Hindu Marriage Act,Sec_379,2019-06-12,2019,6,,,,568.0
+Maharashtra,Mumbai,5,Family Dispute,Hindu Marriage Act,Sec_490,2019-11-06,2019,11,,,,421.0
+Delhi,South Delhi,3,Writ Petition,,Sec_426,2019-08-10,2019,8,,,,509.0
+Maharashtra,Nashik,20,Motor Accident Claim,Negotiable Instruments Act,Sec_427,2019-05-25,2019,5,,,,586.0
+Maharashtra,Mumbai,12,Motor Accident Claim,Negotiable Instruments Act,Sec_242,2019-08-29,2019,8,,,,490.0
+Delhi,East Delhi,7,Writ Petition,Negotiable Instruments Act,Sec_28,2019-10-29,2019,10,,,,429.0
+Delhi,New Delhi,2,Motor Accident Claim,Hindu Marriage Act,Sec_61,2019-08-09,2019,8,,,,510.0
+Uttar Pradesh,Prayagraj,4,Criminal Case,Negotiable Instruments Act,Sec_382,2019-08-28,2019,8,,,,491.0
+Karnataka,Hubballi,5,Motor Accident Claim,IPC,Sec_133,2019-07-10,2019,7,,,,540.0
+Uttar Pradesh,Prayagraj,7,Writ Petition,Motor Vehicles Act,Sec_113,2019-12-12,2019,12,,,,385.0
+Delhi,North Delhi,13,Criminal Case,Negotiable Instruments Act,Sec_469,2019-09-02,2019,9,,,,486.0
+Maharashtra,Pune,9,Criminal Case,Hindu Marriage Act,Sec_214,2019-08-14,2019,8,,,,505.0
+Karnataka,Mangaluru,16,Civil Suit,IPC,Sec_464,2019-05-31,2019,5,,,,580.0
+Uttar Pradesh,Prayagraj,19,Civil Suit,Negotiable Instruments Act,Sec_439,2019-03-18,2019,3,,,,654.0
+Uttar Pradesh,Agra,15,Motor Accident Claim,Hindu Marriage Act,Sec_230,2019-03-04,2019,3,,,,668.0
+Maharashtra,Mumbai,8,Writ Petition,IPC,Sec_68,2019-07-15,2019,7,,,,535.0
+Uttar Pradesh,Varanasi,11,Writ Petition,,Sec_258,2019-02-06,2019,2,,,,694.0
+Uttar Pradesh,Agra,12,Civil Suit,Motor Vehicles Act,Sec_191,2019-07-13,2019,7,,,,537.0
+Uttar Pradesh,Kanpur,20,Motor Accident Claim,IPC,Sec_196,2019-07-08,2019,7,,,,542.0
+Delhi,North Delhi,14,Civil Suit,IPC,Sec_10,2019-10-18,2019,10,,,,440.0
+Delhi,East Delhi,12,Family Dispute,IPC,,2019-03-20,2019,3,,,,652.0
+Delhi,Central Delhi,18,Motor Accident Claim,Motor Vehicles Act,,2019-01-12,2019,1,,,,719.0
+Delhi,East Delhi,8,Criminal Case,Hindu Marriage Act,Sec_143,2019-11-28,2019,11,,,,399.0
+Maharashtra,Nagpur,18,Civil Suit,Hindu Marriage Act,Sec_396,2019-08-26,2019,8,,,,493.0
+Maharashtra,Thane,19,Motor Accident Claim,Negotiable Instruments Act,Sec_40,2019-03-01,2019,3,,,,671.0
+Delhi,New Delhi,2,Motor Accident Claim,IPC,Sec_8,2019-03-01,2019,3,,,,671.0
+Uttar Pradesh,Lucknow,12,Family Dispute,Motor Vehicles Act,Sec_244,2019-03-12,2019,3,,,,660.0
+Maharashtra,Nagpur,11,Criminal Case,Hindu Marriage Act,Sec_478,2019-12-12,2019,12,,,,385.0
+Uttar Pradesh,Lucknow,12,Civil Suit,IPC,,2019-02-03,2019,2,,,,697.0
+Delhi,Central Delhi,7,Motor Accident Claim,Negotiable Instruments Act,,2019-08-16,2019,8,,,,503.0
+Karnataka,Bengaluru Urban,13,Civil Suit,,Sec_426,2019-09-17,2019,9,,,,471.0
+Karnataka,Bengaluru Urban,13,Civil Suit,IPC,Sec_181,2019-11-07,2019,11,,,,420.0
+Maharashtra,Nagpur,1,Family Dispute,Hindu Marriage Act,Sec_362,2019-05-14,2019,5,,,,597.0
+Maharashtra,Pune,5,Criminal Case,Hindu Marriage Act,Sec_75,2019-02-02,2019,2,,,,698.0
+Delhi,North Delhi,6,Criminal Case,Negotiable Instruments Act,Sec_121,2019-09-13,2019,9,,,,475.0
+Delhi,East Delhi,16,Criminal Case,,Sec_2,2019-11-01,2019,11,,,,426.0
+Karnataka,Mangaluru,2,Civil Suit,Negotiable Instruments Act,Sec_362,2019-12-23,2019,12,,,,374.0
+Delhi,New Delhi,11,Motor Accident Claim,Hindu Marriage Act,,2019-05-23,2019,5,,,,588.0
+Maharashtra,Mumbai,16,Writ Petition,Hindu Marriage Act,Sec_52,2019-12-21,2019,12,,,,376.0
+Uttar Pradesh,Agra,15,Motor Accident Claim,IPC,,2019-11-07,2019,11,,,,420.0
+Maharashtra,Nagpur,3,Civil Suit,Hindu Marriage Act,,2019-03-15,2019,3,,,,657.0
+Karnataka,Bengaluru Urban,20,Family Dispute,Hindu Marriage Act,,2019-11-17,2019,11,,,,410.0
+Delhi,New Delhi,5,Motor Accident Claim,,Sec_484,2019-06-03,2019,6,,,,577.0
+Uttar Pradesh,Prayagraj,5,Writ Petition,Hindu Marriage Act,Sec_410,2019-12-21,2019,12,,,,376.0
+Maharashtra,Nagpur,6,Motor Accident Claim,Motor Vehicles Act,Sec_239,2019-09-08,2019,9,,,,480.0
+Uttar Pradesh,Varanasi,10,Writ Petition,Motor Vehicles Act,,2019-02-28,2019,2,,,,672.0
+Maharashtra,Pune,12,Motor Accident Claim,,Sec_87,2019-04-05,2019,4,,,,636.0
+Maharashtra,Nashik,13,Criminal Case,IPC,Sec_421,2019-03-19,2019,3,,,,653.0
+Delhi,Central Delhi,14,Family Dispute,Hindu Marriage Act,Sec_122,2019-12-14,2019,12,,,,383.0
+Maharashtra,Nashik,11,Writ Petition,IPC,Sec_447,2019-03-29,2019,3,,,,643.0
+Delhi,Central Delhi,2,Family Dispute,Negotiable Instruments Act,,2019-01-13,2019,1,,,,718.0
+Maharashtra,Pune,17,Criminal Case,Negotiable Instruments Act,Sec_112,2019-05-20,2019,5,,,,591.0
+Uttar Pradesh,Kanpur,9,Criminal Case,IPC,Sec_260,2019-07-17,2019,7,,,,533.0
+Uttar Pradesh,Agra,5,Civil Suit,Motor Vehicles Act,Sec_287,2019-03-14,2019,3,,,,658.0
+Maharashtra,Mumbai,18,Motor Accident Claim,Motor Vehicles Act,,2019-06-18,2019,6,,,,562.0
+Karnataka,Bengaluru Urban,13,Criminal Case,Negotiable Instruments Act,Sec_116,2019-12-16,2019,12,,,,381.0
+Karnataka,Hubballi,18,Civil Suit,Negotiable Instruments Act,Sec_20,2019-12-25,2019,12,,,,372.0
+Delhi,South Delhi,15,Writ Petition,IPC,Sec_125,2019-10-04,2019,10,,,,454.0
+Uttar Pradesh,Varanasi,16,Writ Petition,IPC,Sec_141,2019-06-29,2019,6,,,,551.0
+Karnataka,Mysuru,10,Family Dispute,Motor Vehicles Act,Sec_105,2019-10-07,2019,10,,,,451.0
+Delhi,South Delhi,1,Family Dispute,IPC,Sec_357,2019-09-03,2019,9,,,,485.0
+Uttar Pradesh,Kanpur,19,Criminal Case,Motor Vehicles Act,Sec_1,2019-07-22,2019,7,,,,528.0
+Maharashtra,Mumbai,9,Criminal Case,Negotiable Instruments Act,Sec_283,2019-10-19,2019,10,,,,439.0
+Karnataka,Mangaluru,5,Family Dispute,IPC,,2019-06-13,2019,6,,,,567.0
+Karnataka,Bengaluru Urban,6,Civil Suit,Motor Vehicles Act,,2019-11-01,2019,11,,,,426.0
+Maharashtra,Pune,6,Family Dispute,,Sec_60,2019-04-19,2019,4,,,,622.0
+Karnataka,Belagavi,1,Civil Suit,,Sec_89,2019-03-26,2019,3,,,,646.0
+Delhi,Central Delhi,9,Criminal Case,Hindu Marriage Act,Sec_191,2019-06-28,2019,6,,,,552.0
+Maharashtra,Thane,13,Criminal Case,IPC,Sec_450,2019-08-09,2019,8,,,,510.0
+Uttar Pradesh,Lucknow,2,Family Dispute,Hindu Marriage Act,,2019-05-29,2019,5,,,,582.0
+Karnataka,Mangaluru,15,Motor Accident Claim,Negotiable Instruments Act,Sec_358,2019-09-26,2019,9,,,,462.0
+Karnataka,Belagavi,18,Motor Accident Claim,Hindu Marriage Act,Sec_311,2019-05-14,2019,5,,,,597.0
+Maharashtra,Pune,17,Family Dispute,Hindu Marriage Act,Sec_232,2019-11-12,2019,11,,,,415.0
+Maharashtra,Nashik,9,Family Dispute,Motor Vehicles Act,Sec_420,2019-11-29,2019,11,,,,398.0
+Uttar Pradesh,Varanasi,7,Motor Accident Claim,Negotiable Instruments Act,Sec_21,2019-07-24,2019,7,,,,526.0
+Karnataka,Belagavi,6,Civil Suit,Negotiable Instruments Act,Sec_303,2019-08-22,2019,8,,,,497.0
+Delhi,East Delhi,17,Civil Suit,Motor Vehicles Act,,2019-06-20,2019,6,,,,560.0
+Maharashtra,Pune,14,Motor Accident Claim,IPC,Sec_327,2019-11-24,2019,11,,,,403.0
+Uttar Pradesh,Prayagraj,17,Writ Petition,Hindu Marriage Act,Sec_295,2019-05-10,2019,5,,,,601.0
+Delhi,East Delhi,11,Family Dispute,IPC,Sec_230,2019-02-15,2019,2,,,,685.0
+Uttar Pradesh,Agra,12,Writ Petition,Motor Vehicles Act,Sec_40,2019-11-19,2019,11,,,,408.0
+Maharashtra,Mumbai,11,Family Dispute,Negotiable Instruments Act,Sec_299,2019-07-26,2019,7,,,,524.0
+Maharashtra,Mumbai,3,Writ Petition,Hindu Marriage Act,Sec_132,2019-10-11,2019,10,,,,447.0
+Maharashtra,Nashik,19,Motor Accident Claim,Hindu Marriage Act,Sec_8,2019-02-19,2019,2,,,,681.0
+Maharashtra,Mumbai,9,Motor Accident Claim,,Sec_16,2019-01-31,2019,1,,,,700.0
+Uttar Pradesh,Prayagraj,19,Writ Petition,Motor Vehicles Act,Sec_194,2019-03-05,2019,3,,,,667.0
+Maharashtra,Nagpur,20,Civil Suit,Motor Vehicles Act,Sec_195,2019-08-07,2019,8,,,,512.0
+Uttar Pradesh,Kanpur,5,Motor Accident Claim,Negotiable Instruments Act,Sec_337,2019-10-25,2019,10,,,,433.0
+Uttar Pradesh,Kanpur,8,Motor Accident Claim,Motor Vehicles Act,Sec_7,2019-05-20,2019,5,,,,591.0
+Karnataka,Hubballi,10,Motor Accident Claim,IPC,Sec_88,2019-12-13,2019,12,,,,384.0
+Karnataka,Bengaluru Urban,19,Criminal Case,Negotiable Instruments Act,Sec_84,2019-04-13,2019,4,,,,628.0
+Karnataka,Belagavi,12,Criminal Case,Hindu Marriage Act,Sec_103,2019-10-28,2019,10,,,,430.0
+Maharashtra,Nashik,1,Criminal Case,Hindu Marriage Act,Sec_75,2019-06-25,2019,6,,,,555.0
+Uttar Pradesh,Kanpur,3,Motor Accident Claim,IPC,Sec_2,2019-11-29,2019,11,,,,398.0
+Karnataka,Hubballi,6,Motor Accident Claim,Hindu Marriage Act,Sec_388,2019-06-16,2019,6,,,,564.0
+Delhi,New Delhi,20,Writ Petition,Negotiable Instruments Act,Sec_187,2019-08-18,2019,8,,,,501.0
+Delhi,South Delhi,13,Civil Suit,IPC,Sec_440,2019-11-24,2019,11,,,,403.0
+Delhi,New Delhi,6,Motor Accident Claim,IPC,Sec_425,2019-04-05,2019,4,,,,636.0
+Maharashtra,Pune,14,Family Dispute,Motor Vehicles Act,Sec_237,2019-09-05,2019,9,,,,483.0
+Delhi,Central Delhi,12,Criminal Case,Negotiable Instruments Act,Sec_435,2019-03-06,2019,3,,,,666.0
+Uttar Pradesh,Lucknow,20,Motor Accident Claim,IPC,Sec_134,2019-10-26,2019,10,,,,432.0
+Karnataka,Mysuru,11,Criminal Case,Motor Vehicles Act,Sec_41,2019-05-19,2019,5,,,,592.0
+Uttar Pradesh,Agra,16,Family Dispute,IPC,Sec_183,2019-02-14,2019,2,,,,686.0
+Delhi,Central Delhi,10,Criminal Case,Negotiable Instruments Act,Sec_397,2019-05-21,2019,5,,,,590.0
+Maharashtra,Mumbai,15,Motor Accident Claim,Hindu Marriage Act,Sec_362,2019-09-05,2019,9,,,,483.0
+Delhi,New Delhi,14,Criminal Case,Motor Vehicles Act,Sec_257,2019-01-29,2019,1,,,,702.0
+Karnataka,Bengaluru Urban,1,Motor Accident Claim,IPC,Sec_191,2019-08-10,2019,8,,,,509.0
+Delhi,Central Delhi,19,Criminal Case,Motor Vehicles Act,Sec_459,2019-07-06,2019,7,,,,544.0
+Maharashtra,Thane,20,Criminal Case,IPC,Sec_107,2019-08-25,2019,8,,,,494.0
+Maharashtra,Mumbai,17,Civil Suit,IPC,Sec_205,2019-08-03,2019,8,,,,516.0
+Delhi,South Delhi,15,Family Dispute,Motor Vehicles Act,Sec_329,2019-06-17,2019,6,,,,563.0
+Uttar Pradesh,Varanasi,20,Family Dispute,Hindu Marriage Act,Sec_63,2019-01-31,2019,1,,,,700.0
+Karnataka,Mysuru,15,Criminal Case,Hindu Marriage Act,Sec_488,2019-02-24,2019,2,,,,676.0
+Delhi,Central Delhi,9,Civil Suit,Motor Vehicles Act,Sec_143,2019-09-09,2019,9,,,,479.0
+Delhi,East Delhi,17,Civil Suit,Motor Vehicles Act,Sec_281,2019-06-30,2019,6,,,,550.0
+Uttar Pradesh,Lucknow,3,Family Dispute,Hindu Marriage Act,Sec_316,2019-12-09,2019,12,,,,388.0
+Uttar Pradesh,Kanpur,15,Motor Accident Claim,Motor Vehicles Act,Sec_369,2019-06-04,2019,6,,,,576.0
+Karnataka,Hubballi,20,Family Dispute,Motor Vehicles Act,Sec_150,2019-10-06,2019,10,,,,452.0
+Delhi,South Delhi,19,Criminal Case,Hindu Marriage Act,Sec_129,2019-11-21,2019,11,,,,406.0
+Uttar Pradesh,Lucknow,10,Civil Suit,Hindu Marriage Act,,2019-02-26,2019,2,,,,674.0
+Uttar Pradesh,Varanasi,10,Family Dispute,Motor Vehicles Act,Sec_241,2019-03-27,2019,3,,,,645.0
+Delhi,East Delhi,8,Family Dispute,Motor Vehicles Act,Sec_5,2019-08-14,2019,8,,,,505.0
+Uttar Pradesh,Kanpur,19,Civil Suit,Hindu Marriage Act,Sec_229,2019-07-31,2019,7,,,,519.0
+Delhi,South Delhi,1,Motor Accident Claim,Motor Vehicles Act,Sec_43,2019-06-01,2019,6,,,,579.0
+Delhi,Central Delhi,7,Motor Accident Claim,Motor Vehicles Act,Sec_167,2019-11-15,2019,11,,,,412.0
+Uttar Pradesh,Prayagraj,17,Criminal Case,Motor Vehicles Act,,2019-06-26,2019,6,,,,554.0
+Karnataka,Mysuru,18,Writ Petition,Hindu Marriage Act,Sec_429,2019-02-21,2019,2,,,,679.0
+Uttar Pradesh,Prayagraj,13,Motor Accident Claim,Negotiable Instruments Act,Sec_112,2019-03-07,2019,3,,,,665.0
+Delhi,New Delhi,20,Writ Petition,Motor Vehicles Act,Sec_473,2019-05-02,2019,5,,,,609.0
+Uttar Pradesh,Kanpur,11,Family Dispute,,Sec_299,2019-10-02,2019,10,,,,456.0
+Delhi,South Delhi,2,Writ Petition,Hindu Marriage Act,Sec_297,2019-02-15,2019,2,,,,685.0
+Delhi,South Delhi,17,Criminal Case,IPC,Sec_61,2019-02-04,2019,2,,,,696.0
+Maharashtra,Thane,16,Civil Suit,IPC,Sec_39,2019-11-05,2019,11,,,,422.0
+Delhi,North Delhi,11,Writ Petition,IPC,Sec_334,2019-11-16,2019,11,,,,411.0
+Karnataka,Hubballi,4,Criminal Case,IPC,Sec_230,2019-03-23,2019,3,,,,649.0
+Uttar Pradesh,Prayagraj,6,Motor Accident Claim,Motor Vehicles Act,Sec_258,2019-11-02,2019,11,,,,425.0
+Delhi,East Delhi,3,Family Dispute,Motor Vehicles Act,,2019-08-28,2019,8,,,,491.0
+Uttar Pradesh,Agra,7,Criminal Case,Motor Vehicles Act,,2019-06-24,2019,6,,,,556.0
+Karnataka,Mysuru,7,Family Dispute,,Sec_469,2019-11-29,2019,11,,,,398.0
+Maharashtra,Nashik,14,Criminal Case,Hindu Marriage Act,Sec_217,2019-12-08,2019,12,,,,389.0
+Delhi,New Delhi,12,Family Dispute,,Sec_462,2019-04-19,2019,4,,,,622.0
+Uttar Pradesh,Kanpur,17,Civil Suit,,Sec_497,2019-04-16,2019,4,,,,625.0
+Delhi,North Delhi,1,Family Dispute,IPC,Sec_489,2019-07-28,2019,7,,,,522.0
+Delhi,New Delhi,7,Family Dispute,Negotiable Instruments Act,Sec_218,2019-04-28,2019,4,,,,613.0
+Uttar Pradesh,Lucknow,11,Family Dispute,IPC,Sec_27,2019-04-29,2019,4,,,,612.0
+Karnataka,Bengaluru Urban,17,Family Dispute,Motor Vehicles Act,Sec_480,2019-05-15,2019,5,,,,596.0
+Delhi,Central Delhi,18,Family Dispute,Negotiable Instruments Act,Sec_453,2019-08-17,2019,8,,,,502.0
+Maharashtra,Nagpur,17,Motor Accident Claim,Hindu Marriage Act,Sec_139,2019-10-02,2019,10,,,,456.0
+Maharashtra,Nagpur,13,Motor Accident Claim,Hindu Marriage Act,Sec_417,2019-06-01,2019,6,,,,579.0
+Karnataka,Belagavi,19,Motor Accident Claim,Hindu Marriage Act,Sec_319,2019-12-26,2019,12,,,,371.0
+Maharashtra,Mumbai,19,Civil Suit,Hindu Marriage Act,Sec_327,2019-10-20,2019,10,,,,438.0
+Karnataka,Bengaluru Urban,8,Criminal Case,Hindu Marriage Act,,2019-10-30,2019,10,,,,428.0
+Maharashtra,Nashik,4,Civil Suit,Motor Vehicles Act,Sec_301,2019-08-15,2019,8,,,,504.0
+Delhi,South Delhi,9,Motor Accident Claim,IPC,Sec_276,2019-06-29,2019,6,,,,551.0
+Maharashtra,Nashik,6,Civil Suit,Motor Vehicles Act,Sec_101,2019-03-07,2019,3,,,,665.0
+Maharashtra,Pune,2,Motor Accident Claim,Negotiable Instruments Act,Sec_40,2019-12-05,2019,12,,,,392.0
+Maharashtra,Thane,13,Civil Suit,Hindu Marriage Act,Sec_295,2019-05-19,2019,5,,,,592.0
+Uttar Pradesh,Prayagraj,18,Family Dispute,Hindu Marriage Act,,2019-03-03,2019,3,,,,669.0
+Uttar Pradesh,Prayagraj,17,Criminal Case,Motor Vehicles Act,Sec_434,2019-09-03,2019,9,,,,485.0
+Delhi,South Delhi,10,Civil Suit,Motor Vehicles Act,Sec_57,2019-05-31,2019,5,,,,580.0
+Uttar Pradesh,Agra,20,Family Dispute,IPC,Sec_241,2019-02-15,2019,2,,,,685.0
+Maharashtra,Nagpur,13,Criminal Case,IPC,Sec_127,2019-12-24,2019,12,,,,373.0
+Karnataka,Hubballi,9,Criminal Case,Hindu Marriage Act,Sec_333,2019-12-30,2019,12,,,,367.0
+Maharashtra,Nashik,20,Writ Petition,Hindu Marriage Act,Sec_28,2019-11-23,2019,11,,,,404.0
+Karnataka,Bengaluru Urban,1,Motor Accident Claim,Motor Vehicles Act,Sec_271,2019-10-31,2019,10,,,,427.0
+Karnataka,Mysuru,3,Motor Accident Claim,IPC,Sec_60,2019-08-21,2019,8,,,,498.0
+Uttar Pradesh,Agra,7,Writ Petition,Hindu Marriage Act,Sec_37,2019-03-29,2019,3,,,,643.0
+Karnataka,Hubballi,6,Civil Suit,Motor Vehicles Act,Sec_442,2019-04-07,2019,4,,,,634.0
+Delhi,New Delhi,3,Criminal Case,Motor Vehicles Act,Sec_319,2019-09-19,2019,9,,,,469.0
+Uttar Pradesh,Kanpur,14,Family Dispute,Hindu Marriage Act,Sec_276,2019-10-31,2019,10,,,,427.0
+Uttar Pradesh,Prayagraj,8,Family Dispute,IPC,Sec_341,2019-02-03,2019,2,,,,697.0
+Karnataka,Mysuru,12,Civil Suit,Hindu Marriage Act,Sec_87,2019-02-28,2019,2,,,,672.0
+Maharashtra,Nashik,20,Civil Suit,IPC,Sec_470,2019-08-30,2019,8,,,,489.0
+Delhi,North Delhi,18,Civil Suit,Hindu Marriage Act,Sec_308,2019-07-19,2019,7,,,,531.0
+Uttar Pradesh,Lucknow,13,Motor Accident Claim,IPC,Sec_75,2019-11-03,2019,11,,,,424.0
+Delhi,South Delhi,12,Family Dispute,,Sec_454,2019-08-04,2019,8,,,,515.0
+Maharashtra,Nagpur,14,Criminal Case,Negotiable Instruments Act,Sec_154,2019-07-22,2019,7,,,,528.0
+Maharashtra,Thane,10,Civil Suit,IPC,,2019-10-01,2019,10,,,,457.0
+Delhi,Central Delhi,9,Motor Accident Claim,IPC,Sec_253,2019-08-29,2019,8,,,,490.0
+Maharashtra,Pune,2,Writ Petition,Negotiable Instruments Act,Sec_125,2019-05-21,2019,5,,,,590.0
+Delhi,Central Delhi,18,Motor Accident Claim,IPC,Sec_39,2019-12-07,2019,12,,,,390.0
+Maharashtra,Mumbai,12,Criminal Case,Motor Vehicles Act,Sec_69,2019-10-31,2019,10,,,,427.0
+Delhi,Central Delhi,12,Criminal Case,Hindu Marriage Act,Sec_402,2019-08-17,2019,8,,,,502.0
+Uttar Pradesh,Lucknow,17,Criminal Case,Negotiable Instruments Act,Sec_287,2019-11-11,2019,11,,,,416.0
+Delhi,South Delhi,15,Writ Petition,Hindu Marriage Act,Sec_172,2019-06-17,2019,6,,,,563.0
+Karnataka,Hubballi,20,Family Dispute,Motor Vehicles Act,Sec_347,2019-11-26,2019,11,,,,401.0
+Delhi,South Delhi,17,Criminal Case,Motor Vehicles Act,Sec_454,2019-07-04,2019,7,,,,546.0
+Karnataka,Bengaluru Urban,9,Family Dispute,Hindu Marriage Act,Sec_53,2019-02-21,2019,2,,,,679.0
+Maharashtra,Nashik,8,Civil Suit,Hindu Marriage Act,Sec_133,2019-07-28,2019,7,,,,522.0
+Uttar Pradesh,Kanpur,14,Criminal Case,Motor Vehicles Act,Sec_18,2019-06-03,2019,6,,,,577.0
+Delhi,South Delhi,11,Criminal Case,,,2019-06-17,2019,6,,,,563.0
+Karnataka,Hubballi,7,Civil Suit,Motor Vehicles Act,Sec_459,2019-11-23,2019,11,,,,404.0
+Karnataka,Mysuru,20,Motor Accident Claim,Hindu Marriage Act,Sec_313,2019-02-18,2019,2,,,,682.0
+Maharashtra,Thane,12,Criminal Case,Motor Vehicles Act,Sec_89,2019-04-16,2019,4,,,,625.0
+Karnataka,Belagavi,4,Writ Petition,,Sec_193,2019-07-02,2019,7,,,,548.0
+Delhi,North Delhi,16,Civil Suit,Motor Vehicles Act,,2019-09-09,2019,9,,,,479.0
+Uttar Pradesh,Prayagraj,8,Criminal Case,IPC,Sec_1,2019-04-11,2019,4,,,,630.0
+Maharashtra,Mumbai,9,Writ Petition,IPC,Sec_329,2019-03-14,2019,3,,,,658.0
+Delhi,Central Delhi,17,Motor Accident Claim,IPC,Sec_429,2019-10-07,2019,10,,,,451.0
+Delhi,East Delhi,11,Motor Accident Claim,Motor Vehicles Act,Sec_354,2019-05-13,2019,5,,,,598.0
+Uttar Pradesh,Prayagraj,11,Writ Petition,Negotiable Instruments Act,Sec_351,2019-05-04,2019,5,,,,607.0
+Maharashtra,Nagpur,8,Civil Suit,IPC,Sec_62,2019-12-22,2019,12,,,,375.0
+Uttar Pradesh,Kanpur,19,Motor Accident Claim,Motor Vehicles Act,Sec_14,2019-05-15,2019,5,,,,596.0
+Maharashtra,Nagpur,5,Family Dispute,Negotiable Instruments Act,,2019-03-20,2019,3,,,,652.0
+Karnataka,Mysuru,16,Criminal Case,Motor Vehicles Act,Sec_94,2019-02-20,2019,2,,,,680.0
+Maharashtra,Pune,13,Motor Accident Claim,Hindu Marriage Act,Sec_456,2019-05-11,2019,5,,,,600.0
+Maharashtra,Pune,16,Family Dispute,Hindu Marriage Act,,2019-08-12,2019,8,,,,507.0
+Uttar Pradesh,Lucknow,9,Motor Accident Claim,Motor Vehicles Act,Sec_482,2019-09-10,2019,9,,,,478.0
+Delhi,North Delhi,4,Family Dispute,Motor Vehicles Act,Sec_70,2019-05-11,2019,5,,,,600.0
+Maharashtra,Nagpur,19,Family Dispute,Motor Vehicles Act,Sec_388,2019-08-09,2019,8,,,,510.0
+Maharashtra,Nashik,5,Motor Accident Claim,Motor Vehicles Act,Sec_445,2019-04-27,2019,4,,,,614.0
+Delhi,South Delhi,6,Writ Petition,IPC,Sec_31,2019-08-10,2019,8,,,,509.0
+Karnataka,Hubballi,11,Motor Accident Claim,Motor Vehicles Act,Sec_327,2019-04-12,2019,4,,,,629.0
+Delhi,East Delhi,15,Writ Petition,Hindu Marriage Act,Sec_320,2019-12-28,2019,12,,,,369.0
+Maharashtra,Nashik,13,Criminal Case,Negotiable Instruments Act,Sec_217,2019-02-21,2019,2,,,,679.0
+Maharashtra,Pune,12,Motor Accident Claim,Motor Vehicles Act,Sec_89,2019-04-25,2019,4,,,,616.0
+Delhi,Central Delhi,18,Civil Suit,Hindu Marriage Act,Sec_117,2019-12-24,2019,12,,,,373.0
+Delhi,North Delhi,7,Family Dispute,IPC,,2019-04-24,2019,4,,,,617.0
+Karnataka,Mangaluru,20,Motor Accident Claim,Motor Vehicles Act,Sec_482,2019-12-10,2019,12,,,,387.0
+Karnataka,Belagavi,8,Family Dispute,Negotiable Instruments Act,Sec_81,2019-05-18,2019,5,,,,593.0
+Uttar Pradesh,Prayagraj,1,Criminal Case,Hindu Marriage Act,Sec_479,2019-06-12,2019,6,,,,568.0
+Uttar Pradesh,Lucknow,10,Civil Suit,Motor Vehicles Act,Sec_358,2019-06-06,2019,6,,,,574.0
+Karnataka,Bengaluru Urban,7,Civil Suit,IPC,Sec_495,2019-08-17,2019,8,,,,502.0
+Karnataka,Mangaluru,4,Criminal Case,Negotiable Instruments Act,Sec_213,2019-07-11,2019,7,,,,539.0
+Delhi,New Delhi,5,Writ Petition,IPC,,2019-05-22,2019,5,,,,589.0
+Uttar Pradesh,Varanasi,4,Criminal Case,Hindu Marriage Act,Sec_444,2019-06-16,2019,6,,,,564.0
+Uttar Pradesh,Varanasi,2,Civil Suit,Motor Vehicles Act,,2019-03-11,2019,3,,,,661.0
+Uttar Pradesh,Kanpur,16,Criminal Case,Hindu Marriage Act,,2019-12-20,2019,12,,,,377.0
+Maharashtra,Mumbai,6,Family Dispute,Negotiable Instruments Act,Sec_6,2019-12-17,2019,12,,,,380.0
+Karnataka,Bengaluru Urban,15,Motor Accident Claim,Motor Vehicles Act,Sec_128,2019-12-23,2019,12,,,,374.0
+Karnataka,Mysuru,20,Writ Petition,IPC,Sec_185,2019-12-07,2019,12,,,,390.0
+Delhi,East Delhi,9,Writ Petition,Motor Vehicles Act,Sec_384,2019-06-04,2019,6,,,,576.0
+Karnataka,Hubballi,8,Civil Suit,Motor Vehicles Act,Sec_205,2019-01-22,2019,1,,,,709.0
+Karnataka,Mangaluru,8,Civil Suit,Motor Vehicles Act,Sec_309,2019-11-22,2019,11,,,,405.0
+Delhi,East Delhi,2,Criminal Case,Motor Vehicles Act,Sec_4,2019-08-21,2019,8,,,,498.0
+Uttar Pradesh,Lucknow,13,Writ Petition,Hindu Marriage Act,Sec_256,2019-12-28,2019,12,,,,369.0
+Delhi,South Delhi,6,Civil Suit,Negotiable Instruments Act,,2019-12-07,2019,12,,,,390.0
+Maharashtra,Thane,13,Civil Suit,Negotiable Instruments Act,Sec_22,2019-06-10,2019,6,,,,570.0
+Uttar Pradesh,Varanasi,7,Family Dispute,Hindu Marriage Act,Sec_26,2019-11-16,2019,11,,,,411.0
+Karnataka,Hubballi,11,Writ Petition,Negotiable Instruments Act,Sec_273,2019-06-01,2019,6,,,,579.0
+Delhi,North Delhi,4,Civil Suit,IPC,Sec_461,2019-08-21,2019,8,,,,498.0
+Karnataka,Hubballi,7,Family Dispute,Motor Vehicles Act,Sec_95,2019-11-13,2019,11,,,,414.0
+Delhi,South Delhi,18,Writ Petition,Negotiable Instruments Act,Sec_277,2019-12-29,2019,12,,,,368.0
+Karnataka,Mangaluru,2,Writ Petition,Negotiable Instruments Act,Sec_272,2019-09-07,2019,9,,,,481.0
+Delhi,Central Delhi,12,Family Dispute,Motor Vehicles Act,Sec_242,2019-07-20,2019,7,,,,530.0
+Maharashtra,Nashik,17,Family Dispute,Hindu Marriage Act,Sec_307,2019-10-31,2019,10,,,,427.0
+Maharashtra,Nagpur,8,Motor Accident Claim,Motor Vehicles Act,Sec_115,2019-04-21,2019,4,,,,620.0
+Maharashtra,Thane,15,Motor Accident Claim,Negotiable Instruments Act,Sec_108,2019-12-02,2019,12,,,,395.0
+Uttar Pradesh,Varanasi,16,Motor Accident Claim,Negotiable Instruments Act,,2019-11-12,2019,11,,,,415.0
+Uttar Pradesh,Agra,16,Civil Suit,Motor Vehicles Act,Sec_487,2019-05-24,2019,5,,,,587.0
+Uttar Pradesh,Agra,10,Family Dispute,Hindu Marriage Act,Sec_279,2019-01-18,2019,1,,,,713.0
+Uttar Pradesh,Kanpur,10,Civil Suit,Motor Vehicles Act,Sec_239,2019-10-13,2019,10,,,,445.0
+Uttar Pradesh,Kanpur,8,Writ Petition,IPC,Sec_349,2019-10-15,2019,10,,,,443.0
+Maharashtra,Nagpur,15,Writ Petition,IPC,Sec_54,2019-06-14,2019,6,,,,566.0
+Uttar Pradesh,Lucknow,17,Motor Accident Claim,,Sec_462,2019-01-27,2019,1,,,,704.0
+Delhi,New Delhi,13,Writ Petition,Hindu Marriage Act,Sec_399,2019-06-21,2019,6,,,,559.0
+Maharashtra,Pune,3,Criminal Case,Motor Vehicles Act,Sec_120,2019-05-23,2019,5,,,,588.0
+Karnataka,Mangaluru,9,Writ Petition,,Sec_292,2019-12-23,2019,12,,,,374.0
+Maharashtra,Mumbai,7,Writ Petition,IPC,Sec_439,2019-07-04,2019,7,,,,546.0
+Karnataka,Bengaluru Urban,4,Writ Petition,Hindu Marriage Act,Sec_27,2019-01-20,2019,1,,,,711.0
+Uttar Pradesh,Lucknow,5,Criminal Case,Motor Vehicles Act,Sec_225,2019-04-24,2019,4,,,,617.0
+Maharashtra,Mumbai,10,Family Dispute,IPC,Sec_151,2019-10-24,2019,10,,,,434.0
+Delhi,South Delhi,14,Criminal Case,Motor Vehicles Act,Sec_189,2019-10-01,2019,10,,,,457.0
+Uttar Pradesh,Prayagraj,8,Motor Accident Claim,IPC,Sec_246,2019-01-26,2019,1,,,,705.0
+Uttar Pradesh,Varanasi,6,Family Dispute,Hindu Marriage Act,Sec_80,2019-04-30,2019,4,,,,611.0
+Delhi,East Delhi,18,Family Dispute,IPC,Sec_432,2019-02-06,2019,2,,,,694.0
+Delhi,Central Delhi,15,Motor Accident Claim,IPC,Sec_353,2019-02-06,2019,2,,,,694.0
+Maharashtra,Pune,11,Family Dispute,Hindu Marriage Act,Sec_302,2019-07-08,2019,7,,,,542.0
+Delhi,North Delhi,3,Writ Petition,Hindu Marriage Act,Sec_60,2019-07-22,2019,7,,,,528.0
+Maharashtra,Thane,3,Motor Accident Claim,Negotiable Instruments Act,Sec_109,2019-06-19,2019,6,,,,561.0
+Maharashtra,Mumbai,12,Motor Accident Claim,Motor Vehicles Act,,2019-07-13,2019,7,,,,537.0
+Karnataka,Belagavi,20,Civil Suit,Motor Vehicles Act,,2019-10-31,2019,10,,,,427.0
+Karnataka,Mysuru,18,Writ Petition,Hindu Marriage Act,,2019-08-29,2019,8,,,,490.0
+Delhi,South Delhi,9,Civil Suit,Negotiable Instruments Act,Sec_130,2019-06-29,2019,6,,,,551.0
+Delhi,North Delhi,4,Civil Suit,IPC,,2019-04-18,2019,4,,,,623.0
+Uttar Pradesh,Kanpur,15,Writ Petition,Negotiable Instruments Act,Sec_165,2019-11-16,2019,11,,,,411.0
+Delhi,North Delhi,13,Civil Suit,Negotiable Instruments Act,Sec_242,2019-01-13,2019,1,,,,718.0
+Delhi,Central Delhi,15,Writ Petition,Negotiable Instruments Act,Sec_361,2019-12-21,2019,12,,,,376.0
+Delhi,Central Delhi,7,Civil Suit,Negotiable Instruments Act,Sec_419,2019-08-29,2019,8,,,,490.0
+Uttar Pradesh,Varanasi,2,Motor Accident Claim,Hindu Marriage Act,Sec_76,2019-08-05,2019,8,,,,514.0
+Delhi,North Delhi,7,Motor Accident Claim,Negotiable Instruments Act,Sec_413,2019-10-29,2019,10,,,,429.0
+Delhi,Central Delhi,13,Civil Suit,IPC,Sec_272,2019-04-03,2019,4,,,,638.0
+Delhi,South Delhi,20,Civil Suit,Hindu Marriage Act,Sec_16,2019-05-08,2019,5,,,,603.0
+Karnataka,Belagavi,6,Civil Suit,Negotiable Instruments Act,Sec_90,2019-12-05,2019,12,,,,392.0
+Uttar Pradesh,Varanasi,19,Motor Accident Claim,Motor Vehicles Act,Sec_217,2019-05-08,2019,5,,,,603.0
+Karnataka,Mangaluru,5,Writ Petition,Hindu Marriage Act,Sec_212,2019-12-26,2019,12,,,,371.0
+Karnataka,Bengaluru Urban,11,Motor Accident Claim,Negotiable Instruments Act,Sec_109,2019-10-08,2019,10,,,,450.0
+Uttar Pradesh,Varanasi,13,Motor Accident Claim,Hindu Marriage Act,Sec_274,2019-11-27,2019,11,,,,400.0
+Karnataka,Mysuru,8,Writ Petition,Hindu Marriage Act,Sec_418,2019-03-05,2019,3,,,,667.0
+Maharashtra,Nagpur,13,Writ Petition,Motor Vehicles Act,Sec_258,2019-07-12,2019,7,,,,538.0
+Maharashtra,Thane,10,Writ Petition,Motor Vehicles Act,Sec_426,2019-05-30,2019,5,,,,581.0
+Uttar Pradesh,Lucknow,11,Writ Petition,Motor Vehicles Act,Sec_16,2019-12-12,2019,12,,,,385.0
+Karnataka,Bengaluru Urban,9,Criminal Case,Negotiable Instruments Act,Sec_173,2019-08-30,2019,8,,,,489.0
+Maharashtra,Pune,16,Civil Suit,IPC,Sec_413,2019-03-17,2019,3,,,,655.0
+Maharashtra,Mumbai,8,Motor Accident Claim,Negotiable Instruments Act,,2019-06-14,2019,6,,,,566.0
+Karnataka,Mangaluru,17,Civil Suit,Motor Vehicles Act,Sec_169,2019-09-09,2019,9,,,,479.0
+Maharashtra,Mumbai,5,Family Dispute,,Sec_313,2019-06-10,2019,6,,,,570.0
+Karnataka,Bengaluru Urban,17,Civil Suit,Hindu Marriage Act,Sec_277,2019-10-22,2019,10,,,,436.0
+Uttar Pradesh,Varanasi,15,Criminal Case,Hindu Marriage Act,Sec_162,2019-04-28,2019,4,,,,613.0
+Karnataka,Mangaluru,19,Criminal Case,IPC,Sec_281,2019-09-18,2019,9,,,,470.0
+Maharashtra,Nashik,2,Family Dispute,IPC,Sec_388,2019-10-09,2019,10,,,,449.0
+Karnataka,Bengaluru Urban,19,Criminal Case,Negotiable Instruments Act,Sec_461,2019-12-22,2019,12,,,,375.0
+Delhi,Central Delhi,14,Motor Accident Claim,Negotiable Instruments Act,,2019-12-08,2019,12,,,,389.0
+Maharashtra,Mumbai,13,Motor Accident Claim,,,2019-01-29,2019,1,,,,702.0
+Uttar Pradesh,Lucknow,11,Writ Petition,Negotiable Instruments Act,Sec_223,2019-03-03,2019,3,,,,669.0
+Maharashtra,Nashik,11,Family Dispute,Motor Vehicles Act,Sec_273,2019-11-26,2019,11,,,,401.0
+Delhi,South Delhi,3,Family Dispute,Motor Vehicles Act,Sec_234,2019-04-02,2019,4,,,,639.0
+Uttar Pradesh,Lucknow,12,Civil Suit,,Sec_1,2019-06-05,2019,6,,,,575.0
+Delhi,East Delhi,20,Family Dispute,IPC,Sec_208,2019-03-10,2019,3,,,,662.0
+Uttar Pradesh,Agra,4,Family Dispute,Negotiable Instruments Act,,2019-05-05,2019,5,,,,606.0
+Delhi,East Delhi,19,Motor Accident Claim,Negotiable Instruments Act,Sec_269,2019-09-16,2019,9,,,,472.0
+Karnataka,Belagavi,1,Civil Suit,Motor Vehicles Act,,2019-03-13,2019,3,,,,659.0
+Uttar Pradesh,Kanpur,13,Motor Accident Claim,IPC,,2019-10-24,2019,10,,,,434.0
+Uttar Pradesh,Lucknow,17,Motor Accident Claim,Hindu Marriage Act,Sec_316,2019-12-27,2019,12,,,,370.0
+Uttar Pradesh,Agra,17,Civil Suit,IPC,,2019-01-14,2019,1,,,,717.0
+Maharashtra,Mumbai,4,Civil Suit,Hindu Marriage Act,Sec_368,2019-04-09,2019,4,,,,632.0
+Maharashtra,Thane,8,Family Dispute,Hindu Marriage Act,Sec_146,2019-02-26,2019,2,,,,674.0
+Delhi,South Delhi,7,Family Dispute,IPC,,2019-01-20,2019,1,,,,711.0
+Maharashtra,Nashik,15,Criminal Case,Hindu Marriage Act,Sec_3,2019-03-31,2019,3,,,,641.0
+Karnataka,Belagavi,13,Civil Suit,Motor Vehicles Act,Sec_388,2019-05-04,2019,5,,,,607.0
+Karnataka,Bengaluru Urban,7,Motor Accident Claim,IPC,Sec_131,2019-06-08,2019,6,,,,572.0
+Delhi,New Delhi,10,Civil Suit,IPC,Sec_38,2019-10-31,2019,10,,,,427.0
+Maharashtra,Pune,20,Criminal Case,Motor Vehicles Act,Sec_308,2019-11-04,2019,11,,,,423.0
+Karnataka,Belagavi,3,Family Dispute,Hindu Marriage Act,Sec_444,2019-11-02,2019,11,,,,425.0
+Maharashtra,Mumbai,4,Criminal Case,Hindu Marriage Act,Sec_193,2019-11-10,2019,11,,,,417.0
+Delhi,Central Delhi,17,Civil Suit,IPC,Sec_265,2019-06-25,2019,6,,,,555.0
+Karnataka,Hubballi,12,Criminal Case,Motor Vehicles Act,Sec_368,2019-07-18,2019,7,,,,532.0
+Uttar Pradesh,Lucknow,10,Family Dispute,Hindu Marriage Act,Sec_19,2019-02-06,2019,2,,,,694.0
+Karnataka,Bengaluru Urban,16,Civil Suit,Motor Vehicles Act,Sec_122,2019-12-23,2019,12,,,,374.0
+Karnataka,Mangaluru,13,Criminal Case,Negotiable Instruments Act,Sec_120,2019-08-01,2019,8,,,,518.0
+Karnataka,Mangaluru,10,Motor Accident Claim,IPC,Sec_266,2019-05-10,2019,5,,,,601.0
+Delhi,East Delhi,8,Criminal Case,Hindu Marriage Act,Sec_51,2019-07-11,2019,7,,,,539.0
+Maharashtra,Pune,13,Family Dispute,IPC,Sec_78,2019-03-30,2019,3,,,,642.0
+Maharashtra,Thane,15,Writ Petition,Hindu Marriage Act,Sec_289,2019-11-06,2019,11,,,,421.0
+Delhi,Central Delhi,5,Writ Petition,Hindu Marriage Act,Sec_178,2019-03-14,2019,3,,,,658.0
+Delhi,North Delhi,4,Motor Accident Claim,IPC,Sec_438,2019-09-01,2019,9,,,,487.0
+Karnataka,Mangaluru,15,Writ Petition,IPC,Sec_364,2019-01-12,2019,1,,,,719.0
+Delhi,Central Delhi,18,Writ Petition,IPC,Sec_492,2019-07-30,2019,7,,,,520.0
+Uttar Pradesh,Varanasi,10,Motor Accident Claim,Motor Vehicles Act,Sec_236,2019-01-31,2019,1,,,,700.0
+Delhi,South Delhi,3,Writ Petition,Hindu Marriage Act,Sec_103,2019-02-23,2019,2,,,,677.0
+Delhi,Central Delhi,14,Motor Accident Claim,Hindu Marriage Act,Sec_28,2019-01-22,2019,1,,,,709.0
+Karnataka,Mysuru,3,Motor Accident Claim,Negotiable Instruments Act,Sec_125,2019-03-19,2019,3,,,,653.0
+Uttar Pradesh,Kanpur,17,Motor Accident Claim,IPC,Sec_276,2019-10-24,2019,10,,,,434.0
+Uttar Pradesh,Varanasi,10,Writ Petition,Hindu Marriage Act,Sec_271,2019-05-26,2019,5,,,,585.0
+Uttar Pradesh,Prayagraj,11,Criminal Case,Negotiable Instruments Act,Sec_74,2019-03-24,2019,3,,,,648.0
+Karnataka,Mysuru,2,Criminal Case,IPC,Sec_346,2019-07-10,2019,7,,,,540.0
+Uttar Pradesh,Lucknow,9,Motor Accident Claim,Negotiable Instruments Act,Sec_211,2019-12-23,2019,12,,,,374.0
+Delhi,North Delhi,14,Writ Petition,Hindu Marriage Act,Sec_421,2019-04-30,2019,4,,,,611.0
+Uttar Pradesh,Lucknow,15,Civil Suit,IPC,,2019-08-07,2019,8,,,,512.0
+Delhi,South Delhi,7,Writ Petition,Hindu Marriage Act,Sec_71,2019-06-22,2019,6,,,,558.0
+Maharashtra,Thane,8,Criminal Case,Motor Vehicles Act,Sec_368,2019-07-10,2019,7,,,,540.0
+Delhi,North Delhi,19,Family Dispute,,Sec_444,2019-09-01,2019,9,,,,487.0
+Delhi,South Delhi,6,Writ Petition,Negotiable Instruments Act,Sec_311,2019-03-11,2019,3,,,,661.0
+Maharashtra,Thane,17,Family Dispute,Motor Vehicles Act,Sec_28,2019-10-31,2019,10,,,,427.0
+Karnataka,Bengaluru Urban,3,Criminal Case,Hindu Marriage Act,Sec_494,2019-12-07,2019,12,,,,390.0
+Delhi,South Delhi,7,Criminal Case,IPC,,2019-12-10,2019,12,,,,387.0
+Maharashtra,Mumbai,14,Civil Suit,Hindu Marriage Act,Sec_179,2019-07-31,2019,7,,,,519.0
+Maharashtra,Thane,1,Criminal Case,Motor Vehicles Act,Sec_383,2019-08-27,2019,8,,,,492.0
+Maharashtra,Mumbai,17,Civil Suit,IPC,Sec_252,2019-11-12,2019,11,,,,415.0
+Uttar Pradesh,Agra,13,Writ Petition,IPC,Sec_198,2019-04-18,2019,4,,,,623.0
+Delhi,East Delhi,5,Motor Accident Claim,Hindu Marriage Act,Sec_291,2019-01-16,2019,1,,,,715.0
+Uttar Pradesh,Prayagraj,17,Criminal Case,Negotiable Instruments Act,Sec_231,2019-06-11,2019,6,,,,569.0
+Karnataka,Bengaluru Urban,13,Civil Suit,Hindu Marriage Act,Sec_42,2019-03-24,2019,3,,,,648.0
+Uttar Pradesh,Agra,16,Motor Accident Claim,Negotiable Instruments Act,,2019-03-25,2019,3,,,,647.0
+Uttar Pradesh,Prayagraj,15,Writ Petition,Negotiable Instruments Act,Sec_137,2019-12-22,2019,12,,,,375.0
+Maharashtra,Nagpur,9,Motor Accident Claim,Hindu Marriage Act,Sec_298,2019-12-01,2019,12,,,,396.0
+Delhi,South Delhi,9,Writ Petition,Motor Vehicles Act,Sec_128,2019-02-17,2019,2,,,,683.0
+Karnataka,Hubballi,19,Motor Accident Claim,Hindu Marriage Act,Sec_498,2019-04-09,2019,4,,,,632.0
+Karnataka,Mangaluru,7,Motor Accident Claim,Negotiable Instruments Act,Sec_88,2019-05-18,2019,5,,,,593.0
+Karnataka,Mangaluru,5,Criminal Case,IPC,Sec_88,2019-01-20,2019,1,,,,711.0
+Uttar Pradesh,Kanpur,2,Motor Accident Claim,Motor Vehicles Act,Sec_499,2019-06-22,2019,6,,,,558.0
+Maharashtra,Nagpur,8,Criminal Case,Hindu Marriage Act,Sec_497,2019-01-30,2019,1,,,,701.0
+Maharashtra,Pune,2,Family Dispute,Motor Vehicles Act,Sec_111,2019-05-17,2019,5,,,,594.0
+Delhi,South Delhi,5,Criminal Case,Negotiable Instruments Act,Sec_232,2019-10-11,2019,10,,,,447.0
+Uttar Pradesh,Lucknow,2,Family Dispute,Hindu Marriage Act,Sec_282,2019-08-21,2019,8,,,,498.0
+Maharashtra,Nagpur,3,Family Dispute,IPC,Sec_223,2019-09-30,2019,9,,,,458.0
+Maharashtra,Nagpur,8,Motor Accident Claim,Negotiable Instruments Act,Sec_53,2019-04-07,2019,4,,,,634.0
+Delhi,Central Delhi,8,Criminal Case,Negotiable Instruments Act,Sec_150,2019-03-04,2019,3,,,,668.0
+Karnataka,Mangaluru,7,Criminal Case,Negotiable Instruments Act,Sec_349,2019-01-18,2019,1,,,,713.0
+Delhi,North Delhi,14,Writ Petition,IPC,Sec_266,2019-06-21,2019,6,,,,559.0
+Uttar Pradesh,Lucknow,14,Motor Accident Claim,Negotiable Instruments Act,Sec_178,2019-03-02,2019,3,,,,670.0
+Delhi,Central Delhi,13,Civil Suit,Hindu Marriage Act,Sec_124,2019-06-07,2019,6,,,,573.0
+Maharashtra,Nashik,15,Civil Suit,Negotiable Instruments Act,Sec_347,2019-09-20,2019,9,,,,468.0
+Maharashtra,Nagpur,5,Family Dispute,Negotiable Instruments Act,Sec_24,2019-11-03,2019,11,,,,424.0
+Maharashtra,Mumbai,7,Civil Suit,Negotiable Instruments Act,Sec_480,2019-10-25,2019,10,,,,433.0
+Maharashtra,Pune,6,Writ Petition,Motor Vehicles Act,Sec_275,2019-10-11,2019,10,,,,447.0
+Maharashtra,Mumbai,2,Writ Petition,Hindu Marriage Act,Sec_14,2019-11-09,2019,11,,,,418.0
+Karnataka,Mysuru,2,Criminal Case,IPC,,2019-12-25,2019,12,,,,372.0
+Delhi,New Delhi,18,Family Dispute,Motor Vehicles Act,Sec_212,2019-04-11,2019,4,,,,630.0
+Karnataka,Mysuru,12,Writ Petition,IPC,Sec_234,2019-09-08,2019,9,,,,480.0
+Uttar Pradesh,Varanasi,9,Civil Suit,Negotiable Instruments Act,Sec_163,2019-05-14,2019,5,,,,597.0
+Delhi,East Delhi,13,Motor Accident Claim,,Sec_447,2019-07-20,2019,7,,,,530.0
+Delhi,Central Delhi,11,Motor Accident Claim,Motor Vehicles Act,Sec_405,2019-09-15,2019,9,,,,473.0
+Uttar Pradesh,Kanpur,20,Writ Petition,IPC,Sec_372,2019-07-28,2019,7,,,,522.0
+Uttar Pradesh,Varanasi,6,Civil Suit,IPC,Sec_306,2019-03-06,2019,3,,,,666.0
+Karnataka,Belagavi,6,Motor Accident Claim,Hindu Marriage Act,Sec_423,2019-09-16,2019,9,,,,472.0
+Maharashtra,Nagpur,13,Criminal Case,Motor Vehicles Act,Sec_107,2019-08-16,2019,8,,,,503.0
+Maharashtra,Mumbai,2,Family Dispute,IPC,Sec_434,2019-08-30,2019,8,,,,489.0
+Delhi,North Delhi,15,Civil Suit,IPC,Sec_68,2019-10-15,2019,10,,,,443.0
+Uttar Pradesh,Lucknow,5,Criminal Case,Motor Vehicles Act,Sec_60,2019-07-14,2019,7,,,,536.0
+Maharashtra,Nagpur,8,Criminal Case,,Sec_159,2019-08-29,2019,8,,,,490.0
+Maharashtra,Thane,18,Civil Suit,Motor Vehicles Act,Sec_157,2019-05-22,2019,5,,,,589.0
+Delhi,South Delhi,16,Motor Accident Claim,Motor Vehicles Act,Sec_115,2019-12-06,2019,12,,,,391.0
+Uttar Pradesh,Kanpur,13,Family Dispute,IPC,Sec_436,2019-12-20,2019,12,,,,377.0
+Uttar Pradesh,Varanasi,3,Family Dispute,Hindu Marriage Act,Sec_295,2019-09-09,2019,9,,,,479.0
+Maharashtra,Mumbai,10,Writ Petition,,Sec_10,2019-09-18,2019,9,,,,470.0
+Uttar Pradesh,Agra,10,Motor Accident Claim,Hindu Marriage Act,,2019-08-22,2019,8,,,,497.0
+Karnataka,Mangaluru,4,Family Dispute,IPC,Sec_495,2019-06-01,2019,6,,,,579.0
+Karnataka,Mysuru,2,Writ Petition,Hindu Marriage Act,Sec_360,2019-02-24,2019,2,,,,676.0
+Maharashtra,Pune,20,Motor Accident Claim,Negotiable Instruments Act,Sec_334,2019-10-07,2019,10,,,,451.0
+Uttar Pradesh,Agra,5,Writ Petition,Motor Vehicles Act,Sec_107,2019-10-19,2019,10,,,,439.0
+Maharashtra,Nagpur,19,Criminal Case,Motor Vehicles Act,Sec_13,2019-05-04,2019,5,,,,607.0
+Delhi,Central Delhi,11,Criminal Case,Hindu Marriage Act,Sec_380,2019-04-27,2019,4,,,,614.0
+Maharashtra,Pune,2,Motor Accident Claim,IPC,Sec_412,2019-08-26,2019,8,,,,493.0
+Delhi,East Delhi,7,Criminal Case,IPC,Sec_195,2019-07-09,2019,7,,,,541.0
+Uttar Pradesh,Agra,8,Civil Suit,IPC,Sec_175,2019-01-15,2019,1,,,,716.0
+Delhi,North Delhi,9,Civil Suit,Negotiable Instruments Act,Sec_138,2019-07-08,2019,7,,,,542.0
+Uttar Pradesh,Prayagraj,12,Civil Suit,Negotiable Instruments Act,Sec_407,2019-03-27,2019,3,,,,645.0
+Maharashtra,Pune,17,Family Dispute,Negotiable Instruments Act,Sec_384,2019-05-08,2019,5,,,,603.0
+Karnataka,Mysuru,8,Criminal Case,Motor Vehicles Act,Sec_483,2019-02-24,2019,2,,,,676.0
+Maharashtra,Thane,4,Motor Accident Claim,Negotiable Instruments Act,Sec_306,2019-07-03,2019,7,,,,547.0
+Uttar Pradesh,Varanasi,7,Criminal Case,Negotiable Instruments Act,Sec_250,2019-01-16,2019,1,,,,715.0
+Uttar Pradesh,Kanpur,4,Family Dispute,IPC,Sec_225,2019-06-11,2019,6,,,,569.0
+Maharashtra,Thane,15,Writ Petition,Motor Vehicles Act,Sec_53,2019-02-04,2019,2,,,,696.0
+Karnataka,Mysuru,4,Civil Suit,IPC,Sec_496,2019-06-26,2019,6,,,,554.0
+Maharashtra,Nagpur,16,Family Dispute,Motor Vehicles Act,Sec_233,2019-05-13,2019,5,,,,598.0
+Uttar Pradesh,Varanasi,7,Civil Suit,Motor Vehicles Act,Sec_383,2019-05-07,2019,5,,,,604.0
+Uttar Pradesh,Prayagraj,3,Criminal Case,Negotiable Instruments Act,Sec_75,2019-06-11,2019,6,,,,569.0
+Maharashtra,Pune,8,Writ Petition,Hindu Marriage Act,Sec_255,2019-10-16,2019,10,,,,442.0
+Karnataka,Mangaluru,7,Motor Accident Claim,Negotiable Instruments Act,Sec_33,2019-10-15,2019,10,,,,443.0
+Maharashtra,Nashik,9,Writ Petition,Motor Vehicles Act,Sec_42,2019-03-29,2019,3,,,,643.0
+Uttar Pradesh,Varanasi,16,Motor Accident Claim,Motor Vehicles Act,Sec_253,2019-08-28,2019,8,,,,491.0
+Karnataka,Belagavi,1,Criminal Case,Negotiable Instruments Act,Sec_44,2019-08-01,2019,8,,,,518.0
+Maharashtra,Mumbai,3,Family Dispute,Hindu Marriage Act,,2019-11-09,2019,11,,,,418.0
+Maharashtra,Pune,18,Motor Accident Claim,Motor Vehicles Act,Sec_91,2019-09-02,2019,9,,,,486.0
+Uttar Pradesh,Lucknow,3,Civil Suit,IPC,Sec_115,2019-10-17,2019,10,,,,441.0
+Uttar Pradesh,Prayagraj,8,Motor Accident Claim,Negotiable Instruments Act,Sec_217,2019-03-31,2019,3,,,,641.0
+Uttar Pradesh,Agra,8,Motor Accident Claim,Motor Vehicles Act,,2019-03-21,2019,3,,,,651.0
+Maharashtra,Pune,3,Family Dispute,Motor Vehicles Act,Sec_151,2019-08-20,2019,8,,,,499.0
+Delhi,New Delhi,14,Writ Petition,Negotiable Instruments Act,Sec_345,2019-07-20,2019,7,,,,530.0
+Maharashtra,Nagpur,1,Writ Petition,IPC,Sec_200,2019-10-21,2019,10,,,,437.0
+Karnataka,Mangaluru,7,Motor Accident Claim,Motor Vehicles Act,Sec_284,2019-12-11,2019,12,,,,386.0
+Karnataka,Mangaluru,13,Civil Suit,IPC,Sec_434,2019-12-22,2019,12,,,,375.0
+Uttar Pradesh,Varanasi,16,Civil Suit,Motor Vehicles Act,Sec_397,2019-04-24,2019,4,,,,617.0
+Maharashtra,Thane,8,Criminal Case,Motor Vehicles Act,Sec_249,2019-09-06,2019,9,,,,482.0
+Karnataka,Mangaluru,4,Writ Petition,Motor Vehicles Act,Sec_232,2019-12-09,2019,12,,,,388.0
+Delhi,East Delhi,1,Criminal Case,Motor Vehicles Act,Sec_213,2019-12-21,2019,12,,,,376.0
+Uttar Pradesh,Varanasi,4,Motor Accident Claim,IPC,Sec_248,2019-07-05,2019,7,,,,545.0
+Karnataka,Mangaluru,1,Motor Accident Claim,Motor Vehicles Act,Sec_9,2019-12-09,2019,12,,,,388.0
+Uttar Pradesh,Varanasi,2,Criminal Case,Hindu Marriage Act,Sec_207,2019-06-20,2019,6,,,,560.0
+Delhi,South Delhi,1,Criminal Case,Motor Vehicles Act,Sec_413,2019-02-09,2019,2,,,,691.0
+Uttar Pradesh,Agra,15,Family Dispute,IPC,Sec_3,2019-05-07,2019,5,,,,604.0
+Maharashtra,Pune,18,Writ Petition,Hindu Marriage Act,,2019-02-21,2019,2,,,,679.0
+Delhi,North Delhi,3,Civil Suit,IPC,Sec_141,2019-07-20,2019,7,,,,530.0
+Karnataka,Bengaluru Urban,1,Criminal Case,Motor Vehicles Act,,2019-04-26,2019,4,,,,615.0
+Delhi,New Delhi,19,Criminal Case,,Sec_348,2019-10-01,2019,10,,,,457.0
+Delhi,Central Delhi,4,Writ Petition,,Sec_30,2019-05-19,2019,5,,,,592.0
+Delhi,New Delhi,19,Writ Petition,Negotiable Instruments Act,Sec_2,2019-02-22,2019,2,,,,678.0
+Maharashtra,Nashik,10,Writ Petition,IPC,Sec_393,2019-08-02,2019,8,,,,517.0
+Uttar Pradesh,Lucknow,17,Criminal Case,Hindu Marriage Act,Sec_479,2019-06-12,2019,6,,,,568.0
+Uttar Pradesh,Prayagraj,19,Family Dispute,IPC,Sec_464,2019-09-21,2019,9,,,,467.0
+Karnataka,Bengaluru Urban,11,Family Dispute,Hindu Marriage Act,Sec_460,2019-04-25,2019,4,,,,616.0
+Uttar Pradesh,Varanasi,4,Writ Petition,Hindu Marriage Act,Sec_374,2019-06-29,2019,6,,,,551.0
+Uttar Pradesh,Kanpur,3,Motor Accident Claim,Hindu Marriage Act,Sec_9,2019-08-02,2019,8,,,,517.0
+Maharashtra,Mumbai,1,Family Dispute,Hindu Marriage Act,Sec_455,2019-06-02,2019,6,,,,578.0
+Delhi,Central Delhi,2,Family Dispute,Motor Vehicles Act,Sec_448,2019-06-29,2019,6,,,,551.0
+Uttar Pradesh,Prayagraj,5,Writ Petition,Hindu Marriage Act,Sec_433,2019-03-13,2019,3,,,,659.0
+Uttar Pradesh,Agra,6,Civil Suit,Negotiable Instruments Act,,2019-10-23,2019,10,,,,435.0
+Uttar Pradesh,Kanpur,15,Civil Suit,Hindu Marriage Act,Sec_304,2019-10-26,2019,10,,,,432.0
+Uttar Pradesh,Varanasi,16,Criminal Case,Hindu Marriage Act,Sec_91,2019-06-11,2019,6,,,,569.0
+Karnataka,Bengaluru Urban,10,Civil Suit,IPC,Sec_331,2019-02-21,2019,2,,,,679.0
+Uttar Pradesh,Agra,17,Motor Accident Claim,Hindu Marriage Act,Sec_204,2019-01-23,2019,1,,,,708.0
+Delhi,South Delhi,13,Criminal Case,IPC,Sec_310,2019-04-28,2019,4,,,,613.0
+Karnataka,Hubballi,7,Criminal Case,Negotiable Instruments Act,Sec_320,2019-12-13,2019,12,,,,384.0
+Karnataka,Belagavi,6,Writ Petition,Hindu Marriage Act,Sec_354,2019-12-03,2019,12,,,,394.0
+Karnataka,Bengaluru Urban,17,Family Dispute,,Sec_80,2019-05-15,2019,5,,,,596.0
+Uttar Pradesh,Agra,16,Motor Accident Claim,IPC,Sec_164,2019-03-31,2019,3,,,,641.0
+Delhi,South Delhi,4,Criminal Case,Motor Vehicles Act,Sec_30,2019-09-11,2019,9,,,,477.0
+Maharashtra,Pune,16,Civil Suit,Hindu Marriage Act,Sec_208,2019-03-17,2019,3,,,,655.0
+Uttar Pradesh,Prayagraj,18,Civil Suit,Hindu Marriage Act,Sec_212,2019-05-17,2019,5,,,,594.0
+Delhi,Central Delhi,16,Family Dispute,IPC,Sec_423,2019-08-19,2019,8,,,,500.0
+Karnataka,Mangaluru,10,Civil Suit,Negotiable Instruments Act,,2019-09-15,2019,9,,,,473.0
+Delhi,North Delhi,3,Family Dispute,Negotiable Instruments Act,Sec_121,2019-12-15,2019,12,,,,382.0
+Maharashtra,Nagpur,5,Writ Petition,IPC,Sec_326,2019-10-08,2019,10,,,,450.0
+Uttar Pradesh,Prayagraj,13,Motor Accident Claim,IPC,Sec_227,2019-11-16,2019,11,,,,411.0
+Delhi,South Delhi,17,Civil Suit,IPC,Sec_213,2019-05-08,2019,5,,,,603.0
+Uttar Pradesh,Varanasi,8,Writ Petition,Hindu Marriage Act,Sec_98,2019-12-09,2019,12,,,,388.0
+Maharashtra,Pune,17,Criminal Case,Motor Vehicles Act,Sec_281,2019-06-19,2019,6,,,,561.0
+Delhi,Central Delhi,5,Criminal Case,IPC,,2019-06-28,2019,6,,,,552.0
+Delhi,Central Delhi,9,Family Dispute,Negotiable Instruments Act,Sec_329,2019-10-07,2019,10,,,,451.0
+Maharashtra,Nagpur,7,Criminal Case,Hindu Marriage Act,Sec_40,2019-10-04,2019,10,,,,454.0
+Uttar Pradesh,Kanpur,4,Family Dispute,Motor Vehicles Act,Sec_462,2019-06-08,2019,6,,,,572.0
+Uttar Pradesh,Lucknow,14,Family Dispute,Negotiable Instruments Act,Sec_358,2019-01-30,2019,1,,,,701.0
+Delhi,South Delhi,7,Civil Suit,,Sec_360,2019-12-11,2019,12,,,,386.0
+Uttar Pradesh,Varanasi,16,Family Dispute,Hindu Marriage Act,Sec_463,2019-06-11,2019,6,,,,569.0
+Uttar Pradesh,Lucknow,7,Civil Suit,Motor Vehicles Act,Sec_141,2019-07-25,2019,7,,,,525.0
+Delhi,North Delhi,6,Family Dispute,Hindu Marriage Act,Sec_466,2019-01-17,2019,1,,,,714.0
+Uttar Pradesh,Agra,11,Criminal Case,IPC,Sec_300,2019-02-12,2019,2,,,,688.0
+Uttar Pradesh,Lucknow,6,Writ Petition,IPC,Sec_262,2019-01-17,2019,1,,,,714.0
+Maharashtra,Nagpur,7,Writ Petition,Hindu Marriage Act,Sec_206,2019-04-13,2019,4,,,,628.0
+Delhi,East Delhi,19,Family Dispute,Hindu Marriage Act,Sec_134,2019-08-20,2019,8,,,,499.0
+Uttar Pradesh,Prayagraj,20,Criminal Case,Motor Vehicles Act,Sec_106,2019-11-20,2019,11,,,,407.0
+Uttar Pradesh,Kanpur,17,Writ Petition,Negotiable Instruments Act,Sec_84,2019-06-03,2019,6,,,,577.0
+Delhi,Central Delhi,19,Family Dispute,IPC,Sec_223,2019-03-18,2019,3,,,,654.0
+Karnataka,Belagavi,10,Motor Accident Claim,Hindu Marriage Act,Sec_171,2019-01-25,2019,1,,,,706.0
+Delhi,East Delhi,19,Civil Suit,IPC,Sec_50,2019-11-02,2019,11,,,,425.0
+Delhi,North Delhi,7,Criminal Case,Negotiable Instruments Act,Sec_405,2019-06-08,2019,6,,,,572.0
+Uttar Pradesh,Prayagraj,15,Motor Accident Claim,Motor Vehicles Act,Sec_261,2019-01-15,2019,1,,,,716.0
+Delhi,Central Delhi,17,Criminal Case,IPC,Sec_412,2019-07-30,2019,7,,,,520.0
+Maharashtra,Mumbai,2,Criminal Case,IPC,Sec_113,2019-09-20,2019,9,,,,468.0
+Karnataka,Hubballi,8,Civil Suit,IPC,Sec_43,2019-02-24,2019,2,,,,676.0
+Uttar Pradesh,Agra,7,Writ Petition,Motor Vehicles Act,Sec_458,2019-10-04,2019,10,,,,454.0
+Maharashtra,Thane,20,Writ Petition,Motor Vehicles Act,,2019-08-17,2019,8,,,,502.0
+Uttar Pradesh,Varanasi,10,Family Dispute,,Sec_34,2019-06-26,2019,6,,,,554.0
+Karnataka,Bengaluru Urban,19,Writ Petition,Motor Vehicles Act,Sec_335,2019-07-18,2019,7,,,,532.0
+Uttar Pradesh,Varanasi,6,Criminal Case,Motor Vehicles Act,,2019-07-19,2019,7,,,,531.0
+Maharashtra,Mumbai,15,Motor Accident Claim,Negotiable Instruments Act,Sec_459,2019-05-15,2019,5,,,,596.0
+Delhi,East Delhi,6,Criminal Case,IPC,,2019-02-01,2019,2,,,,699.0
+Uttar Pradesh,Varanasi,6,Civil Suit,Negotiable Instruments Act,Sec_239,2019-10-01,2019,10,,,,457.0
+Maharashtra,Nagpur,3,Criminal Case,IPC,Sec_456,2019-05-31,2019,5,,,,580.0
+Maharashtra,Mumbai,10,Motor Accident Claim,Hindu Marriage Act,Sec_329,2019-11-20,2019,11,,,,407.0
+Delhi,East Delhi,7,Civil Suit,Negotiable Instruments Act,Sec_414,2019-05-30,2019,5,,,,581.0
+Uttar Pradesh,Agra,8,Writ Petition,IPC,Sec_229,2019-04-15,2019,4,,,,626.0
+Karnataka,Mangaluru,9,Criminal Case,Negotiable Instruments Act,Sec_385,2019-09-09,2019,9,,,,479.0
+Maharashtra,Nagpur,5,Writ Petition,IPC,Sec_146,2019-10-24,2019,10,,,,434.0
+Maharashtra,Nashik,12,Family Dispute,Motor Vehicles Act,Sec_164,2019-07-20,2019,7,,,,530.0
+Karnataka,Mangaluru,19,Civil Suit,Motor Vehicles Act,Sec_476,2019-05-19,2019,5,,,,592.0
+Uttar Pradesh,Kanpur,4,Writ Petition,IPC,Sec_366,2019-02-12,2019,2,,,,688.0
+Uttar Pradesh,Lucknow,12,Civil Suit,IPC,Sec_183,2019-07-22,2019,7,,,,528.0
+Maharashtra,Pune,12,Criminal Case,Motor Vehicles Act,Sec_94,2019-05-06,2019,5,,,,605.0
+Karnataka,Belagavi,8,Criminal Case,Hindu Marriage Act,Sec_188,2019-08-11,2019,8,,,,508.0
+Karnataka,Belagavi,9,Motor Accident Claim,Motor Vehicles Act,Sec_204,2019-05-11,2019,5,,,,600.0
+Karnataka,Belagavi,14,Writ Petition,IPC,Sec_482,2019-03-22,2019,3,,,,650.0
+Uttar Pradesh,Varanasi,14,Civil Suit,Hindu Marriage Act,,2019-12-18,2019,12,,,,379.0
+Delhi,South Delhi,4,Writ Petition,IPC,Sec_293,2019-11-12,2019,11,,,,415.0
+Uttar Pradesh,Prayagraj,2,Criminal Case,,Sec_433,2019-10-29,2019,10,,,,429.0
+Maharashtra,Nagpur,12,Writ Petition,Negotiable Instruments Act,Sec_69,2019-05-16,2019,5,,,,595.0
+Delhi,Central Delhi,4,Family Dispute,IPC,,2019-06-26,2019,6,,,,554.0
+Delhi,New Delhi,16,Writ Petition,IPC,Sec_105,2019-08-20,2019,8,,,,499.0
+Maharashtra,Pune,4,Motor Accident Claim,Motor Vehicles Act,Sec_446,2019-05-17,2019,5,,,,594.0
+Karnataka,Bengaluru Urban,20,Civil Suit,Motor Vehicles Act,Sec_272,2019-06-03,2019,6,,,,577.0
+Delhi,East Delhi,12,Civil Suit,IPC,Sec_336,2019-10-27,2019,10,,,,431.0
+Uttar Pradesh,Lucknow,10,Civil Suit,Negotiable Instruments Act,Sec_447,2019-02-27,2019,2,,,,673.0
+Karnataka,Mysuru,20,Family Dispute,Hindu Marriage Act,Sec_451,2019-06-03,2019,6,,,,577.0
+Delhi,Central Delhi,9,Family Dispute,Negotiable Instruments Act,Sec_495,2019-11-03,2019,11,,,,424.0
+Karnataka,Belagavi,12,Civil Suit,Hindu Marriage Act,,2019-03-21,2019,3,,,,651.0
+Delhi,North Delhi,7,Criminal Case,Motor Vehicles Act,Sec_439,2019-09-01,2019,9,,,,487.0
+Karnataka,Mysuru,6,Criminal Case,Hindu Marriage Act,Sec_18,2019-12-29,2019,12,,,,368.0
+Delhi,South Delhi,11,Motor Accident Claim,Hindu Marriage Act,Sec_196,2019-08-26,2019,8,,,,493.0
+Delhi,North Delhi,14,Writ Petition,Motor Vehicles Act,Sec_355,2019-12-21,2019,12,,,,376.0
+Uttar Pradesh,Varanasi,10,Writ Petition,Motor Vehicles Act,Sec_449,2019-05-13,2019,5,,,,598.0
+Maharashtra,Nashik,14,Writ Petition,Hindu Marriage Act,Sec_136,2019-05-30,2019,5,,,,581.0
+Karnataka,Hubballi,20,Family Dispute,Motor Vehicles Act,Sec_364,2019-09-02,2019,9,,,,486.0
+Maharashtra,Mumbai,2,Motor Accident Claim,Negotiable Instruments Act,Sec_242,2019-08-06,2019,8,,,,513.0
+Maharashtra,Thane,16,Family Dispute,Negotiable Instruments Act,Sec_397,2019-01-14,2019,1,,,,717.0
+Uttar Pradesh,Prayagraj,16,Family Dispute,Motor Vehicles Act,Sec_61,2019-06-13,2019,6,,,,567.0
+Maharashtra,Pune,10,Motor Accident Claim,Hindu Marriage Act,Sec_121,2019-08-19,2019,8,,,,500.0
+Karnataka,Mangaluru,7,Motor Accident Claim,Hindu Marriage Act,Sec_295,2019-04-26,2019,4,,,,615.0
+Delhi,New Delhi,12,Civil Suit,Motor Vehicles Act,,2019-12-08,2019,12,,,,389.0
+Maharashtra,Thane,14,Criminal Case,Hindu Marriage Act,Sec_19,2019-06-08,2019,6,,,,572.0
+Karnataka,Mangaluru,3,Civil Suit,Motor Vehicles Act,Sec_178,2019-01-21,2019,1,,,,710.0
+Delhi,New Delhi,7,Writ Petition,IPC,Sec_380,2019-04-10,2019,4,,,,631.0
+Delhi,New Delhi,20,Criminal Case,Negotiable Instruments Act,,2019-12-23,2019,12,,,,374.0
+Maharashtra,Nagpur,16,Civil Suit,Negotiable Instruments Act,Sec_397,2019-01-20,2019,1,,,,711.0
+Karnataka,Hubballi,13,Family Dispute,IPC,Sec_80,2019-06-23,2019,6,,,,557.0
+Uttar Pradesh,Varanasi,3,Writ Petition,Motor Vehicles Act,Sec_137,2019-10-19,2019,10,,,,439.0
+Karnataka,Hubballi,20,Writ Petition,Hindu Marriage Act,Sec_280,2019-05-17,2019,5,,,,594.0
+Delhi,East Delhi,8,Civil Suit,Motor Vehicles Act,Sec_203,2019-07-24,2019,7,,,,526.0
+Delhi,East Delhi,9,Criminal Case,Hindu Marriage Act,Sec_155,2019-05-20,2019,5,,,,591.0
+Uttar Pradesh,Agra,19,Civil Suit,,Sec_252,2019-08-25,2019,8,,,,494.0
+Maharashtra,Nashik,2,Writ Petition,Motor Vehicles Act,Sec_229,2019-07-13,2019,7,,,,537.0
+Delhi,Central Delhi,11,Civil Suit,IPC,Sec_176,2019-06-14,2019,6,,,,566.0
+Uttar Pradesh,Agra,1,Civil Suit,IPC,Sec_43,2019-04-10,2019,4,,,,631.0
+Delhi,Central Delhi,7,Family Dispute,IPC,Sec_186,2019-02-19,2019,2,,,,681.0
+Uttar Pradesh,Agra,4,Motor Accident Claim,Negotiable Instruments Act,,2019-11-19,2019,11,,,,408.0
+Delhi,New Delhi,19,Motor Accident Claim,IPC,,2019-03-05,2019,3,,,,667.0
+Delhi,East Delhi,9,Motor Accident Claim,Motor Vehicles Act,Sec_90,2019-11-23,2019,11,,,,404.0
+Karnataka,Mangaluru,17,Criminal Case,Negotiable Instruments Act,Sec_317,2019-11-13,2019,11,,,,414.0
+Karnataka,Belagavi,6,Writ Petition,IPC,Sec_409,2019-01-26,2019,1,,,,705.0
+Maharashtra,Nashik,10,Civil Suit,Motor Vehicles Act,,2019-07-17,2019,7,,,,533.0
+Maharashtra,Pune,4,Criminal Case,Hindu Marriage Act,Sec_149,2019-06-16,2019,6,,,,564.0
+Uttar Pradesh,Lucknow,10,Family Dispute,Motor Vehicles Act,Sec_152,2019-10-09,2019,10,,,,449.0
+Uttar Pradesh,Kanpur,2,Civil Suit,Negotiable Instruments Act,Sec_148,2019-04-12,2019,4,,,,629.0
+Maharashtra,Nagpur,2,Civil Suit,Motor Vehicles Act,Sec_110,2019-06-08,2019,6,,,,572.0
+Karnataka,Mysuru,10,Writ Petition,Negotiable Instruments Act,Sec_402,2019-01-21,2019,1,,,,710.0
+Uttar Pradesh,Lucknow,9,Family Dispute,Motor Vehicles Act,,2019-05-01,2019,5,,,,610.0
+Karnataka,Hubballi,15,Motor Accident Claim,IPC,Sec_365,2019-04-08,2019,4,,,,633.0
+Maharashtra,Nashik,17,Criminal Case,IPC,Sec_320,2019-07-07,2019,7,,,,543.0
+Delhi,South Delhi,8,Writ Petition,Negotiable Instruments Act,Sec_278,2019-06-04,2019,6,,,,576.0
+Maharashtra,Nagpur,13,Writ Petition,Hindu Marriage Act,,2019-07-14,2019,7,,,,536.0
+Uttar Pradesh,Agra,2,Motor Accident Claim,Negotiable Instruments Act,Sec_53,2019-04-10,2019,4,,,,631.0
+Maharashtra,Nashik,13,Criminal Case,Hindu Marriage Act,Sec_80,2019-02-13,2019,2,,,,687.0
+Karnataka,Mangaluru,8,Motor Accident Claim,Negotiable Instruments Act,Sec_417,2019-11-05,2019,11,,,,422.0
+Karnataka,Belagavi,8,Criminal Case,Motor Vehicles Act,,2019-08-04,2019,8,,,,515.0
+Uttar Pradesh,Kanpur,20,Civil Suit,Negotiable Instruments Act,Sec_180,2019-09-11,2019,9,,,,477.0
+Delhi,South Delhi,20,Family Dispute,Motor Vehicles Act,Sec_401,2019-03-26,2019,3,,,,646.0
+Karnataka,Mangaluru,11,Civil Suit,Motor Vehicles Act,Sec_478,2019-03-06,2019,3,,,,666.0
+Maharashtra,Nashik,4,Motor Accident Claim,Negotiable Instruments Act,Sec_483,2019-02-10,2019,2,,,,690.0
+Maharashtra,Nashik,19,Writ Petition,Motor Vehicles Act,Sec_356,2019-06-01,2019,6,,,,579.0
+Maharashtra,Pune,18,Motor Accident Claim,Motor Vehicles Act,Sec_220,2019-07-27,2019,7,,,,523.0
+Uttar Pradesh,Kanpur,11,Motor Accident Claim,Hindu Marriage Act,Sec_29,2019-10-09,2019,10,,,,449.0
+Uttar Pradesh,Agra,20,Writ Petition,Motor Vehicles Act,Sec_233,2019-01-21,2019,1,,,,710.0
+Karnataka,Mysuru,11,Criminal Case,Motor Vehicles Act,,2019-08-25,2019,8,,,,494.0
+Maharashtra,Mumbai,17,Family Dispute,IPC,,2019-09-12,2019,9,,,,476.0
+Karnataka,Mysuru,20,Family Dispute,Hindu Marriage Act,Sec_63,2019-03-13,2019,3,,,,659.0
+Karnataka,Mysuru,13,Criminal Case,IPC,Sec_76,2019-07-26,2019,7,,,,524.0
+Delhi,East Delhi,10,Motor Accident Claim,Hindu Marriage Act,,2019-05-25,2019,5,,,,586.0
+Karnataka,Belagavi,19,Motor Accident Claim,Motor Vehicles Act,Sec_497,2019-05-02,2019,5,,,,609.0
+Maharashtra,Thane,18,Writ Petition,Motor Vehicles Act,,2019-05-21,2019,5,,,,590.0
+Uttar Pradesh,Prayagraj,4,Family Dispute,Negotiable Instruments Act,Sec_3,2019-12-11,2019,12,,,,386.0
+Maharashtra,Nagpur,12,Writ Petition,Negotiable Instruments Act,Sec_172,2019-08-27,2019,8,,,,492.0
+Uttar Pradesh,Lucknow,10,Civil Suit,IPC,Sec_93,2019-03-13,2019,3,,,,659.0
+Delhi,North Delhi,16,Motor Accident Claim,Motor Vehicles Act,Sec_490,2019-03-19,2019,3,,,,653.0
+Delhi,New Delhi,16,Motor Accident Claim,Motor Vehicles Act,,2019-02-15,2019,2,,,,685.0
+Karnataka,Mangaluru,20,Criminal Case,Hindu Marriage Act,Sec_149,2019-03-22,2019,3,,,,650.0
+Karnataka,Mysuru,14,Family Dispute,Hindu Marriage Act,Sec_299,2019-07-23,2019,7,,,,527.0
+Karnataka,Mangaluru,15,Family Dispute,Hindu Marriage Act,Sec_76,2019-12-02,2019,12,,,,395.0
+Delhi,South Delhi,17,Writ Petition,Hindu Marriage Act,Sec_491,2019-12-17,2019,12,,,,380.0
+Maharashtra,Thane,3,Motor Accident Claim,Negotiable Instruments Act,Sec_464,2019-09-16,2019,9,,,,472.0
+Delhi,South Delhi,6,Criminal Case,Hindu Marriage Act,,2019-04-21,2019,4,,,,620.0
+Uttar Pradesh,Kanpur,19,Criminal Case,IPC,Sec_456,2019-12-29,2019,12,,,,368.0
+Delhi,New Delhi,11,Criminal Case,IPC,Sec_214,2019-07-03,2019,7,,,,547.0
+Delhi,South Delhi,17,Motor Accident Claim,Hindu Marriage Act,Sec_60,2019-12-17,2019,12,,,,380.0
+Delhi,New Delhi,17,Writ Petition,Motor Vehicles Act,Sec_407,2019-10-17,2019,10,,,,441.0
+Delhi,New Delhi,11,Family Dispute,IPC,Sec_437,2019-11-03,2019,11,,,,424.0
+Uttar Pradesh,Lucknow,9,Writ Petition,Hindu Marriage Act,Sec_63,2019-06-25,2019,6,,,,555.0
+Maharashtra,Pune,6,Criminal Case,IPC,Sec_124,2019-05-07,2019,5,,,,604.0
+Delhi,New Delhi,17,Family Dispute,Motor Vehicles Act,Sec_274,2019-01-18,2019,1,,,,713.0
+Karnataka,Mangaluru,8,Civil Suit,Motor Vehicles Act,Sec_276,2019-07-06,2019,7,,,,544.0
+Delhi,East Delhi,11,Civil Suit,Hindu Marriage Act,Sec_235,2019-05-20,2019,5,,,,591.0
+Delhi,East Delhi,11,Civil Suit,IPC,Sec_230,2019-04-13,2019,4,,,,628.0
+Maharashtra,Nashik,19,Civil Suit,Motor Vehicles Act,Sec_424,2019-08-06,2019,8,,,,513.0
+Uttar Pradesh,Lucknow,7,Motor Accident Claim,IPC,Sec_40,2019-08-03,2019,8,,,,516.0
+Delhi,Central Delhi,1,Motor Accident Claim,Negotiable Instruments Act,Sec_190,2019-08-02,2019,8,,,,517.0
+Karnataka,Bengaluru Urban,8,Motor Accident Claim,Hindu Marriage Act,,2019-05-16,2019,5,,,,595.0
+Uttar Pradesh,Lucknow,13,Family Dispute,IPC,Sec_324,2019-08-06,2019,8,,,,513.0
+Maharashtra,Nagpur,13,Motor Accident Claim,IPC,Sec_202,2019-11-24,2019,11,,,,403.0
+Uttar Pradesh,Prayagraj,13,Writ Petition,,Sec_308,2019-03-24,2019,3,,,,648.0
+Maharashtra,Nagpur,1,Family Dispute,Motor Vehicles Act,Sec_341,2019-07-29,2019,7,,,,521.0
+Uttar Pradesh,Lucknow,3,Motor Accident Claim,Motor Vehicles Act,Sec_231,2019-06-20,2019,6,,,,560.0
+Maharashtra,Nagpur,1,Civil Suit,Negotiable Instruments Act,,2019-02-18,2019,2,,,,682.0
+Delhi,New Delhi,3,Writ Petition,Hindu Marriage Act,Sec_32,2019-03-25,2019,3,,,,647.0
+Delhi,North Delhi,10,Writ Petition,,Sec_30,2019-08-14,2019,8,,,,505.0
+Delhi,Central Delhi,1,Family Dispute,Hindu Marriage Act,Sec_322,2019-04-22,2019,4,,,,619.0
+Karnataka,Hubballi,2,Civil Suit,Motor Vehicles Act,Sec_78,2019-08-07,2019,8,,,,512.0
+Delhi,South Delhi,16,Motor Accident Claim,Motor Vehicles Act,Sec_191,2019-10-20,2019,10,,,,438.0
+Maharashtra,Pune,5,Criminal Case,IPC,Sec_448,2019-06-13,2019,6,,,,567.0
+Delhi,Central Delhi,9,Criminal Case,Hindu Marriage Act,Sec_146,2019-10-21,2019,10,,,,437.0
+Maharashtra,Thane,5,Motor Accident Claim,Motor Vehicles Act,Sec_431,2019-04-29,2019,4,,,,612.0
+Maharashtra,Thane,7,Motor Accident Claim,Hindu Marriage Act,Sec_219,2019-04-20,2019,4,,,,621.0
+Delhi,Central Delhi,15,Motor Accident Claim,IPC,Sec_247,2019-06-23,2019,6,,,,557.0
+Maharashtra,Thane,17,Motor Accident Claim,Negotiable Instruments Act,Sec_30,2019-08-10,2019,8,,,,509.0
+Maharashtra,Mumbai,3,Writ Petition,Negotiable Instruments Act,,2019-10-01,2019,10,,,,457.0
+Delhi,Central Delhi,17,Civil Suit,Hindu Marriage Act,Sec_85,2019-11-27,2019,11,,,,400.0
+Karnataka,Mangaluru,20,Motor Accident Claim,Hindu Marriage Act,Sec_65,2019-11-06,2019,11,,,,421.0
+Uttar Pradesh,Varanasi,4,Motor Accident Claim,Motor Vehicles Act,Sec_465,2019-05-12,2019,5,,,,599.0
+Karnataka,Bengaluru Urban,2,Civil Suit,Hindu Marriage Act,Sec_136,2019-05-05,2019,5,,,,606.0
+Uttar Pradesh,Prayagraj,17,Civil Suit,Motor Vehicles Act,Sec_196,2019-02-11,2019,2,,,,689.0
+Maharashtra,Thane,10,Motor Accident Claim,Motor Vehicles Act,Sec_110,2019-05-01,2019,5,,,,610.0
+Delhi,New Delhi,3,Civil Suit,Motor Vehicles Act,Sec_168,2019-06-03,2019,6,,,,577.0
+Karnataka,Mangaluru,1,Motor Accident Claim,IPC,Sec_260,2019-03-12,2019,3,,,,660.0
+Maharashtra,Nashik,9,Writ Petition,Negotiable Instruments Act,Sec_10,2019-01-29,2019,1,,,,702.0
+Maharashtra,Pune,17,Family Dispute,Hindu Marriage Act,Sec_492,2019-02-12,2019,2,,,,688.0
+Karnataka,Belagavi,4,Motor Accident Claim,IPC,Sec_320,2019-08-02,2019,8,,,,517.0
+Maharashtra,Nagpur,6,Criminal Case,Hindu Marriage Act,Sec_23,2019-05-17,2019,5,,,,594.0
+Maharashtra,Pune,20,Motor Accident Claim,Motor Vehicles Act,Sec_137,2019-04-02,2019,4,,,,639.0
+Karnataka,Bengaluru Urban,4,Criminal Case,Negotiable Instruments Act,Sec_424,2019-06-19,2019,6,,,,561.0
+Uttar Pradesh,Prayagraj,1,Motor Accident Claim,Motor Vehicles Act,Sec_161,2019-02-24,2019,2,,,,676.0
+Karnataka,Mysuru,12,Motor Accident Claim,IPC,Sec_408,2019-12-05,2019,12,,,,392.0
+Uttar Pradesh,Lucknow,2,Criminal Case,IPC,Sec_419,2019-04-23,2019,4,,,,618.0
+Uttar Pradesh,Kanpur,5,Motor Accident Claim,Hindu Marriage Act,Sec_326,2019-03-21,2019,3,,,,651.0
+Karnataka,Belagavi,19,Criminal Case,Motor Vehicles Act,Sec_481,2019-09-27,2019,9,,,,461.0
+Karnataka,Mangaluru,20,Family Dispute,IPC,Sec_329,2019-01-21,2019,1,,,,710.0
+Delhi,Central Delhi,18,Criminal Case,IPC,Sec_76,2019-12-02,2019,12,,,,395.0
+Delhi,North Delhi,3,Writ Petition,Negotiable Instruments Act,Sec_465,2019-05-23,2019,5,,,,588.0
+Maharashtra,Nashik,1,Civil Suit,Negotiable Instruments Act,Sec_318,2019-10-18,2019,10,,,,440.0
+Maharashtra,Nashik,1,Criminal Case,Motor Vehicles Act,Sec_270,2019-12-03,2019,12,,,,394.0
+Karnataka,Bengaluru Urban,9,Family Dispute,IPC,Sec_195,2019-11-13,2019,11,,,,414.0
+Uttar Pradesh,Prayagraj,2,Civil Suit,Hindu Marriage Act,Sec_113,2019-01-31,2019,1,,,,700.0
+Karnataka,Mysuru,11,Criminal Case,IPC,Sec_413,2019-09-06,2019,9,,,,482.0
+Maharashtra,Mumbai,8,Motor Accident Claim,Negotiable Instruments Act,Sec_354,2019-09-30,2019,9,,,,458.0
+Uttar Pradesh,Lucknow,4,Family Dispute,IPC,Sec_386,2019-03-13,2019,3,,,,659.0
+Uttar Pradesh,Varanasi,13,Motor Accident Claim,IPC,Sec_383,2019-09-09,2019,9,,,,479.0
+Maharashtra,Pune,5,Criminal Case,Motor Vehicles Act,Sec_258,2019-06-24,2019,6,,,,556.0
+Delhi,East Delhi,12,Civil Suit,Motor Vehicles Act,,2019-06-05,2019,6,,,,575.0
+Karnataka,Belagavi,5,Civil Suit,Motor Vehicles Act,Sec_32,2019-05-02,2019,5,,,,609.0
+Karnataka,Mysuru,19,Criminal Case,Motor Vehicles Act,Sec_333,2019-12-26,2019,12,,,,371.0
+Delhi,Central Delhi,7,Criminal Case,Hindu Marriage Act,Sec_140,2019-04-27,2019,4,,,,614.0
+Delhi,East Delhi,11,Writ Petition,IPC,Sec_488,2019-11-18,2019,11,,,,409.0
+Uttar Pradesh,Lucknow,6,Family Dispute,IPC,Sec_380,2019-11-21,2019,11,,,,406.0
+Uttar Pradesh,Kanpur,1,Civil Suit,Hindu Marriage Act,Sec_476,2019-03-30,2019,3,,,,642.0
+Karnataka,Belagavi,19,Civil Suit,Hindu Marriage Act,Sec_132,2019-11-26,2019,11,,,,401.0
+Uttar Pradesh,Prayagraj,17,Civil Suit,Negotiable Instruments Act,Sec_238,2019-07-20,2019,7,,,,530.0
+Karnataka,Belagavi,5,Civil Suit,Motor Vehicles Act,Sec_497,2019-01-14,2019,1,,,,717.0
+Maharashtra,Pune,19,Family Dispute,Motor Vehicles Act,Sec_71,2019-12-01,2019,12,,,,396.0
+Karnataka,Mangaluru,15,Criminal Case,IPC,Sec_442,2019-02-09,2019,2,,,,691.0
+Uttar Pradesh,Agra,4,Criminal Case,Negotiable Instruments Act,Sec_361,2019-09-02,2019,9,,,,486.0
+Delhi,New Delhi,5,Family Dispute,Motor Vehicles Act,Sec_290,2019-10-14,2019,10,,,,444.0
+Karnataka,Mangaluru,17,Criminal Case,Hindu Marriage Act,Sec_146,2019-03-30,2019,3,,,,642.0
+Uttar Pradesh,Varanasi,20,Writ Petition,Motor Vehicles Act,Sec_191,2019-08-01,2019,8,,,,518.0
+Maharashtra,Pune,13,Motor Accident Claim,IPC,Sec_262,2019-06-26,2019,6,,,,554.0
+Karnataka,Hubballi,9,Family Dispute,Hindu Marriage Act,Sec_444,2019-08-22,2019,8,,,,497.0
+Uttar Pradesh,Kanpur,3,Civil Suit,Negotiable Instruments Act,Sec_472,2019-03-29,2019,3,,,,643.0
+Delhi,New Delhi,14,Motor Accident Claim,Motor Vehicles Act,Sec_407,2019-04-23,2019,4,,,,618.0
+Karnataka,Mangaluru,9,Family Dispute,Hindu Marriage Act,Sec_410,2019-09-15,2019,9,,,,473.0
+Karnataka,Mangaluru,4,Criminal Case,Negotiable Instruments Act,Sec_432,2019-12-21,2019,12,,,,376.0
+Delhi,East Delhi,18,Writ Petition,IPC,,2019-06-16,2019,6,,,,564.0
+Karnataka,Bengaluru Urban,16,Family Dispute,Negotiable Instruments Act,Sec_173,2019-11-13,2019,11,,,,414.0
+Uttar Pradesh,Lucknow,11,Family Dispute,Negotiable Instruments Act,Sec_145,2019-02-11,2019,2,,,,689.0
+Delhi,Central Delhi,18,Motor Accident Claim,Motor Vehicles Act,Sec_440,2019-02-17,2019,2,,,,683.0
+Maharashtra,Nashik,4,Civil Suit,Hindu Marriage Act,Sec_379,2019-10-17,2019,10,,,,441.0
+Karnataka,Bengaluru Urban,20,Writ Petition,Hindu Marriage Act,Sec_184,2019-02-28,2019,2,,,,672.0
+Karnataka,Mangaluru,16,Criminal Case,Motor Vehicles Act,Sec_448,2019-09-07,2019,9,,,,481.0
+Maharashtra,Thane,4,Civil Suit,Hindu Marriage Act,Sec_260,2019-04-04,2019,4,,,,637.0
+Delhi,South Delhi,15,Family Dispute,IPC,,2019-04-04,2019,4,,,,637.0
+Karnataka,Bengaluru Urban,13,Criminal Case,Hindu Marriage Act,Sec_221,2019-01-13,2019,1,,,,718.0
+Delhi,Central Delhi,17,Writ Petition,IPC,Sec_266,2019-08-29,2019,8,,,,490.0
+Karnataka,Hubballi,15,Motor Accident Claim,Motor Vehicles Act,Sec_432,2019-11-04,2019,11,,,,423.0
+Maharashtra,Mumbai,8,Family Dispute,Motor Vehicles Act,Sec_481,2019-04-29,2019,4,,,,612.0
+Maharashtra,Nagpur,17,Writ Petition,Motor Vehicles Act,Sec_323,2019-10-02,2019,10,,,,456.0
+Maharashtra,Thane,17,Criminal Case,Hindu Marriage Act,Sec_379,2019-01-30,2019,1,,,,701.0
+Uttar Pradesh,Varanasi,18,Criminal Case,Motor Vehicles Act,Sec_470,2019-02-18,2019,2,,,,682.0
+Delhi,Central Delhi,13,Family Dispute,IPC,Sec_137,2019-11-02,2019,11,,,,425.0
+Karnataka,Bengaluru Urban,12,Family Dispute,Negotiable Instruments Act,Sec_432,2019-06-21,2019,6,,,,559.0
+Delhi,Central Delhi,19,Civil Suit,Motor Vehicles Act,Sec_249,2019-06-28,2019,6,,,,552.0
+Delhi,New Delhi,16,Criminal Case,Motor Vehicles Act,Sec_199,2019-06-02,2019,6,,,,578.0
+Uttar Pradesh,Varanasi,15,Family Dispute,,,2019-02-09,2019,2,,,,691.0
+Delhi,East Delhi,9,Motor Accident Claim,Motor Vehicles Act,Sec_175,2019-03-20,2019,3,,,,652.0
+Uttar Pradesh,Varanasi,19,Motor Accident Claim,IPC,Sec_314,2019-04-11,2019,4,,,,630.0
+Maharashtra,Thane,11,Motor Accident Claim,Motor Vehicles Act,,2019-07-22,2019,7,,,,528.0
+Delhi,North Delhi,19,Criminal Case,Negotiable Instruments Act,Sec_215,2019-10-23,2019,10,,,,435.0
+Maharashtra,Nashik,3,Civil Suit,IPC,Sec_481,2019-09-25,2019,9,,,,463.0
+Maharashtra,Nagpur,16,Motor Accident Claim,IPC,Sec_486,2019-04-11,2019,4,,,,630.0
+Karnataka,Mangaluru,7,Writ Petition,IPC,,2019-05-02,2019,5,,,,609.0
+Uttar Pradesh,Varanasi,11,Criminal Case,Negotiable Instruments Act,Sec_384,2019-09-08,2019,9,,,,480.0
+Maharashtra,Nagpur,12,Writ Petition,Hindu Marriage Act,Sec_285,2019-05-10,2019,5,,,,601.0
+Maharashtra,Mumbai,20,Motor Accident Claim,Motor Vehicles Act,Sec_431,2019-04-22,2019,4,,,,619.0
+Karnataka,Hubballi,17,Criminal Case,IPC,,2019-03-03,2019,3,,,,669.0
+Maharashtra,Thane,10,Criminal Case,IPC,Sec_158,2019-07-17,2019,7,,,,533.0
+Maharashtra,Mumbai,15,Family Dispute,IPC,Sec_359,2019-04-24,2019,4,,,,617.0
+Delhi,North Delhi,5,Family Dispute,Negotiable Instruments Act,Sec_330,2019-05-21,2019,5,,,,590.0
+Uttar Pradesh,Varanasi,20,Criminal Case,Negotiable Instruments Act,Sec_33,2019-11-23,2019,11,,,,404.0
+Maharashtra,Thane,1,Criminal Case,Hindu Marriage Act,Sec_228,2019-11-20,2019,11,,,,407.0
+Maharashtra,Nagpur,10,Criminal Case,,Sec_175,2019-08-05,2019,8,,,,514.0
+Delhi,South Delhi,19,Writ Petition,IPC,Sec_156,2019-10-29,2019,10,,,,429.0
+Delhi,South Delhi,3,Criminal Case,,Sec_176,2019-06-07,2019,6,,,,573.0
+Delhi,Central Delhi,20,Civil Suit,Motor Vehicles Act,Sec_6,2019-09-22,2019,9,,,,466.0
+Uttar Pradesh,Kanpur,4,Writ Petition,Hindu Marriage Act,,2019-05-07,2019,5,,,,604.0
+Karnataka,Mangaluru,18,Motor Accident Claim,Negotiable Instruments Act,Sec_435,2019-04-13,2019,4,,,,628.0
+Uttar Pradesh,Lucknow,2,Motor Accident Claim,IPC,Sec_417,2019-09-05,2019,9,,,,483.0
+Uttar Pradesh,Agra,5,Criminal Case,Negotiable Instruments Act,Sec_313,2019-06-21,2019,6,,,,559.0
+Maharashtra,Nagpur,10,Criminal Case,IPC,Sec_241,2019-09-10,2019,9,,,,478.0
+Maharashtra,Mumbai,18,Family Dispute,Motor Vehicles Act,Sec_32,2019-08-14,2019,8,,,,505.0
+Karnataka,Belagavi,14,Family Dispute,Motor Vehicles Act,Sec_217,2019-07-12,2019,7,,,,538.0
+Uttar Pradesh,Prayagraj,7,Writ Petition,Negotiable Instruments Act,Sec_280,2019-11-03,2019,11,,,,424.0
+Maharashtra,Nashik,15,Writ Petition,Hindu Marriage Act,Sec_452,2019-05-12,2019,5,,,,599.0
+Delhi,South Delhi,7,Criminal Case,IPC,Sec_465,2019-11-18,2019,11,,,,409.0
+Maharashtra,Pune,4,Family Dispute,Hindu Marriage Act,Sec_378,2019-05-24,2019,5,,,,587.0
+Karnataka,Bengaluru Urban,5,Motor Accident Claim,IPC,Sec_97,2019-09-19,2019,9,,,,469.0
+Karnataka,Mysuru,9,Writ Petition,Hindu Marriage Act,Sec_305,2019-06-10,2019,6,,,,570.0
+Delhi,North Delhi,19,Writ Petition,IPC,Sec_44,2019-04-27,2019,4,,,,614.0
+Maharashtra,Nagpur,17,Motor Accident Claim,Motor Vehicles Act,Sec_465,2019-12-20,2019,12,,,,377.0
+Uttar Pradesh,Lucknow,20,Criminal Case,Negotiable Instruments Act,Sec_129,2019-01-31,2019,1,,,,700.0
+Karnataka,Bengaluru Urban,5,Family Dispute,Hindu Marriage Act,Sec_443,2019-10-12,2019,10,,,,446.0
+Karnataka,Belagavi,1,Family Dispute,Motor Vehicles Act,Sec_54,2019-08-20,2019,8,,,,499.0
+Uttar Pradesh,Prayagraj,16,Criminal Case,Hindu Marriage Act,Sec_146,2019-03-03,2019,3,,,,669.0
+Maharashtra,Pune,16,Criminal Case,Negotiable Instruments Act,Sec_397,2019-08-07,2019,8,,,,512.0
+Karnataka,Mysuru,1,Writ Petition,Negotiable Instruments Act,Sec_303,2019-03-02,2019,3,,,,670.0
+Uttar Pradesh,Agra,20,Criminal Case,Motor Vehicles Act,Sec_376,2019-05-23,2019,5,,,,588.0
+Maharashtra,Nashik,20,Family Dispute,Negotiable Instruments Act,Sec_499,2019-10-18,2019,10,,,,440.0
+Maharashtra,Nagpur,9,Motor Accident Claim,,Sec_388,2019-03-05,2019,3,,,,667.0
+Uttar Pradesh,Kanpur,3,Civil Suit,Negotiable Instruments Act,Sec_237,2019-11-08,2019,11,,,,419.0
+Karnataka,Bengaluru Urban,10,Family Dispute,,Sec_453,2019-06-22,2019,6,,,,558.0
+Maharashtra,Pune,9,Writ Petition,Hindu Marriage Act,Sec_47,2019-03-29,2019,3,,,,643.0
+Karnataka,Bengaluru Urban,11,Civil Suit,IPC,Sec_74,2019-03-13,2019,3,,,,659.0
+Delhi,South Delhi,20,Criminal Case,Negotiable Instruments Act,Sec_97,2019-10-15,2019,10,,,,443.0
+Maharashtra,Nashik,12,Writ Petition,Negotiable Instruments Act,Sec_233,2019-05-20,2019,5,,,,591.0
+Karnataka,Hubballi,19,Civil Suit,Negotiable Instruments Act,,2019-01-21,2019,1,,,,710.0
+Maharashtra,Nagpur,8,Criminal Case,Motor Vehicles Act,Sec_320,2019-03-31,2019,3,,,,641.0
+Uttar Pradesh,Kanpur,16,Motor Accident Claim,Hindu Marriage Act,Sec_414,2019-10-24,2019,10,,,,434.0
+Uttar Pradesh,Lucknow,14,Criminal Case,Motor Vehicles Act,Sec_187,2019-04-23,2019,4,,,,618.0
+Uttar Pradesh,Agra,10,Motor Accident Claim,Hindu Marriage Act,,2019-05-05,2019,5,,,,606.0
+Uttar Pradesh,Varanasi,5,Motor Accident Claim,Negotiable Instruments Act,Sec_205,2019-12-30,2019,12,,,,367.0
+Karnataka,Hubballi,4,Writ Petition,Hindu Marriage Act,Sec_52,2019-08-15,2019,8,,,,504.0
+Karnataka,Belagavi,9,Civil Suit,Hindu Marriage Act,,2019-07-21,2019,7,,,,529.0
+Uttar Pradesh,Varanasi,8,Motor Accident Claim,Hindu Marriage Act,Sec_125,2019-07-08,2019,7,,,,542.0
+Maharashtra,Nashik,10,Criminal Case,Negotiable Instruments Act,Sec_266,2019-06-02,2019,6,,,,578.0
+Uttar Pradesh,Varanasi,9,Family Dispute,IPC,Sec_241,2019-02-07,2019,2,,,,693.0
+Uttar Pradesh,Lucknow,9,Family Dispute,IPC,Sec_8,2019-02-28,2019,2,,,,672.0
+Uttar Pradesh,Prayagraj,7,Civil Suit,Motor Vehicles Act,Sec_255,2019-04-17,2019,4,,,,624.0
+Delhi,North Delhi,16,Criminal Case,Motor Vehicles Act,Sec_394,2019-02-27,2019,2,,,,673.0
+Delhi,East Delhi,12,Writ Petition,Hindu Marriage Act,Sec_208,2019-07-19,2019,7,,,,531.0
+Karnataka,Mysuru,1,Criminal Case,Motor Vehicles Act,Sec_399,2019-03-29,2019,3,,,,643.0
+Maharashtra,Nashik,18,Family Dispute,Hindu Marriage Act,Sec_352,2019-01-23,2019,1,,,,708.0
+Uttar Pradesh,Lucknow,18,Motor Accident Claim,Negotiable Instruments Act,Sec_473,2019-12-12,2019,12,,,,385.0
+Karnataka,Mangaluru,1,Motor Accident Claim,IPC,Sec_268,2019-12-14,2019,12,,,,383.0
+Delhi,New Delhi,7,Civil Suit,IPC,Sec_252,2019-04-10,2019,4,,,,631.0
+Delhi,North Delhi,14,Writ Petition,Hindu Marriage Act,Sec_476,2019-09-21,2019,9,,,,467.0
+Karnataka,Hubballi,1,Family Dispute,Motor Vehicles Act,Sec_65,2019-05-06,2019,5,,,,605.0
+Karnataka,Mangaluru,14,Writ Petition,Motor Vehicles Act,Sec_73,2019-04-11,2019,4,,,,630.0
+Uttar Pradesh,Lucknow,3,Civil Suit,Negotiable Instruments Act,Sec_140,2019-08-21,2019,8,,,,498.0
+Delhi,Central Delhi,5,Family Dispute,Negotiable Instruments Act,Sec_87,2019-09-04,2019,9,,,,484.0
+Maharashtra,Nashik,10,Writ Petition,Motor Vehicles Act,Sec_181,2019-07-14,2019,7,,,,536.0
+Karnataka,Bengaluru Urban,15,Family Dispute,Motor Vehicles Act,Sec_190,2019-01-12,2019,1,,,,719.0
+Karnataka,Bengaluru Urban,10,Criminal Case,Negotiable Instruments Act,Sec_75,2019-07-29,2019,7,,,,521.0
+Delhi,New Delhi,14,Motor Accident Claim,Hindu Marriage Act,Sec_208,2019-10-11,2019,10,,,,447.0
+Uttar Pradesh,Kanpur,15,Civil Suit,Hindu Marriage Act,,2019-07-27,2019,7,,,,523.0
+Delhi,East Delhi,13,Criminal Case,Hindu Marriage Act,Sec_256,2019-04-11,2019,4,,,,630.0
+Delhi,South Delhi,1,Writ Petition,Hindu Marriage Act,Sec_325,2019-08-07,2019,8,,,,512.0
+Delhi,North Delhi,9,Civil Suit,Motor Vehicles Act,Sec_283,2019-09-13,2019,9,,,,475.0
+Maharashtra,Thane,18,Civil Suit,IPC,Sec_50,2019-03-29,2019,3,,,,643.0
+Delhi,Central Delhi,20,Motor Accident Claim,Hindu Marriage Act,Sec_286,2019-04-07,2019,4,,,,634.0
+Delhi,East Delhi,3,Civil Suit,IPC,Sec_422,2019-05-09,2019,5,,,,602.0
+Karnataka,Hubballi,17,Motor Accident Claim,Hindu Marriage Act,Sec_86,2019-08-26,2019,8,,,,493.0
+Maharashtra,Mumbai,18,Criminal Case,IPC,Sec_88,2019-03-21,2019,3,,,,651.0
+Karnataka,Mangaluru,9,Civil Suit,Hindu Marriage Act,,2019-03-02,2019,3,,,,670.0
+Delhi,South Delhi,17,Criminal Case,Hindu Marriage Act,Sec_411,2019-12-01,2019,12,,,,396.0
+Karnataka,Hubballi,18,Criminal Case,Negotiable Instruments Act,Sec_15,2019-08-14,2019,8,,,,505.0
+Maharashtra,Nagpur,11,Writ Petition,Hindu Marriage Act,Sec_86,2019-06-29,2019,6,,,,551.0
+Delhi,South Delhi,14,Criminal Case,Negotiable Instruments Act,,2019-11-18,2019,11,,,,409.0
+Delhi,New Delhi,2,Family Dispute,Hindu Marriage Act,,2019-06-21,2019,6,,,,559.0
+Maharashtra,Nagpur,12,Family Dispute,Negotiable Instruments Act,Sec_394,2019-05-02,2019,5,,,,609.0
+Maharashtra,Thane,8,Writ Petition,Motor Vehicles Act,Sec_60,2019-09-15,2019,9,,,,473.0
+Maharashtra,Thane,1,Motor Accident Claim,Negotiable Instruments Act,Sec_487,2019-01-13,2019,1,,,,718.0
+Delhi,South Delhi,19,Criminal Case,Motor Vehicles Act,Sec_282,2019-06-20,2019,6,,,,560.0
+Uttar Pradesh,Kanpur,19,Writ Petition,Motor Vehicles Act,Sec_104,2019-05-10,2019,5,,,,601.0
+Karnataka,Mangaluru,6,Motor Accident Claim,Negotiable Instruments Act,Sec_84,2019-04-14,2019,4,,,,627.0
+Maharashtra,Nagpur,15,Motor Accident Claim,IPC,Sec_403,2019-09-07,2019,9,,,,481.0
+Karnataka,Mangaluru,10,Writ Petition,Motor Vehicles Act,Sec_81,2019-09-30,2019,9,,,,458.0
+Delhi,North Delhi,20,Motor Accident Claim,IPC,Sec_40,2019-06-15,2019,6,,,,565.0
+Maharashtra,Pune,3,Family Dispute,Hindu Marriage Act,,2019-02-05,2019,2,,,,695.0
+Karnataka,Bengaluru Urban,14,Motor Accident Claim,Negotiable Instruments Act,Sec_477,2019-04-10,2019,4,,,,631.0
+Karnataka,Bengaluru Urban,4,Criminal Case,Hindu Marriage Act,Sec_145,2019-01-12,2019,1,,,,719.0
+Delhi,South Delhi,18,Civil Suit,Motor Vehicles Act,,2019-02-10,2019,2,,,,690.0
+Delhi,North Delhi,6,Writ Petition,IPC,Sec_477,2019-01-20,2019,1,,,,711.0
+Maharashtra,Nashik,10,Criminal Case,Hindu Marriage Act,Sec_419,2019-07-26,2019,7,,,,524.0
+Uttar Pradesh,Lucknow,6,Writ Petition,IPC,Sec_23,2019-08-19,2019,8,,,,500.0
+Karnataka,Bengaluru Urban,17,Writ Petition,,Sec_382,2019-12-27,2019,12,,,,370.0
+Uttar Pradesh,Lucknow,16,Writ Petition,Negotiable Instruments Act,Sec_448,2019-05-08,2019,5,,,,603.0
+Uttar Pradesh,Lucknow,15,Motor Accident Claim,,Sec_223,2019-05-13,2019,5,,,,598.0
+Uttar Pradesh,Prayagraj,19,Motor Accident Claim,Hindu Marriage Act,Sec_52,2019-01-26,2019,1,,,,705.0
+Uttar Pradesh,Kanpur,3,Motor Accident Claim,Motor Vehicles Act,Sec_48,2019-07-17,2019,7,,,,533.0
+Uttar Pradesh,Kanpur,9,Civil Suit,IPC,,2019-04-27,2019,4,,,,614.0
+Delhi,East Delhi,12,Criminal Case,Motor Vehicles Act,,2019-02-12,2019,2,,,,688.0
+Uttar Pradesh,Varanasi,17,Motor Accident Claim,Negotiable Instruments Act,Sec_366,2019-12-19,2019,12,,,,378.0
+Karnataka,Mangaluru,14,Writ Petition,IPC,,2019-10-19,2019,10,,,,439.0
+Karnataka,Mysuru,10,Civil Suit,IPC,Sec_101,2019-11-01,2019,11,,,,426.0
+Karnataka,Bengaluru Urban,14,Motor Accident Claim,IPC,Sec_247,2019-11-15,2019,11,,,,412.0
+Delhi,East Delhi,10,Motor Accident Claim,Motor Vehicles Act,Sec_483,2019-12-12,2019,12,,,,385.0
+Maharashtra,Nagpur,10,Civil Suit,,Sec_306,2019-06-09,2019,6,,,,571.0
+Karnataka,Mysuru,6,Motor Accident Claim,IPC,Sec_432,2019-01-21,2019,1,,,,710.0
+Delhi,East Delhi,4,Civil Suit,Motor Vehicles Act,Sec_467,2019-08-30,2019,8,,,,489.0
+Karnataka,Mysuru,12,Criminal Case,Motor Vehicles Act,Sec_332,2019-04-29,2019,4,,,,612.0
+Karnataka,Bengaluru Urban,20,Motor Accident Claim,IPC,Sec_97,2019-02-04,2019,2,,,,696.0
+Delhi,South Delhi,18,Writ Petition,Motor Vehicles Act,Sec_200,2019-02-25,2019,2,,,,675.0
+Uttar Pradesh,Kanpur,7,Civil Suit,IPC,Sec_272,2019-04-15,2019,4,,,,626.0
+Delhi,New Delhi,11,Writ Petition,IPC,Sec_438,2019-12-01,2019,12,,,,396.0
+Delhi,South Delhi,16,Writ Petition,Motor Vehicles Act,Sec_36,2019-05-26,2019,5,,,,585.0
+Uttar Pradesh,Lucknow,7,Family Dispute,IPC,Sec_250,2019-11-28,2019,11,,,,399.0
+Uttar Pradesh,Prayagraj,3,Civil Suit,IPC,Sec_170,2019-10-12,2019,10,,,,446.0
+Uttar Pradesh,Varanasi,1,Civil Suit,Motor Vehicles Act,,2019-09-20,2019,9,,,,468.0
+Delhi,South Delhi,11,Civil Suit,Negotiable Instruments Act,Sec_299,2019-02-18,2019,2,,,,682.0
+Uttar Pradesh,Kanpur,6,Civil Suit,,Sec_61,2019-02-27,2019,2,,,,673.0
+Karnataka,Hubballi,1,Criminal Case,Motor Vehicles Act,Sec_422,2019-02-07,2019,2,,,,693.0
+Maharashtra,Nashik,16,Family Dispute,Negotiable Instruments Act,Sec_469,2019-11-08,2019,11,,,,419.0
+Delhi,Central Delhi,4,Family Dispute,Motor Vehicles Act,Sec_465,2019-07-23,2019,7,,,,527.0
+Maharashtra,Nagpur,6,Motor Accident Claim,Negotiable Instruments Act,Sec_6,2019-02-20,2019,2,,,,680.0
+Uttar Pradesh,Lucknow,8,Civil Suit,Motor Vehicles Act,Sec_363,2019-12-23,2019,12,,,,374.0
+Karnataka,Mysuru,3,Motor Accident Claim,IPC,Sec_347,2019-02-11,2019,2,,,,689.0
+Delhi,New Delhi,10,Motor Accident Claim,,,2019-01-14,2019,1,,,,717.0
+Karnataka,Hubballi,19,Civil Suit,Hindu Marriage Act,Sec_123,2019-12-29,2019,12,,,,368.0
+Maharashtra,Nagpur,18,Motor Accident Claim,IPC,Sec_376,2019-10-19,2019,10,,,,439.0
+Delhi,North Delhi,14,Writ Petition,Motor Vehicles Act,Sec_497,2019-07-12,2019,7,,,,538.0
+Maharashtra,Nagpur,1,Family Dispute,Negotiable Instruments Act,Sec_230,2019-06-21,2019,6,,,,559.0
+Maharashtra,Thane,11,Civil Suit,Motor Vehicles Act,Sec_152,2019-03-31,2019,3,,,,641.0
+Maharashtra,Nashik,18,Motor Accident Claim,Negotiable Instruments Act,Sec_412,2019-11-28,2019,11,,,,399.0
+Delhi,Central Delhi,10,Motor Accident Claim,IPC,Sec_414,2019-04-09,2019,4,,,,632.0
+Maharashtra,Mumbai,1,Writ Petition,Hindu Marriage Act,Sec_242,2019-12-10,2019,12,,,,387.0
+Uttar Pradesh,Prayagraj,2,Civil Suit,IPC,Sec_15,2019-03-21,2019,3,,,,651.0
+Karnataka,Belagavi,10,Civil Suit,IPC,Sec_54,2019-02-05,2019,2,,,,695.0
+Maharashtra,Pune,9,Writ Petition,IPC,Sec_298,2019-02-14,2019,2,,,,686.0
+Uttar Pradesh,Agra,12,Motor Accident Claim,Motor Vehicles Act,Sec_339,2019-11-30,2019,11,,,,397.0
+Maharashtra,Nashik,6,Writ Petition,Hindu Marriage Act,Sec_52,2019-01-11,2019,1,,,,720.0
+Karnataka,Mysuru,19,Motor Accident Claim,Negotiable Instruments Act,Sec_188,2019-03-13,2019,3,,,,659.0
+Karnataka,Hubballi,4,Writ Petition,Motor Vehicles Act,Sec_323,2019-09-10,2019,9,,,,478.0
+Maharashtra,Nashik,17,Writ Petition,Negotiable Instruments Act,Sec_143,2019-01-12,2019,1,,,,719.0
+Delhi,North Delhi,6,Civil Suit,IPC,Sec_246,2019-07-24,2019,7,,,,526.0
+Uttar Pradesh,Varanasi,20,Civil Suit,IPC,,2019-03-06,2019,3,,,,666.0
+Uttar Pradesh,Prayagraj,20,Writ Petition,Motor Vehicles Act,Sec_396,2019-08-26,2019,8,,,,493.0
+Uttar Pradesh,Kanpur,10,Criminal Case,Motor Vehicles Act,,2019-11-16,2019,11,,,,411.0
+Uttar Pradesh,Prayagraj,12,Family Dispute,Negotiable Instruments Act,,2019-05-16,2019,5,,,,595.0
+Karnataka,Mangaluru,14,Family Dispute,Motor Vehicles Act,Sec_269,2019-01-27,2019,1,,,,704.0
+Maharashtra,Thane,12,Criminal Case,,Sec_132,2019-03-31,2019,3,,,,641.0
+Maharashtra,Thane,12,Family Dispute,Hindu Marriage Act,Sec_87,2019-09-12,2019,9,,,,476.0
+Maharashtra,Mumbai,17,Criminal Case,Hindu Marriage Act,Sec_291,2019-12-05,2019,12,,,,392.0
+Uttar Pradesh,Kanpur,1,Motor Accident Claim,Motor Vehicles Act,Sec_178,2019-02-07,2019,2,,,,693.0
+Karnataka,Hubballi,3,Criminal Case,IPC,Sec_260,2019-05-01,2019,5,,,,610.0
+Uttar Pradesh,Kanpur,19,Writ Petition,Negotiable Instruments Act,Sec_244,2019-03-24,2019,3,,,,648.0
+Karnataka,Hubballi,16,Family Dispute,IPC,Sec_56,2019-05-15,2019,5,,,,596.0
+Maharashtra,Pune,8,Motor Accident Claim,Negotiable Instruments Act,Sec_243,2019-10-05,2019,10,,,,453.0
+Delhi,Central Delhi,19,Motor Accident Claim,Motor Vehicles Act,Sec_137,2019-09-24,2019,9,,,,464.0
+Delhi,New Delhi,12,Civil Suit,Hindu Marriage Act,Sec_422,2019-09-03,2019,9,,,,485.0
+Uttar Pradesh,Lucknow,19,Civil Suit,Hindu Marriage Act,Sec_348,2019-10-13,2019,10,,,,445.0
+Delhi,East Delhi,1,Writ Petition,Negotiable Instruments Act,Sec_315,2019-11-16,2019,11,,,,411.0
+Delhi,East Delhi,16,Motor Accident Claim,Motor Vehicles Act,Sec_484,2019-02-12,2019,2,,,,688.0
+Karnataka,Mysuru,19,Motor Accident Claim,IPC,Sec_482,2019-08-19,2019,8,,,,500.0
+Karnataka,Belagavi,12,Motor Accident Claim,Negotiable Instruments Act,Sec_137,2019-10-22,2019,10,,,,436.0
+Karnataka,Bengaluru Urban,9,Writ Petition,Motor Vehicles Act,Sec_58,2019-04-06,2019,4,,,,635.0
+Uttar Pradesh,Kanpur,19,Family Dispute,Hindu Marriage Act,Sec_34,2019-04-11,2019,4,,,,630.0
+Maharashtra,Mumbai,12,Criminal Case,Motor Vehicles Act,Sec_141,2019-04-18,2019,4,,,,623.0
+Karnataka,Mangaluru,18,Family Dispute,Negotiable Instruments Act,,2019-02-15,2019,2,,,,685.0
+Karnataka,Bengaluru Urban,20,Criminal Case,IPC,Sec_158,2019-06-13,2019,6,,,,567.0
+Maharashtra,Nagpur,11,Motor Accident Claim,Motor Vehicles Act,,2019-07-27,2019,7,,,,523.0
+Uttar Pradesh,Prayagraj,6,Civil Suit,Motor Vehicles Act,,2019-05-14,2019,5,,,,597.0
+Karnataka,Bengaluru Urban,15,Writ Petition,Motor Vehicles Act,Sec_451,2019-10-14,2019,10,,,,444.0
+Maharashtra,Nashik,13,Motor Accident Claim,Motor Vehicles Act,Sec_102,2019-12-05,2019,12,,,,392.0
+Uttar Pradesh,Prayagraj,12,Civil Suit,Negotiable Instruments Act,Sec_293,2019-07-08,2019,7,,,,542.0
+Delhi,New Delhi,7,Civil Suit,Motor Vehicles Act,Sec_454,2019-12-09,2019,12,,,,388.0
+Karnataka,Mysuru,8,Writ Petition,,Sec_460,2019-03-02,2019,3,,,,670.0
+Karnataka,Bengaluru Urban,18,Writ Petition,Motor Vehicles Act,,2019-06-11,2019,6,,,,569.0
+Delhi,North Delhi,2,Motor Accident Claim,Motor Vehicles Act,Sec_445,2019-03-27,2019,3,,,,645.0
+Karnataka,Mangaluru,5,Writ Petition,IPC,,2019-09-22,2019,9,,,,466.0
+Uttar Pradesh,Kanpur,20,Criminal Case,IPC,Sec_82,2019-10-31,2019,10,,,,427.0
+Delhi,North Delhi,16,Civil Suit,Negotiable Instruments Act,Sec_317,2019-03-16,2019,3,,,,656.0
+Karnataka,Belagavi,17,Criminal Case,Negotiable Instruments Act,Sec_313,2019-06-04,2019,6,,,,576.0
+Karnataka,Mysuru,13,Family Dispute,IPC,Sec_131,2019-08-02,2019,8,,,,517.0
+Delhi,South Delhi,10,Criminal Case,Hindu Marriage Act,Sec_97,2019-09-30,2019,9,,,,458.0
+Delhi,East Delhi,3,Motor Accident Claim,Hindu Marriage Act,Sec_220,2019-01-16,2019,1,,,,715.0
+Delhi,North Delhi,14,Family Dispute,IPC,Sec_238,2019-05-05,2019,5,,,,606.0
+Uttar Pradesh,Varanasi,5,Writ Petition,IPC,Sec_137,2019-06-01,2019,6,,,,579.0
+Maharashtra,Pune,16,Writ Petition,Negotiable Instruments Act,Sec_483,2019-10-20,2019,10,,,,438.0
+Uttar Pradesh,Agra,20,Criminal Case,Motor Vehicles Act,Sec_169,2019-04-05,2019,4,,,,636.0
+Maharashtra,Mumbai,20,Motor Accident Claim,Hindu Marriage Act,,2019-06-23,2019,6,,,,557.0
+Maharashtra,Pune,16,Family Dispute,Hindu Marriage Act,Sec_422,2019-07-05,2019,7,,,,545.0
+Uttar Pradesh,Varanasi,6,Writ Petition,,Sec_105,2019-03-19,2019,3,,,,653.0
+Karnataka,Mysuru,17,Criminal Case,Motor Vehicles Act,Sec_24,2019-01-30,2019,1,,,,701.0
+Uttar Pradesh,Kanpur,5,Family Dispute,Motor Vehicles Act,Sec_249,2019-02-27,2019,2,,,,673.0
+Uttar Pradesh,Prayagraj,16,Motor Accident Claim,Hindu Marriage Act,Sec_495,2019-08-07,2019,8,,,,512.0
+Maharashtra,Mumbai,4,Motor Accident Claim,Hindu Marriage Act,,2019-02-11,2019,2,,,,689.0
+Uttar Pradesh,Kanpur,3,Criminal Case,IPC,Sec_136,2019-03-04,2019,3,,,,668.0
+Delhi,New Delhi,18,Family Dispute,Hindu Marriage Act,Sec_361,2019-01-27,2019,1,,,,704.0
+Maharashtra,Pune,2,Criminal Case,Hindu Marriage Act,Sec_489,2019-11-23,2019,11,,,,404.0
+Karnataka,Bengaluru Urban,3,Criminal Case,Hindu Marriage Act,Sec_32,2019-07-18,2019,7,,,,532.0
+Uttar Pradesh,Agra,10,Writ Petition,,Sec_352,2019-01-16,2019,1,,,,715.0
+Maharashtra,Nagpur,6,Writ Petition,Hindu Marriage Act,Sec_202,2019-01-28,2019,1,,,,703.0
+Delhi,East Delhi,12,Motor Accident Claim,Motor Vehicles Act,Sec_343,2019-09-28,2019,9,,,,460.0
+Karnataka,Hubballi,3,Writ Petition,Hindu Marriage Act,Sec_189,2019-02-25,2019,2,,,,675.0
+Maharashtra,Thane,6,Motor Accident Claim,Motor Vehicles Act,Sec_286,2019-11-12,2019,11,,,,415.0
+Karnataka,Mangaluru,12,Family Dispute,Negotiable Instruments Act,Sec_500,2019-10-10,2019,10,,,,448.0
+Maharashtra,Nagpur,12,Criminal Case,Motor Vehicles Act,Sec_266,2019-07-18,2019,7,,,,532.0
+Delhi,South Delhi,11,Motor Accident Claim,Motor Vehicles Act,Sec_225,2019-12-22,2019,12,,,,375.0
+Maharashtra,Pune,8,Writ Petition,Negotiable Instruments Act,Sec_152,2019-01-17,2019,1,,,,714.0
+Delhi,North Delhi,20,Motor Accident Claim,Negotiable Instruments Act,Sec_430,2019-10-08,2019,10,,,,450.0
+Karnataka,Bengaluru Urban,10,Family Dispute,Motor Vehicles Act,Sec_237,2019-11-10,2019,11,,,,417.0
+Karnataka,Bengaluru Urban,6,Writ Petition,Negotiable Instruments Act,Sec_195,2019-03-22,2019,3,,,,650.0
+Delhi,South Delhi,17,Family Dispute,Hindu Marriage Act,Sec_374,2019-04-27,2019,4,,,,614.0
+Karnataka,Mangaluru,8,Motor Accident Claim,Hindu Marriage Act,Sec_245,2019-08-30,2019,8,,,,489.0
+Uttar Pradesh,Lucknow,20,Criminal Case,,Sec_175,2019-12-28,2019,12,,,,369.0
+Delhi,New Delhi,15,Civil Suit,Hindu Marriage Act,Sec_457,2019-12-15,2019,12,,,,382.0
+Karnataka,Hubballi,2,Family Dispute,IPC,Sec_419,2019-04-12,2019,4,,,,629.0
+Delhi,East Delhi,6,Motor Accident Claim,Motor Vehicles Act,Sec_405,2019-06-14,2019,6,,,,566.0
+Maharashtra,Nagpur,3,Criminal Case,,Sec_116,2019-01-29,2019,1,,,,702.0
+Uttar Pradesh,Lucknow,6,Criminal Case,IPC,Sec_264,2019-06-04,2019,6,,,,576.0
+Karnataka,Mangaluru,18,Civil Suit,Negotiable Instruments Act,Sec_480,2019-05-09,2019,5,,,,602.0
+Karnataka,Mangaluru,12,Writ Petition,,Sec_380,2019-05-28,2019,5,,,,583.0
+Uttar Pradesh,Agra,8,Motor Accident Claim,Negotiable Instruments Act,Sec_201,2019-11-24,2019,11,,,,403.0
+Uttar Pradesh,Lucknow,8,Family Dispute,Negotiable Instruments Act,Sec_359,2019-12-27,2019,12,,,,370.0
+Maharashtra,Nagpur,19,Writ Petition,IPC,,2019-07-22,2019,7,,,,528.0
+Karnataka,Mysuru,4,Writ Petition,Negotiable Instruments Act,Sec_127,2019-11-17,2019,11,,,,410.0
+Karnataka,Mysuru,18,Writ Petition,Motor Vehicles Act,Sec_227,2019-11-10,2019,11,,,,417.0
+Karnataka,Bengaluru Urban,19,Family Dispute,Negotiable Instruments Act,Sec_190,2019-01-26,2019,1,,,,705.0
+Maharashtra,Nashik,7,Civil Suit,Motor Vehicles Act,Sec_37,2019-08-08,2019,8,,,,511.0
+Uttar Pradesh,Lucknow,20,Civil Suit,Negotiable Instruments Act,Sec_311,2019-12-02,2019,12,,,,395.0
+Karnataka,Bengaluru Urban,11,Motor Accident Claim,IPC,Sec_242,2019-10-13,2019,10,,,,445.0
+Uttar Pradesh,Varanasi,20,Family Dispute,Motor Vehicles Act,Sec_72,2019-01-21,2019,1,,,,710.0
+Uttar Pradesh,Varanasi,16,Family Dispute,Negotiable Instruments Act,Sec_210,2019-09-22,2019,9,,,,466.0
+Uttar Pradesh,Prayagraj,8,Criminal Case,Hindu Marriage Act,Sec_377,2019-03-25,2019,3,,,,647.0
+Karnataka,Belagavi,14,Criminal Case,Hindu Marriage Act,Sec_75,2019-05-13,2019,5,,,,598.0
+Karnataka,Mangaluru,10,Civil Suit,Hindu Marriage Act,Sec_411,2019-03-11,2019,3,,,,661.0
+Karnataka,Mangaluru,2,Civil Suit,Motor Vehicles Act,Sec_200,2019-03-11,2019,3,,,,661.0
+Uttar Pradesh,Varanasi,13,Civil Suit,Negotiable Instruments Act,,2019-06-15,2019,6,,,,565.0
+Karnataka,Mangaluru,9,Civil Suit,Hindu Marriage Act,Sec_49,2019-06-13,2019,6,,,,567.0
+Maharashtra,Mumbai,5,Motor Accident Claim,Motor Vehicles Act,Sec_228,2019-03-19,2019,3,,,,653.0
+Maharashtra,Nashik,17,Criminal Case,IPC,Sec_220,2019-02-17,2019,2,,,,683.0
+Uttar Pradesh,Lucknow,16,Motor Accident Claim,Negotiable Instruments Act,Sec_342,2019-06-23,2019,6,,,,557.0
+Uttar Pradesh,Varanasi,12,Motor Accident Claim,IPC,Sec_355,2019-12-19,2019,12,,,,378.0
+Uttar Pradesh,Prayagraj,16,Writ Petition,IPC,Sec_307,2019-02-26,2019,2,,,,674.0
+Uttar Pradesh,Lucknow,12,Writ Petition,Motor Vehicles Act,,2019-09-17,2019,9,,,,471.0
+Uttar Pradesh,Prayagraj,2,Writ Petition,Negotiable Instruments Act,Sec_268,2019-10-16,2019,10,,,,442.0
+Delhi,North Delhi,18,Criminal Case,Hindu Marriage Act,Sec_71,2019-06-04,2019,6,,,,576.0
+Karnataka,Mangaluru,3,Civil Suit,Hindu Marriage Act,Sec_450,2019-07-17,2019,7,,,,533.0
+Delhi,South Delhi,7,Motor Accident Claim,Motor Vehicles Act,Sec_266,2019-12-15,2019,12,,,,382.0
+Delhi,South Delhi,20,Family Dispute,IPC,Sec_380,2019-08-29,2019,8,,,,490.0
+Uttar Pradesh,Kanpur,1,Civil Suit,IPC,Sec_18,2019-09-07,2019,9,,,,481.0
+Karnataka,Hubballi,5,Motor Accident Claim,Negotiable Instruments Act,Sec_426,2019-06-11,2019,6,,,,569.0
+Karnataka,Mysuru,11,Writ Petition,Negotiable Instruments Act,Sec_396,2019-10-21,2019,10,,,,437.0
+Uttar Pradesh,Agra,7,Family Dispute,Hindu Marriage Act,Sec_481,2019-01-27,2019,1,,,,704.0
+Delhi,Central Delhi,13,Writ Petition,IPC,Sec_310,2019-02-28,2019,2,,,,672.0
+Delhi,Central Delhi,14,Criminal Case,Motor Vehicles Act,Sec_327,2019-10-18,2019,10,,,,440.0
+Maharashtra,Mumbai,16,Family Dispute,Motor Vehicles Act,Sec_40,2019-07-07,2019,7,,,,543.0
+Delhi,North Delhi,20,Criminal Case,Negotiable Instruments Act,Sec_57,2019-11-01,2019,11,,,,426.0
+Maharashtra,Nagpur,18,Civil Suit,Motor Vehicles Act,Sec_47,2019-09-09,2019,9,,,,479.0
+Uttar Pradesh,Varanasi,4,Family Dispute,Motor Vehicles Act,Sec_347,2019-04-05,2019,4,,,,636.0
+Uttar Pradesh,Prayagraj,5,Writ Petition,Motor Vehicles Act,Sec_458,2019-03-13,2019,3,,,,659.0
+Delhi,Central Delhi,20,Criminal Case,IPC,,2019-05-07,2019,5,,,,604.0
+Karnataka,Mysuru,8,Family Dispute,Hindu Marriage Act,Sec_253,2019-06-16,2019,6,,,,564.0
+Delhi,Central Delhi,18,Criminal Case,IPC,Sec_86,2019-10-31,2019,10,,,,427.0
+Karnataka,Hubballi,12,Writ Petition,IPC,Sec_483,2019-12-02,2019,12,,,,395.0
+Karnataka,Mysuru,19,Motor Accident Claim,IPC,Sec_119,2019-03-09,2019,3,,,,663.0
+Karnataka,Hubballi,9,Writ Petition,Motor Vehicles Act,Sec_245,2019-02-25,2019,2,,,,675.0
+Uttar Pradesh,Kanpur,11,Civil Suit,Negotiable Instruments Act,Sec_248,2019-02-03,2019,2,,,,697.0
+Karnataka,Belagavi,18,Civil Suit,Negotiable Instruments Act,Sec_326,2019-08-09,2019,8,,,,510.0
+Delhi,North Delhi,19,Criminal Case,Hindu Marriage Act,Sec_415,2019-06-15,2019,6,,,,565.0
+Karnataka,Belagavi,12,Criminal Case,IPC,Sec_290,2019-05-27,2019,5,,,,584.0
+Delhi,East Delhi,18,Motor Accident Claim,IPC,Sec_445,2019-01-28,2019,1,,,,703.0
+Maharashtra,Pune,8,Motor Accident Claim,Motor Vehicles Act,Sec_22,2019-08-31,2019,8,,,,488.0
+Delhi,New Delhi,9,Civil Suit,IPC,Sec_332,2019-01-23,2019,1,,,,708.0
+Karnataka,Hubballi,11,Family Dispute,Hindu Marriage Act,Sec_436,2019-02-18,2019,2,,,,682.0
+Karnataka,Mangaluru,6,Motor Accident Claim,Hindu Marriage Act,Sec_420,2019-02-26,2019,2,,,,674.0
+Uttar Pradesh,Agra,10,Motor Accident Claim,Hindu Marriage Act,Sec_477,2019-07-06,2019,7,,,,544.0
+Uttar Pradesh,Lucknow,20,Motor Accident Claim,Motor Vehicles Act,,2019-10-09,2019,10,,,,449.0
+Delhi,North Delhi,11,Civil Suit,IPC,Sec_229,2019-11-07,2019,11,,,,420.0
+Maharashtra,Nashik,19,Family Dispute,Hindu Marriage Act,,2019-12-24,2019,12,,,,373.0
+Delhi,Central Delhi,17,Motor Accident Claim,Hindu Marriage Act,Sec_114,2019-03-25,2019,3,,,,647.0
+Uttar Pradesh,Agra,16,Writ Petition,,Sec_181,2019-08-21,2019,8,,,,498.0
+Delhi,Central Delhi,6,Family Dispute,Hindu Marriage Act,Sec_58,2019-03-30,2019,3,,,,642.0
+Maharashtra,Thane,10,Motor Accident Claim,IPC,Sec_458,2019-10-04,2019,10,,,,454.0
+Maharashtra,Thane,7,Criminal Case,Negotiable Instruments Act,Sec_405,2019-07-09,2019,7,,,,541.0
+Delhi,Central Delhi,7,Motor Accident Claim,Motor Vehicles Act,Sec_390,2019-08-17,2019,8,,,,502.0
+Maharashtra,Nagpur,7,Criminal Case,IPC,Sec_335,2019-02-27,2019,2,,,,673.0
+Delhi,New Delhi,13,Criminal Case,IPC,Sec_328,2019-12-02,2019,12,,,,395.0
+Maharashtra,Mumbai,2,Writ Petition,Motor Vehicles Act,Sec_292,2019-10-07,2019,10,,,,451.0
+Karnataka,Hubballi,12,Criminal Case,Negotiable Instruments Act,Sec_239,2019-08-19,2019,8,,,,500.0
+Delhi,North Delhi,1,Writ Petition,IPC,Sec_348,2019-05-16,2019,5,,,,595.0
+Maharashtra,Nashik,6,Motor Accident Claim,Hindu Marriage Act,Sec_320,2019-02-12,2019,2,,,,688.0
+Karnataka,Mysuru,3,Criminal Case,Motor Vehicles Act,,2019-12-12,2019,12,,,,385.0
+Karnataka,Mangaluru,1,Writ Petition,IPC,Sec_120,2019-03-14,2019,3,,,,658.0
+Maharashtra,Nashik,8,Civil Suit,Hindu Marriage Act,Sec_257,2019-11-28,2019,11,,,,399.0
+Karnataka,Bengaluru Urban,7,Motor Accident Claim,Motor Vehicles Act,Sec_370,2019-02-14,2019,2,,,,686.0
+Delhi,New Delhi,14,Civil Suit,Hindu Marriage Act,Sec_10,2019-11-17,2019,11,,,,410.0
+Delhi,New Delhi,13,Motor Accident Claim,Hindu Marriage Act,,2019-03-25,2019,3,,,,647.0
+Maharashtra,Pune,4,Criminal Case,Hindu Marriage Act,Sec_80,2019-08-28,2019,8,,,,491.0
+Uttar Pradesh,Lucknow,17,Family Dispute,Hindu Marriage Act,Sec_283,2019-06-22,2019,6,,,,558.0
+Karnataka,Belagavi,7,Motor Accident Claim,IPC,Sec_378,2019-09-11,2019,9,,,,477.0
+Uttar Pradesh,Prayagraj,11,Writ Petition,IPC,Sec_144,2019-11-25,2019,11,,,,402.0
+Karnataka,Belagavi,2,Writ Petition,Motor Vehicles Act,Sec_287,2019-06-09,2019,6,,,,571.0
+Maharashtra,Nashik,3,Criminal Case,Hindu Marriage Act,Sec_173,2019-05-04,2019,5,,,,607.0
+Karnataka,Mangaluru,18,Civil Suit,Hindu Marriage Act,Sec_421,2019-09-24,2019,9,,,,464.0
+Karnataka,Mangaluru,2,Family Dispute,Motor Vehicles Act,Sec_171,2019-07-19,2019,7,,,,531.0
+Karnataka,Bengaluru Urban,17,Writ Petition,Hindu Marriage Act,Sec_352,2019-10-27,2019,10,,,,431.0
+Delhi,Central Delhi,1,Civil Suit,Hindu Marriage Act,Sec_117,2019-04-21,2019,4,,,,620.0
+Karnataka,Mysuru,3,Civil Suit,Negotiable Instruments Act,Sec_136,2019-11-26,2019,11,,,,401.0
+Maharashtra,Nagpur,20,Criminal Case,IPC,Sec_34,2019-02-20,2019,2,,,,680.0
+Uttar Pradesh,Prayagraj,10,Writ Petition,IPC,Sec_218,2019-07-29,2019,7,,,,521.0
+Uttar Pradesh,Agra,14,Writ Petition,Motor Vehicles Act,Sec_6,2019-07-12,2019,7,,,,538.0
+Uttar Pradesh,Agra,18,Motor Accident Claim,Motor Vehicles Act,,2019-02-12,2019,2,,,,688.0
+Uttar Pradesh,Kanpur,19,Writ Petition,Motor Vehicles Act,Sec_127,2019-12-27,2019,12,,,,370.0
+Delhi,North Delhi,4,Criminal Case,Motor Vehicles Act,Sec_215,2019-06-07,2019,6,,,,573.0
+Delhi,Central Delhi,7,Criminal Case,Motor Vehicles Act,Sec_386,2019-04-14,2019,4,,,,627.0
+Maharashtra,Nashik,15,Motor Accident Claim,Hindu Marriage Act,,2019-03-05,2019,3,,,,667.0
+Maharashtra,Mumbai,4,Writ Petition,IPC,Sec_465,2019-12-20,2019,12,,,,377.0
+Karnataka,Hubballi,13,Writ Petition,Negotiable Instruments Act,Sec_333,2019-02-15,2019,2,,,,685.0
+Uttar Pradesh,Lucknow,1,Family Dispute,Motor Vehicles Act,Sec_28,2019-06-23,2019,6,,,,557.0
+Maharashtra,Nagpur,16,Writ Petition,Motor Vehicles Act,Sec_26,2019-05-18,2019,5,,,,593.0
+Uttar Pradesh,Varanasi,8,Writ Petition,IPC,Sec_424,2019-04-27,2019,4,,,,614.0
+Maharashtra,Mumbai,5,Civil Suit,Motor Vehicles Act,Sec_24,2019-12-01,2019,12,,,,396.0
+Karnataka,Mysuru,5,Writ Petition,Negotiable Instruments Act,,2019-10-30,2019,10,,,,428.0
+Delhi,North Delhi,5,Motor Accident Claim,Negotiable Instruments Act,Sec_43,2019-04-07,2019,4,,,,634.0
+Maharashtra,Thane,3,Writ Petition,Hindu Marriage Act,Sec_33,2019-09-04,2019,9,,,,484.0
+Maharashtra,Pune,8,Motor Accident Claim,Motor Vehicles Act,Sec_199,2019-04-05,2019,4,,,,636.0
+Delhi,New Delhi,13,Family Dispute,Negotiable Instruments Act,Sec_495,2019-12-24,2019,12,,,,373.0
+Uttar Pradesh,Agra,7,Family Dispute,IPC,Sec_379,2019-05-16,2019,5,,,,595.0
+Karnataka,Bengaluru Urban,14,Criminal Case,IPC,Sec_353,2019-05-27,2019,5,,,,584.0
+Karnataka,Belagavi,3,Civil Suit,Motor Vehicles Act,,2019-04-08,2019,4,,,,633.0
+Uttar Pradesh,Kanpur,2,Civil Suit,Motor Vehicles Act,,2019-11-07,2019,11,,,,420.0
+Delhi,Central Delhi,18,Writ Petition,IPC,Sec_170,2019-12-25,2019,12,,,,372.0
+Karnataka,Bengaluru Urban,8,Criminal Case,Motor Vehicles Act,,2019-11-06,2019,11,,,,421.0
+Karnataka,Bengaluru Urban,8,Criminal Case,Motor Vehicles Act,Sec_251,2019-10-29,2019,10,,,,429.0
+Uttar Pradesh,Lucknow,16,Family Dispute,Hindu Marriage Act,Sec_187,2019-04-25,2019,4,,,,616.0
+Maharashtra,Nagpur,1,Criminal Case,Motor Vehicles Act,,2019-11-13,2019,11,,,,414.0
+Delhi,New Delhi,15,Criminal Case,Negotiable Instruments Act,Sec_165,2019-07-01,2019,7,,,,549.0
+Karnataka,Hubballi,12,Writ Petition,Motor Vehicles Act,Sec_378,2019-02-18,2019,2,,,,682.0
+Uttar Pradesh,Kanpur,1,Family Dispute,Negotiable Instruments Act,Sec_280,2019-05-29,2019,5,,,,582.0
+Maharashtra,Thane,13,Criminal Case,IPC,Sec_306,2019-05-05,2019,5,,,,606.0
+Uttar Pradesh,Lucknow,11,Family Dispute,IPC,Sec_216,2019-12-30,2019,12,,,,367.0
+Uttar Pradesh,Varanasi,2,Criminal Case,Motor Vehicles Act,Sec_89,2019-06-05,2019,6,,,,575.0
+Uttar Pradesh,Prayagraj,12,Civil Suit,Motor Vehicles Act,Sec_52,2019-08-10,2019,8,,,,509.0
+Maharashtra,Pune,9,Civil Suit,Motor Vehicles Act,Sec_109,2019-08-14,2019,8,,,,505.0
+Karnataka,Mysuru,1,Criminal Case,Hindu Marriage Act,Sec_59,2019-05-05,2019,5,,,,606.0
+Maharashtra,Mumbai,11,Writ Petition,Negotiable Instruments Act,Sec_7,2019-07-06,2019,7,,,,544.0
+Delhi,North Delhi,8,Criminal Case,IPC,Sec_316,2019-12-22,2019,12,,,,375.0
+Karnataka,Mangaluru,13,Civil Suit,IPC,Sec_473,2019-11-13,2019,11,,,,414.0
+Uttar Pradesh,Kanpur,16,Civil Suit,IPC,Sec_334,2019-06-06,2019,6,,,,574.0
+Karnataka,Mysuru,9,Family Dispute,Hindu Marriage Act,Sec_380,2019-04-14,2019,4,,,,627.0
+Uttar Pradesh,Kanpur,6,Family Dispute,Motor Vehicles Act,,2019-11-17,2019,11,,,,410.0
+Karnataka,Belagavi,4,Family Dispute,IPC,Sec_430,2019-09-14,2019,9,,,,474.0
+Delhi,East Delhi,8,Writ Petition,IPC,Sec_65,2019-10-26,2019,10,,,,432.0
+Delhi,Central Delhi,2,Criminal Case,Negotiable Instruments Act,Sec_465,2019-05-30,2019,5,,,,581.0
+Uttar Pradesh,Agra,19,Criminal Case,Negotiable Instruments Act,Sec_34,2019-08-03,2019,8,,,,516.0
+Delhi,Central Delhi,6,Motor Accident Claim,Hindu Marriage Act,Sec_252,2019-02-03,2019,2,,,,697.0
+Delhi,Central Delhi,6,Motor Accident Claim,Hindu Marriage Act,Sec_333,2019-11-04,2019,11,,,,423.0
+Uttar Pradesh,Lucknow,4,Civil Suit,Motor Vehicles Act,,2019-12-24,2019,12,,,,373.0
+Uttar Pradesh,Prayagraj,9,Criminal Case,Motor Vehicles Act,Sec_242,2019-02-03,2019,2,,,,697.0
+Delhi,East Delhi,19,Criminal Case,Hindu Marriage Act,Sec_289,2019-08-01,2019,8,,,,518.0
+Delhi,East Delhi,18,Family Dispute,Motor Vehicles Act,Sec_192,2019-08-28,2019,8,,,,491.0
+Karnataka,Mangaluru,12,Family Dispute,IPC,Sec_307,2019-11-18,2019,11,,,,409.0
+Delhi,North Delhi,18,Civil Suit,IPC,Sec_38,2019-04-01,2019,4,,,,640.0
+Karnataka,Hubballi,3,Motor Accident Claim,Motor Vehicles Act,Sec_325,2019-03-09,2019,3,,,,663.0
+Delhi,East Delhi,1,Civil Suit,Negotiable Instruments Act,Sec_35,2019-03-17,2019,3,,,,655.0
+Uttar Pradesh,Agra,13,Motor Accident Claim,Motor Vehicles Act,Sec_225,2019-10-17,2019,10,,,,441.0
+Uttar Pradesh,Varanasi,13,Writ Petition,Negotiable Instruments Act,Sec_433,2019-08-19,2019,8,,,,500.0
+Uttar Pradesh,Prayagraj,3,Motor Accident Claim,IPC,Sec_280,2019-05-02,2019,5,,,,609.0
+Uttar Pradesh,Prayagraj,5,Civil Suit,Motor Vehicles Act,Sec_259,2019-01-14,2019,1,,,,717.0
+Delhi,East Delhi,13,Civil Suit,Negotiable Instruments Act,,2019-02-08,2019,2,,,,692.0
+Uttar Pradesh,Kanpur,5,Writ Petition,Motor Vehicles Act,Sec_305,2019-06-26,2019,6,,,,554.0
+Delhi,North Delhi,20,Criminal Case,IPC,Sec_353,2019-04-28,2019,4,,,,613.0
+Maharashtra,Thane,5,Writ Petition,IPC,Sec_97,2019-11-11,2019,11,,,,416.0
+Delhi,South Delhi,12,Criminal Case,IPC,,2019-07-07,2019,7,,,,543.0
+Maharashtra,Nagpur,20,Family Dispute,Hindu Marriage Act,Sec_237,2019-06-22,2019,6,,,,558.0
+Karnataka,Belagavi,6,Writ Petition,Motor Vehicles Act,Sec_270,2019-09-03,2019,9,,,,485.0
+Karnataka,Mangaluru,7,Family Dispute,Motor Vehicles Act,Sec_496,2019-11-10,2019,11,,,,417.0
+Uttar Pradesh,Varanasi,7,Motor Accident Claim,Hindu Marriage Act,Sec_299,2019-05-21,2019,5,,,,590.0
+Maharashtra,Nashik,19,Criminal Case,Negotiable Instruments Act,Sec_370,2019-04-06,2019,4,,,,635.0
+Karnataka,Belagavi,2,Criminal Case,Negotiable Instruments Act,Sec_85,2019-08-23,2019,8,,,,496.0
+Uttar Pradesh,Kanpur,16,Criminal Case,Hindu Marriage Act,Sec_323,2019-06-22,2019,6,,,,558.0
+Uttar Pradesh,Varanasi,20,Writ Petition,Motor Vehicles Act,Sec_452,2019-12-01,2019,12,,,,396.0
+Karnataka,Hubballi,10,Writ Petition,Negotiable Instruments Act,Sec_305,2019-10-06,2019,10,,,,452.0
+Karnataka,Mysuru,13,Motor Accident Claim,IPC,Sec_98,2019-02-13,2019,2,,,,687.0
+Karnataka,Belagavi,5,Civil Suit,Negotiable Instruments Act,Sec_176,2019-08-07,2019,8,,,,512.0
+Karnataka,Bengaluru Urban,17,Motor Accident Claim,Motor Vehicles Act,Sec_402,2019-03-08,2019,3,,,,664.0
+Uttar Pradesh,Kanpur,7,Motor Accident Claim,Hindu Marriage Act,Sec_98,2019-03-23,2019,3,,,,649.0
+Karnataka,Bengaluru Urban,15,Writ Petition,Hindu Marriage Act,Sec_423,2019-11-25,2019,11,,,,402.0
+Karnataka,Mangaluru,16,Motor Accident Claim,Motor Vehicles Act,Sec_209,2019-05-29,2019,5,,,,582.0
+Uttar Pradesh,Lucknow,14,Criminal Case,,Sec_37,2019-03-24,2019,3,,,,648.0
+Delhi,East Delhi,18,Criminal Case,Negotiable Instruments Act,,2019-10-27,2019,10,,,,431.0
+Uttar Pradesh,Kanpur,4,Civil Suit,IPC,Sec_240,2019-12-11,2019,12,,,,386.0
+Karnataka,Mangaluru,18,Criminal Case,Hindu Marriage Act,Sec_348,2019-01-15,2019,1,,,,716.0
+Uttar Pradesh,Varanasi,15,Motor Accident Claim,Negotiable Instruments Act,Sec_156,2019-02-05,2019,2,,,,695.0
+Uttar Pradesh,Lucknow,5,Civil Suit,Hindu Marriage Act,Sec_261,2019-05-02,2019,5,,,,609.0
+Uttar Pradesh,Agra,1,Motor Accident Claim,Motor Vehicles Act,,2019-06-22,2019,6,,,,558.0
+Maharashtra,Nashik,2,Family Dispute,Negotiable Instruments Act,Sec_135,2019-05-16,2019,5,,,,595.0
+Maharashtra,Nashik,9,Civil Suit,Motor Vehicles Act,Sec_500,2019-10-09,2019,10,,,,449.0
+Delhi,South Delhi,13,Motor Accident Claim,Hindu Marriage Act,Sec_241,2019-04-05,2019,4,,,,636.0
+Karnataka,Mangaluru,6,Family Dispute,Motor Vehicles Act,,2019-09-06,2019,9,,,,482.0
+Delhi,New Delhi,10,Family Dispute,Hindu Marriage Act,Sec_340,2019-02-28,2019,2,,,,672.0
+Delhi,North Delhi,19,Writ Petition,IPC,Sec_436,2019-02-10,2019,2,,,,690.0
+Delhi,North Delhi,10,Family Dispute,IPC,Sec_407,2019-11-24,2019,11,,,,403.0
+Maharashtra,Nashik,19,Civil Suit,Hindu Marriage Act,Sec_433,2019-03-20,2019,3,,,,652.0
+Karnataka,Bengaluru Urban,5,Writ Petition,IPC,,2019-04-08,2019,4,,,,633.0
+Karnataka,Mangaluru,10,Civil Suit,IPC,Sec_427,2019-07-06,2019,7,,,,544.0
+Maharashtra,Nagpur,18,Civil Suit,Motor Vehicles Act,Sec_448,2019-09-26,2019,9,,,,462.0
+Uttar Pradesh,Lucknow,14,Motor Accident Claim,Negotiable Instruments Act,Sec_200,2019-07-24,2019,7,,,,526.0
+Uttar Pradesh,Prayagraj,14,Civil Suit,Hindu Marriage Act,Sec_93,2019-12-26,2019,12,,,,371.0
+Delhi,North Delhi,4,Motor Accident Claim,Negotiable Instruments Act,Sec_22,2019-02-07,2019,2,,,,693.0
+Maharashtra,Mumbai,6,Family Dispute,IPC,,2019-04-18,2019,4,,,,623.0
+Karnataka,Bengaluru Urban,4,Criminal Case,Motor Vehicles Act,Sec_258,2019-09-05,2019,9,,,,483.0
+Delhi,East Delhi,20,Family Dispute,Motor Vehicles Act,Sec_424,2019-08-08,2019,8,,,,511.0
+Maharashtra,Thane,17,Motor Accident Claim,IPC,Sec_234,2019-11-06,2019,11,,,,421.0
+Maharashtra,Mumbai,13,Criminal Case,,Sec_356,2019-06-03,2019,6,,,,577.0
+Karnataka,Bengaluru Urban,19,Writ Petition,Negotiable Instruments Act,Sec_273,2019-12-29,2019,12,,,,368.0
+Maharashtra,Pune,16,Family Dispute,Negotiable Instruments Act,Sec_17,2019-02-28,2019,2,,,,672.0
+Karnataka,Belagavi,14,Motor Accident Claim,Negotiable Instruments Act,Sec_489,2019-10-22,2019,10,,,,436.0
+Karnataka,Hubballi,11,Family Dispute,Negotiable Instruments Act,Sec_295,2019-10-02,2019,10,,,,456.0
+Delhi,Central Delhi,20,Motor Accident Claim,IPC,Sec_316,2019-06-17,2019,6,,,,563.0
+Delhi,East Delhi,12,Writ Petition,Negotiable Instruments Act,Sec_469,2019-09-09,2019,9,,,,479.0
+Delhi,North Delhi,1,Civil Suit,Negotiable Instruments Act,Sec_71,2019-01-16,2019,1,,,,715.0

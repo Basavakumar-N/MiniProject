@@ -1,0 +1,8 @@
+data/visitor_insights*
+data/feedback_log*
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+

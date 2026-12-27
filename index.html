@@ -188,6 +188,7 @@ tr.row:hover{background:var(--surface-2);}
       <h2>Recommended Scheduling Order</h2>
       <div class="sub">Fast-track (legally mandated) cases are always ranked first. Remaining cases are ranked by a combined score of predicted delay risk, case age, court load and resolvability — not by age alone.</div>
       <div class="filters">
+        <input type="text" id="f-search" placeholder="Search Case ID, act, section…">
         <select id="f-district"><option value="">All districts</option></select>
         <select id="f-type"><option value="">All case types</option></select>
         <label><input type="checkbox" id="f-ft"> Fast-track only</label>
@@ -246,14 +247,15 @@ tr.row:hover{background:var(--surface-2);}
   <section class="view" id="view-explain">
     <div class="panel">
       <h2>What Drives the Priority Score — Overall</h2>
-      <div class="sub">Average contribution of each factor across all pending cases in this sample.</div>
+      <div class="sub">Average score contribution across all pending cases in this sample, alongside top global SHAP delay-risk drivers from the Random Forest model.</div>
       <div id="chart-global"></div>
+      <div id="chart-shap-global" style="margin-top:16px;"></div>
       <div class="note">
         <details>
           <summary><b>Methodology & limitations</b></summary>
           <div style="margin-top:8px;">
-            The <code>priority_score</code> is computed using a transparent, weighted multi-factor scoring formula as a stand-in for a trained machine learning model. It weighs case age, severity, court workload, adjournments, and resolvability. <br><br>
-            Please note that the data shown here is a <b>Sample</b> dataset (or synthetically generated), and is <b>not a live feed</b> from the actual courts.
+            Delay risk probability is predicted by a trained <b>Random Forest classifier</b> (71.24% test accuracy, 0.6151 ROC-AUC) and explained via <b>SHAP TreeExplainer</b>. The final <code>priority_score</code> (0–100) combines 40% ML delay risk, 30% normalized pending time, and 30% case severity, with statutory fast-track categories prioritized first.<br><br>
+            Please note that the data shown here is a <b>Synthetic</b> dataset (100,000 cases; 1,891 pending cases) modelled on eCourts/NJDG structure as of <b>2020-12-31</b>, and is <b>not a live feed</b> from actual courts.
           </div>
         </details>
       </div>
@@ -311,6 +313,7 @@ document.querySelectorAll('.tab').forEach(btn=>{
 /* ============================================================
    PRIORITY QUEUE RENDER
    ============================================================ */
+const fSearch = document.getElementById('f-search');
 const fDistrict = document.getElementById('f-district');
 const fType = document.getElementById('f-type');
 const fFt = document.getElementById('f-ft');
@@ -335,11 +338,13 @@ function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
 
 let sortKey='rank', sortDir=1;
 function renderQueue(){
+  const q = (fSearch ? fSearch.value.trim().toLowerCase() : '');
   const dist = fDistrict.value, type = fType.value, ftOnly = fFt.checked;
   let rows = cases.filter(c =>
     (!dist || c.district===dist) &&
     (!type || c.type===type) &&
-    (!ftOnly || c.fastTrack)
+    (!ftOnly || c.fastTrack) &&
+    (!q || `${c.id} ${c.type} ${c.district} ${c.state} ${c.act} ${c.section}`.toLowerCase().includes(q))
   );
   const sorters = {
     rank:(a,b)=>a.rank-b.rank, id:(a,b)=>a.id.localeCompare(b.id),
@@ -353,7 +358,7 @@ function renderQueue(){
   body.innerHTML = rows.slice(0,150).map(c=>`
     <tr class="row" data-id="${c.id}">
       <td class="mono" style="color:var(--ink-faint)">${c.rank}</td>
-      <td class="caseid">${c.id}</td>
+      <td class="caseid">${c.id}${c.isAdded ? '<span style="background:var(--accent-tint);color:var(--accent);font-size:10px;padding:1px 5px;border-radius:3px;margin-left:5px;font-weight:600;">NEW</span>' : ''}</td>
       <td>${c.type}</td>
       <td>${c.district}</td>
       <td>${ageLabel(c)}</td>
@@ -371,6 +376,7 @@ function renderQueue(){
   });
 }
 [fDistrict,fType,fFt].forEach(el=>el.addEventListener('change', renderQueue));
+if (fSearch) fSearch.addEventListener('input', renderQueue);
 document.querySelectorAll('th[data-sort]').forEach(th=>{
   th.addEventListener('click', ()=>{
     const k = th.dataset.sort;
@@ -388,8 +394,9 @@ overlay.addEventListener('click', closeDrawer);
 function closeDrawer(){ drawer.classList.remove('open'); overlay.classList.remove('open'); }
 
 const CONTRIB_COLORS = {
-  "Case severity":"var(--risk-high)", "Case age":"var(--primary)",
-  "Court workload":"var(--accent)", "Adjournments":"var(--violet)", "Resolvability":"var(--risk-low)"
+  "Delay risk (40%)":"var(--risk-high)",
+  "Pending duration (30%)":"var(--primary)",
+  "Case severity (30%)":"var(--accent)"
 };
 
 function contribHTML(c){
@@ -398,27 +405,44 @@ function contribHTML(c){
   return entries.map(([k,v])=>`
     <div class="contrib-row">
       <span>${k}</span>
-      <div class="contrib-track"><div class="contrib-fill" style="width:${(v/max*100).toFixed(0)}%;background:${CONTRIB_COLORS[k]}"></div></div>
+      <div class="contrib-track"><div class="contrib-fill" style="width:${(v/max*100).toFixed(0)}%;background:${CONTRIB_COLORS[k]||'var(--primary)'}"></div></div>
       <span class="mono" style="text-align:right;color:var(--ink-muted)">${(v*100).toFixed(1)}</span>
     </div>`).join('');
+}
+
+function shapHTML(c){
+  const reasons = c.shapReasons || [];
+  if (!reasons.length) return '<div style="font-size:12px;color:var(--ink-muted)">Run step5_shap_analysis.py to populate per-case SHAP reasons.</div>';
+  return reasons.map(r => {
+    const sign = r.shap >= 0 ? '+' : '';
+    const badgeClass = r.shap >= 0 ? 'high' : 'low';
+    return `<div style="display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px solid var(--border-soft);font-size:12.5px;">
+      <span>${r.feature}</span>
+      <span class="chip ${badgeClass} mono">${sign}${r.shap.toFixed(3)} (${r.direction})</span>
+    </div>`;
+  }).join('');
 }
 
 function openDrawer(id){
   const c = cases.find(x=>x.id===id); if(!c) return;
   document.getElementById('drawer-content').innerHTML = `
     <h3>${c.id}</h3>
-    <div class="meta">${c.type} · ${c.district}, ${c.state}</div>
+    <div class="meta">${c.type} · ${c.act} (${c.section}) · Court ${c.courtNo}, ${c.district}, ${c.state}</div>
     <div class="kv">
       <div><b>Filed</b>${c.filed.toLocaleDateString('en-IN',{year:'numeric',month:'short',day:'numeric'})}</div>
-      <div><b>Age</b>${ageLabel(c)}</div>
-      <div><b>Adjournments</b>${c.adjournments}</div>
-      <div><b>Resolvable now</b>${c.resolvable?'Yes — single pending step':'No — multi-step / complex'}</div>
+      <div><b>Age (as of cutoff)</b>${ageLabel(c)}</div>
+      <div><b>Court pending load</b>${c.courtLoad} pending cases</div>
+      <div><b>Priority score</b>${c.priorityScore.toFixed(1)} / 100</div>
       <div><b>Category</b>${c.fastTrack? c.fastTrackReason : 'Standard'}</div>
-      <div><b>Delay risk</b>${riskLabel(c.risk)} (${(c.risk*100).toFixed(0)}%)</div>
+      <div><b>Delay risk (ML)</b>${riskLabel(c.risk)} (${(c.risk*100).toFixed(0)}%)</div>
     </div>
     <div class="contrib">
-      <div style="font-size:11px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.3px;margin-bottom:8px;">Why this score — factor contribution</div>
+      <div style="font-size:11px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.3px;margin-bottom:8px;">Priority score breakdown (points)</div>
       ${contribHTML(c)}
+    </div>
+    <div class="contrib">
+      <div style="font-size:11px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.3px;margin-bottom:8px;">Top 3 SHAP reasons for delay risk</div>
+      ${shapHTML(c)}
     </div>
     <div class="override">
       <label>Administrator override</label>
@@ -428,7 +452,7 @@ function openDrawer(id){
         <option>Move down — adjournment requested</option>
         <option>Reassign to another bench</option>
       </select>
-      <div class="hint">The system recommends; the administrator decides. Overrides are logged for review.</div>
+      <div class="hint">The system recommends; the administrator decides. Use the "Administrator Override Log" panel below the table to save an override to the audit log.</div>
     </div>
   `;
   drawer.classList.add('open'); overlay.classList.add('open');
@@ -438,8 +462,12 @@ function openDrawer(id){
    SVG BAR CHART HELPER
    ============================================================ */
 function barChart(container, data, opts={}){
+  if (!data || !data.length) {
+    container.innerHTML = '<div style="font-size:12px;color:var(--ink-muted);padding:12px 0;">No data to display.</div>';
+    return;
+  }
   const w = container.clientWidth || 520, h = opts.h||220, pad={l:opts.lpad||120,r:20,t:10,b:28};
-  const max = Math.max(...data.map(d=>d.v))*1.08;
+  const max = Math.max(1, ...data.map(d=>d.v))*1.08;
   const bw = (w-pad.l-pad.r)/data.length;
   const horiz = !!opts.horizontal;
   let svg;
@@ -474,13 +502,13 @@ function barChart(container, data, opts={}){
 function renderOverview(){
   const total = cases.length;
   const ftCount = cases.filter(c=>c.fastTrack).length;
-  const avgAge = (cases.reduce((a,c)=>a+c.ageYears,0)/total).toFixed(1);
-  const over5 = cases.filter(c=>c.ageYears>5).length;
+  const avgAge = total ? (cases.reduce((a,c)=>a+c.ageYears,0)/total).toFixed(1) : '0.0';
+  const over15 = cases.filter(c=>c.ageYears>1.5).length;
   document.getElementById('kpis').innerHTML = `
-    <div class="kpi"><div class="n">${total.toLocaleString('en-IN')}</div><div class="l">Pending cases (sample)</div></div>
+    <div class="kpi"><div class="n">${total.toLocaleString('en-IN')}</div><div class="l">Pending cases (filtered)</div></div>
     <div class="kpi"><div class="n">${avgAge} yr</div><div class="l">Average case age</div></div>
     <div class="kpi"><div class="n">${ftCount}</div><div class="l">Fast-track category cases</div></div>
-    <div class="kpi"><div class="n">${over5}</div><div class="l">Pending over 5 years</div></div>
+    <div class="kpi"><div class="n">${over15}</div><div class="l">Pending over 1.5 years</div></div>
   `;
   const byLocationOrType = window.INJECTED_CHART_DISTRICT || [];
   barChart(document.getElementById('chart-district'), byLocationOrType, {horizontal:true, lpad:120});
@@ -502,18 +530,42 @@ function renderOverview(){
    EXPLAINABILITY TAB
    ============================================================ */
 function renderExplain(){
-  const keys = ["Case severity","Case age","Court workload","Adjournments","Resolvability"];
+  const keys = ["Delay risk (40%)","Pending duration (30%)","Case severity (30%)"];
   const avg = {}; keys.forEach(k=>avg[k]=0);
-  cases.forEach(c=> keys.forEach(k=> avg[k]+=c.contrib[k]));
-  keys.forEach(k=> avg[k]/=cases.length);
-  const data = keys.map(k=>({label:k, v:avg[k], display:avg[k].toFixed(3), color:CONTRIB_COLORS[k]}))
+  if (cases.length) {
+    cases.forEach(c=> keys.forEach(k=> avg[k]+=(c.contrib[k]||0)));
+    keys.forEach(k=> avg[k]/=cases.length);
+  }
+  const data = keys.map(k=>({label:k, v:avg[k], display:(avg[k]*100).toFixed(1)+' pts', color:CONTRIB_COLORS[k]}))
     .sort((a,b)=>b.v-a.v);
-  barChart(document.getElementById('chart-global'), data, {horizontal:true, lpad:140});
+  barChart(document.getElementById('chart-global'), data, {horizontal:true, lpad:175});
 
-  const example = cases[Math.floor(cases.length*0.08)];
+  const shapGlobal = (window.INJECTED_SHAP_GLOBAL || []).map(d => ({
+    label: d.feature.length > 26 ? d.feature.slice(0, 25) + '…' : d.feature,
+    v: d.mean_abs_shap,
+    display: d.mean_abs_shap.toFixed(4),
+    color: 'var(--primary)'
+  }));
+  const shapGlobalEl = document.getElementById('chart-shap-global');
+  if (shapGlobalEl) {
+    if (shapGlobal.length) {
+      shapGlobalEl.innerHTML = '<div style="font-size:13px;font-weight:600;margin-bottom:8px;">Top Global SHAP Features (Mean |Impact| on Delay Risk)</div><div id="chart-shap-bars"></div>';
+      barChart(document.getElementById('chart-shap-bars'), shapGlobal, {horizontal:true, lpad:190});
+    } else {
+      shapGlobalEl.innerHTML = '';
+    }
+  }
+
+  if (!cases.length) {
+    document.getElementById('explain-example').innerHTML = '<div style="font-size:13px;color:var(--ink-muted)">No cases available.</div>';
+    return;
+  }
+  const example = cases[Math.min(Math.floor(cases.length*0.08), cases.length-1)];
   document.getElementById('explain-example').innerHTML = `
     <div style="font-size:13px;margin-bottom:10px;color:var(--ink-muted)">Example — <b class="mono" style="color:var(--ink)">${example.id}</b> (${example.type}, ${example.district})</div>
     ${contribHTML(example)}
+    <div style="font-size:11px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.3px;margin:12px 0 6px;">Top 3 SHAP reasons for delay risk</div>
+    ${shapHTML(example)}
   `;
 }
 

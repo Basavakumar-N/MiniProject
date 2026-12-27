@@ -1,5 +1,11 @@
 data/visitor_insights*
 data/feedback_log*
+data/override_log*
+data/custom_dataset*
+data/added_cases*
+data/custom_shap*
+data/added_shap*
+data/dataset_meta*
 .streamlit/secrets.toml
 __pycache__/
 *.pyc

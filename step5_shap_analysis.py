@@ -1,3 +1,4 @@
+import json
 import pandas as pd
 import numpy as np
 import joblib
@@ -40,6 +41,12 @@ def generate_shap_plots():
             feat, val = parts
             feat = feat.replace('_', ' ').title()
             val = val.replace('_', ' ')
+            if feat == "Case":
+                if val.startswith("type "):
+                    feat, val = "Case Type", val[len("type "):]
+            elif feat == "Court":
+                if val.startswith("no "):
+                    feat, val = "Court No", val[len("no "):]
             clean_names.append(f"{feat}: {val}")
         else:
             clean_names.append(name)
@@ -96,14 +103,21 @@ def generate_shap_plots():
     
     # Add value labels
     for idx, val in enumerate(top_shap_means):
-        plt.text(val + 0.001, idx, f"{val:.3f}", va='center', fontsize=10)
+        plt.text(val + 0.003, idx, f"{val:.3f}", va='center', fontsize=10)
         
-    plt.xlabel("Average Impact on Delay Risk\n(Higher values mean this feature is a stronger driver in predicting if a case takes > 24 months)", fontsize=12, labelpad=12, fontweight='bold')
+    plt.xlim(0, max(top_shap_means) * 1.15)
+    plt.xlabel(
+        "Average Impact on Delay Risk\n"
+        "(Higher values indicate stronger drivers of > 24-month delay)",
+        fontsize=11,
+        labelpad=12,
+        fontweight='bold',
+    )
     plt.title("Top 15 Most Important Features Overall", fontsize=14, pad=15, fontweight='bold')
     plt.grid(axis='x', linestyle='--', alpha=0.5)
     
     # Ensure generous layout padding so x-axis isn't cut off
-    plt.tight_layout(pad=3.0)
+    plt.tight_layout(pad=2.0)
     plt.savefig('shap_summary.png', bbox_inches='tight', dpi=300)
     plt.close()
     
@@ -129,5 +143,87 @@ def generate_shap_plots():
 
     print("SHAP plots generated and saved.")
 
+
+def export_pending_shap_reasons(output_file="shap_reasons.json"):
+    """Precompute global SHAP summary and top 3 active SHAP drivers per scored pending case."""
+    print("Computing per-case SHAP reasons for scored_pending_cases.csv...")
+    df = pd.read_csv("scored_pending_cases.csv")
+    rf_pipeline = joblib.load("best_model.pkl")
+
+    drop_cols = [
+        "date_of_filing", "days_since_filing", "delayed",
+        "delay_risk_prob", "severity_weight", "normalized_days", "priority_score",
+    ]
+    X = df.drop(columns=drop_cols, errors="ignore")
+
+    preprocessor = rf_pipeline.named_steps["preprocessor"]
+    classifier = rf_pipeline.named_steps["classifier"]
+    X_transformed = preprocessor.transform(X)
+    X_dense = X_transformed.toarray().astype(float) if hasattr(X_transformed, "toarray") else X_transformed.astype(float)
+
+    numeric_cols = ["filing_year", "filing_month"]
+    categorical_cols = ["state", "district", "court_no", "case_type", "act", "section"]
+    ohe_feature_names = preprocessor.named_transformers_["cat"].named_steps["onehot"].get_feature_names_out(categorical_cols)
+
+    clean_names = ["Filing Year", "Filing Month"]
+    for name in ohe_feature_names:
+        parts = name.split("_", 1)
+        if len(parts) == 2:
+            feat, val = parts
+            feat = feat.replace("_", " ").title()
+            val = val.replace("_", " ")
+            if feat == "Case" and val.startswith("type "):
+                feat, val = "Case Type", val[len("type "):]
+            elif feat == "Court" and val.startswith("no "):
+                feat, val = "Court No", val[len("no "):]
+            clean_names.append(f"{feat}: {val}")
+        else:
+            clean_names.append(name)
+
+    explainer = shap.TreeExplainer(classifier)
+    shap_values_all = explainer.shap_values(X_dense, check_additivity=False)
+    if isinstance(shap_values_all, list):
+        shap_values = shap_values_all[1]
+    elif len(shap_values_all.shape) == 3:
+        shap_values = shap_values_all[:, :, 1]
+    else:
+        shap_values = shap_values_all
+
+    # Global top features across all scored pending cases
+    mean_abs = np.abs(shap_values).mean(axis=0)
+    top_global_idx = np.argsort(mean_abs)[::-1][:8]
+    global_top = [
+        {"feature": clean_names[idx], "mean_abs_shap": round(float(mean_abs[idx]), 4)}
+        for idx in top_global_idx
+    ]
+
+    # Per-case top 3 active drivers
+    per_case = {}
+    n_num = len(numeric_cols)
+    for i in range(len(df)):
+        active_indices = [j for j in range(len(clean_names)) if j < n_num or X_dense[i, j] > 0.5]
+        ranked = sorted(active_indices, key=lambda j: abs(shap_values[i, j]), reverse=True)[:3]
+        reasons = []
+        for j in ranked:
+            val = float(shap_values[i, j])
+            label = clean_names[j]
+            if j == 0:
+                label = f"Filing Year: {int(X.iloc[i]['filing_year'])}"
+            elif j == 1:
+                label = f"Filing Month: {int(X.iloc[i]['filing_month'])}"
+            reasons.append({
+                "feature": label,
+                "shap": round(val, 4),
+                "direction": "increases risk" if val >= 0 else "reduces risk",
+            })
+        per_case[str(i)] = reasons
+
+    payload = {"global_top": global_top, "per_case": per_case}
+    with open(output_file, "w", encoding="utf-8") as f:
+        json.dump(payload, f)
+    print(f"Saved SHAP reasons for {len(df)} cases to {output_file}.")
+
+
 if __name__ == '__main__':
     generate_shap_plots()
+    export_pending_shap_reasons()
